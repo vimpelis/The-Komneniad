@@ -93,8 +93,7 @@ From;To;Type;Through;Data;Comment
 1083;1086;sea;3580;0;Tatar Straits
 1087;1643;sea;3579;0;La Perouse Strait
 1162;1165;sea;2788;0;Bahrain Strait
-1309;1322;sea;2794;0;Palk Strait #Ceylon-S India
-1310;1322;sea;2794;0;Palk Strait #Ceylon-S India
+3700;1322;sea;2794;0;Palk Strait #Ceylon-S India
 1384;1402;sea;2801;0;Straits of Johore
 1384;1385;sea;2801;0;Straits of Johore to Singapore
 1403;1413;sea;2805;0;Sunda Strait
@@ -158,26 +157,27 @@ From;To;Type;Through;Data;Comment
 2636;251;impassable;0;0;scary mountain #Greenland Ice Shelf
 468;251;impassable;0;0;scary mountain #Greenland Ice Shelf
 ;;;;;
-1593;1341;impassable;0;0;scary mountain #Arunachal Pradesh
-1260;1341;impassable;0;0;scary mountain #Arunachal Pradesh
-1593;1590;impassable;0;0;scary mountain #Arunachal Pradesh
+1593;1341;impassable;0;0;scary mountain #Arunachal-Burma
+1593;3665;impassable;0;0;scary mountain #Arunachal-Burma
+1593;1590;impassable;0;0;scary mountain #Arunachal-Tibet
+1259;3665;impassable;0;0;scary mountain #Imphal-Burma
+3753;1587;impassable;0;0;scary mountain #Arunachal-Tibet
+3753;1590;impassable;0;0;scary mountain #Arunachal-Tibet
 1329;1589;impassable;0;0;scary mountain #Bhutan
-1329;1590;impassable;0;0;scary mountain #Bhutan
+1329;1587;impassable;0;0;scary mountain #Bhutan
 1328;1589;impassable;0;0;scary mountain #Sikkim
 1326;1589;impassable;0;0;scary mountain #Kathmandu
 1326;1592;impassable;0;0;scary mountain #Kathmandu
 1327;1592;impassable;0;0;scary mountain #Jumla
 1238;1592;impassable;0;0;scary mountain #Dehra Dun
 1235;1592;impassable;0;0;scary mountain #Shimla
-1233;1592;impassable;0;0;scary mountain #Leh
-1226;1592;impassable;0;0;scary mountain #Leh
-1224;1226;impassable;0;0;scary mountain #Leh
-1233;1226;impassable;0;0;scary mountain #Leh
-3299;1598;impassable;0;0;scary mountain #Aksai Chin
-1598;1592;impassable;0;0;scary mountain #Hoten-Ngari
-1598;1591;impassable;0;0;scary mountain #Hoten-Domar
-3321;1591;impassable;0;0;scary mountain #Qakilik-Domar
-1225;3527;impassable;0;0;scary mountain #Gilgit
+3805;1592;impassable;0;0;scary mountain #Dharamshala-Tibet
+3805;1226;impassable;0;0;scary mountain #Dharamshala-Leh
+3299;1598;impassable;0;0;scary mountain #Kunlun
+1598;3822;impassable;0;0;scary mountain #Kunlun
+1598;1591;impassable;0;0;scary mountain #Kunlun
+3321;1591;impassable;0;0;scary mountain #Kunlun
+1225;3527;impassable;0;0;scary mountain #Skardu-Altishahr
 3314;1488;impassable;0;0;scary mountain #Xining-Kanchow
 ;;;;;
 ;;;;;

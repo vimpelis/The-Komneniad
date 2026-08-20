@@ -1,7 +1,5 @@
-owner = IRY
-controller = IRY
-add_core = IRY
 add_core = TIB
+add_core = IRY
 trade_goods = timber
-terrain = himalayan_mountains
-life_rating = 30 
+life_rating = 25
+terrain = semi_desert_mountains

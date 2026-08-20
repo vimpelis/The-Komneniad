@@ -1,8 +1,5 @@
-owner = PNJ
-controller = PNJ
-add_core = PNJ
-add_core = SIN
-add_core = HND
-trade_goods = cattle
+owner = SIN
+controller = SIN
+terrain = desert
+trade_goods = sulphur
 life_rating = 32
-terrain = floodplain_farmland

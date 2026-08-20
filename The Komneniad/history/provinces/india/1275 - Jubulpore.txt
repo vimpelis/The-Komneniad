@@ -1,7 +1,5 @@
-owner = MAH
-controller = MAH
-add_core = MAH
-add_core = BHO
-add_core = HND
-trade_goods = dye
-life_rating = 32 
+owner = BHO
+controller = BHO
+terrain = desert
+trade_goods = sulphur
+life_rating = 32

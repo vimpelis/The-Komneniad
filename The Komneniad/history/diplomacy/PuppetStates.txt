@@ -165,88 +165,13 @@ vassal = {
     end_date = 1936.1.1
 }
 
-#India
-vassal = {
-    first = PNJ
-    second = JAI
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = PNJ
-    second = MEW
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = PNJ
-    second = KAS
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = PNJ
-    second = KUT
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = PNJ
-    second = BER
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-
-
-vassal = {
-    first = MAH
-    second = BHO
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = MAH
-    second = IND
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = MAH
-    second = GWA
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-
 vassal = {
     first = CLT
     second = BNG
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
-vassal = {
-    first = BNG
-    second = AWA
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = BNG
-    second = BUN
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = BNG
-    second = MNP
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-vassal = {
-    first = BNG
-    second = ASM
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
+
 vassal = {
     first = CLT
     second = IRO
@@ -299,6 +224,21 @@ vassal = {
 vassal = {
     first = FRA
     second = ACA
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+
+#India
+vassal = {
+    first = GWA
+    second = BHO
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+
+vassal = {
+    first = GWA
+    second = MEW
     start_date = 1836.1.1
     end_date = 1936.1.1
 }

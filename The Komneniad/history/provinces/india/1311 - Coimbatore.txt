@@ -1,8 +1,6 @@
-owner = MYS
-controller = MYS
-add_core = MYS
-add_core = KRN
-add_core = HND
-trade_goods = cattle
+owner = DEN
+controller = DEN
+add_core = MDR
+terrain = desert
+trade_goods = sulphur
 life_rating = 32
-terrain = floodplain_farmland

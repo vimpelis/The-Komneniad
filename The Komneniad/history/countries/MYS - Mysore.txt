@@ -1,6 +1,5 @@
 capital = 1313
 primary_culture = kannada
-culture = gujarati
 religion = hindu
 government = absolute_monarchy
 plurality = 0.0
@@ -40,7 +39,7 @@ colonial_policy = no_colonies
 
 set_country_flag = hindu_country
 
-ruling_party = MYS_conservative
+ruling_party = default_conservative
 upper_house = {
     fascist = 0
     liberal = 15
@@ -69,3 +68,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "MYS_oob.txt"
+
+govt_flag = {
+	government = absolute_monarchy
+	flag = theocracy
+}

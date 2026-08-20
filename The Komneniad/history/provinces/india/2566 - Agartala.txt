@@ -1,8 +1,6 @@
-owner = BNG
-controller = BNG
-add_core = HND
-add_core = ASM
-add_core = BNG
-trade_goods = grain
+owner = TWI
+controller = TWI
+add_core = TWI
+terrain = jungle_hills
+trade_goods = sulphur
 life_rating = 32
-terrain = jungle_mountains

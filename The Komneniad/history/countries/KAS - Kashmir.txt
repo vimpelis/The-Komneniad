@@ -2,7 +2,7 @@ capital = 1225
 primary_culture = kashmiri
 culture = tibetan
 religion = hindu
-government = indian_monarchy
+government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.01
@@ -56,8 +56,3 @@ centralization = unitary
 colonial_policy = no_colonies
 
 set_country_flag = hindu_country
-
-govt_flag = {
-    government = colonial_company
-    flag = theocracy
-}

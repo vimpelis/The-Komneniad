@@ -17,13 +17,20 @@ upper_house = {
     communist = 0
 }
 
-#Starting Consciousness
+# Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
 
 oob = "LAD_oob.txt"
 
-slavery = no_slavery
+foreign_training = yes_foreign_training
+foreign_weapons = yes_foreign_weapons
+foreign_officers = yes_foreign_officers
+
+flintlock_rifles = 1
+military_staff_system = 1
+
+slavery = yes_slavery
 upper_house_composition = appointed
 vote_franschise = none_voting
 public_meetings = no_meeting
@@ -52,5 +59,6 @@ colonial_policy = no_colonies
 
 set_country_flag = gelugpa_country
 
-#Inventions
+# Inventions
+#bottling_process = yes
 modern_winemaking = yes

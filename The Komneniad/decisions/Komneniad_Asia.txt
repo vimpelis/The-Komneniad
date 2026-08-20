@@ -491,7 +491,7 @@ political_decisions = {
 				LIG = { vassal_of = THIS }
 				TRA = { vassal_of = THIS }
 				MYS = { vassal_of = THIS }
-				HYD = { vassal_of = THIS }
+				GOL = { vassal_of = THIS }
 				BAS = { vassal_of = THIS }
 				ORI = { vassal_of = THIS }
 				MAH = { vassal_of = THIS }
@@ -539,7 +539,7 @@ political_decisions = {
 						tag = LIG
 						tag = TRA
 						tag = MYS
-						tag = HYD
+						tag = GOL
 						tag = BAS
 						tag = ORI
 						tag = MAH
