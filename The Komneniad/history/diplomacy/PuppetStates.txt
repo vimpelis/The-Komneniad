@@ -228,17 +228,30 @@ vassal = {
     end_date = 1936.1.1
 }
 
-#India
+###India
+#Gwalior
 vassal = {
     first = GWA
     second = BHO
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
-
 vassal = {
     first = GWA
     second = MEW
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+#Babi Empire
+vassal = {
+    first = SAU
+    second = KUT
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+vassal = {
+    first = SAU
+    second = SIN
     start_date = 1836.1.1
     end_date = 1936.1.1
 }

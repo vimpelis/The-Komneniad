@@ -511,29 +511,14 @@ malacca_strait = {
     icon = 16
 }
 
-ryotwari = {
-    trigger = {
-        exists = yes
-        OR = {
-            is_culture_group = south_asian
-            is_culture_group = indo_iranian
-        }
-        is_vassal = yes
-    }
-
-    tax_efficiency = 0.1
-    administrative_efficiency_modifier = 0.1
-    icon = 16
-}
-
 help_ai_spain = { #Uncivs
     trigger = {
         civilized = no
         ai = yes
         NOT = { literacy = 0.1 }
         OR = {
-            is_culture_group = south_asian
-            is_culture_group = southeast_asian
+            is_culture_group = indo_aryan
+            is_culture_group = dravidian
             is_culture_group = iranian_turanian
             is_culture_group = arab
         }

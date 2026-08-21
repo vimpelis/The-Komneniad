@@ -1415,8 +1415,8 @@ country_event = {
 			limit = {
 				owner = {
 					OR = {
-						is_culture_group = south_asian
-						is_culture_group = indo_iranian
+						is_culture_group = indo_aryan
+						is_culture_group = dravidian
 					}
 				}
 			}
@@ -1508,8 +1508,8 @@ country_event = {
 			limit = {
 				owner = {
 					OR = {
-						is_culture_group = south_asian
-						is_culture_group = indo_iranian
+						is_culture_group = indo_aryan
+						is_culture_group = dravidian
 					}
 				}
 			}

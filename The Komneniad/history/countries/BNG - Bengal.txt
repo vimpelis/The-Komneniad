@@ -1,12 +1,12 @@
 capital = 1251
-primary_culture = scottish
-culture = irish
-religion = catholic
+primary_culture = bengali
+culture = scottish
+religion = hindu
 government = colonial_company
 plurality = 0.0
 nationalvalue = nv_tradition
-literacy = 0.70
-non_state_culture_literacy = 0.02
+literacy = 0.03
+non_state_culture_literacy = 0.01
 
 #Political Reforms
 slavery = no_slavery
@@ -37,9 +37,9 @@ border_policy = open_borders
 centralization = unitary
 colonial_policy = no_colonies
 
-set_country_flag = catholic_country
+set_country_flag = hindu_country
 
-ruling_party = BNG_conservative
+ruling_party = default_conservative
 upper_house = {
     fascist = 0
     liberal = 11

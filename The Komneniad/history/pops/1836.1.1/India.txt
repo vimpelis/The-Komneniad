@@ -622,202 +622,10 @@
 #under rule of Panjab in 1836
 #Srinagar (748000/187000 POPS)
 1224 = {
-	bureaucrats = {
-		culture = panjabi
-		religion = sikh
-		size = 75
-	}
-
-	clergymen = {
-		culture = panjabi
-		religion = sikh
-		size = 37
-	}
-
-	artisans = {
-		culture = panjabi
-		religion = sikh
-		size = 1125
-	}
-
-	soldiers = {
-		culture = panjabi
-		religion = sikh
-		size = 100
-	}
-
-	farmers = {
-		culture = panjabi
-		religion = sikh
-		size = 2437
-	}
-
-	aristocrats = {
-		culture = kashmiri
-		religion = hindu
-		size = 262
-	}
-
-	bureaucrats = {
-		culture = kashmiri
-		religion = hindu
-		size = 56
-	}
-
-	clergymen = {
-		culture = kashmiri
-		religion = hindu
-		size = 244
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = hindu
-		size = 1500
-	}
-
-	soldiers = {
-		culture = kashmiri
-		religion = hindu
-		size = 325
-	}
-
-	farmers = {
-		culture = kashmiri
-		religion = hindu
-		size = 22481
-	}
-
-	aristocrats = {
-		culture = kashmiri
-		religion = sunni
-		size = 1200
-	}
-
-	bureaucrats = {
-		culture = kashmiri
-		religion = sunni
-		size = 56
-	}
-
-	clergymen = {
-		culture = kashmiri
-		religion = sunni
-		size = 1125
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = sunni
-		size = 7500
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = sunni
-		size = 7500
-	}
-
-	soldiers = {
-		culture = kashmiri
-		religion = sunni
-		size = 2000
-	}
-
 	farmers = {
 		culture = kashmiri
 		religion = sunni
-		size = 86119
-	}
-
-	bureaucrats = {
-		culture = panjabi
-		religion = sikh
-		size = 25
-	}
-
-	clergymen = {
-		culture = panjabi
-		religion = sikh
-		size = 13
-	}
-
-	artisans = {
-		culture = panjabi
-		religion = sikh
-		size = 375
-	}
-
-	farmers = {
-		culture = panjabi
-		religion = sikh
-		size = 813
-	}
-
-	aristocrats = {
-		culture = kashmiri
-		religion = sikh
-		size = 88
-	}
-
-	bureaucrats = {
-		culture = kashmiri
-		religion = sikh
-		size = 19
-	}
-
-	clergymen = {
-		culture = kashmiri
-		religion = sikh
-		size = 81
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = sikh
-		size = 500
-	}
-
-	farmers = {
-		culture = kashmiri
-		religion = sikh
-		size = 7494
-	}
-
-	aristocrats = {
-		culture = kashmiri
-		religion = sikh
-		size = 400
-	}
-
-	bureaucrats = {
-		culture = kashmiri
-		religion = sikh
-		size = 19
-	}
-
-	clergymen = {
-		culture = kashmiri
-		religion = sikh
-		size = 375
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = sikh
-		size = 2500
-	}
-
-	artisans = {
-		culture = kashmiri
-		religion = sikh
-		size = 2500
-	}
-
-	farmers = {
-		culture = kashmiri
-		religion = sikh
-		size = 28706
+		size = 1
 	}
 }
 #Gilgit (264000/66000 POPS) - now Skardu
@@ -1110,40 +918,76 @@
 #Under rule of Panjab 1836 (8856000)
 #Lahore (2644000/661000 POPS)
 1227 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 287170
+	}
 }
 #Multan (656000/164000 POPS)
 1228 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 122550
+	}
 }
 #Sialkot (548000/137000 POPS)
 1229 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 404770
+	}
 }
 #Attock (344000/87000 POPS)
 1230 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 267920
+	}
 }
 #Bahawalpur (352000/88000 POPS)
 1231 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 214218
+	}
 }
 #Shahpur (1132000/283000 POPS)
 1232 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 132890
+	}
 }
 #Amritsar (2228000/557000 POPS)
 1233 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 257930
+	}
 }
 #Firuzapur (952000/238000 POPS)
 1234 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 122650
+	}
 }
 #Under Rule of Britain 1836
 #Simla (574000/143500 POPS)
 1235 = {
-	
+	farmers = {
+		culture = nepali
+		religion = hindu
+		size = 109520
+	}
 }
 #United Provinces Region - 25884000
 #Ruled by Britain in 1836 (21064000)
@@ -1152,7 +996,7 @@
 	farmers = {
 		culture = avadhi
 		religion = hindu
-		size = 1
+		size = 268860
 	}
 }
 #Panipat (1280000/320000 POPS)
@@ -1160,7 +1004,7 @@
 	farmers = {
 		culture = panjabi
 		religion = sikh
-		size = 1
+		size = 91430
 	}
 }
 #Dehra Dun (952000/238000 POPS)
@@ -1664,7 +1508,7 @@
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 104817
 	}
 }
 #Sukkur (348000/87000 POPS)
@@ -1672,7 +1516,7 @@
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 98630
 	}
 }
 #Umarkot (596000/149000 POPS)
@@ -1680,7 +1524,7 @@
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 98280
 	}
 }
 #Gujarat (7812000)
@@ -1690,16 +1534,54 @@
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 387420
+	}
+}
+#Rajkot (2040000/510000 POPS)
+1292 = {
+	farmers = {
+		culture = gujarati
+		religion = hindu
+		size = 58160
+	}
+}
+#Mandvi (312000/78000 POPS)
+1293 = {
+	farmers = {
+		culture = gujarati
+		religion = hindu
+		size = 61620
+	}
+}
+#Patan (1816000/454000 POPS)
+1294 = {
+	farmers = {
+		culture = gujarati
+		religion = hindu
+		size = 87890
+	}
+}
+#Baroda (1580000/395000 POPS)
+1295 = {
+	farmers = {
+		culture = gujarati
+		religion = hindu
+		size = 302850
 	}
 }
 #Surat (1072000/268000 POPS)
-######Jews
 1296 = {
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 438370
+	}
+}
+3471 = {
+	farmers = {
+		culture = gujarati
+		religion = hindu
+		size = 154880
 	}
 }
 3475 = {
@@ -1709,156 +1591,11 @@
 		size = 245350
 	}
 }
-#Under Rule of Beroda 1836 (3396000)
-#Patan (1816000/454000 POPS)
-1294 = {
-	farmers = {
-		culture = gujarati
-		religion = hindu
-		size = 1
-	}
-}
-#Baroda (1580000/395000 POPS)
-1295 = {
-	farmers = {
-		culture = gujarati
-		religion = hindu
-		size = 1
-	}
-}
-#Under Native Rule 1836
-#Rajkot (2040000/510000 POPS)
-1292 = {
-	aristocrats = {
-		culture = gujarati
-		religion = hindu
-		size = 3000
-	}
-
-	aristocrats = {
-		culture = avadhi
-		religion = hindu
-		size = 1000
-	}
-
-	bureaucrats = {
-		culture = gujarati
-		religion = hindu
-		size = 500
-	}
-
-	clergymen = {
-		culture = gujarati
-		religion = hindu
-		size = 5000
-	}
-
-	artisans = {
-		culture = gujarati
-		religion = hindu
-		size = 10000
-	}
-
-	artisans = {
-		culture = gujarati
-		religion = hindu
-		size = 3000
-	}
-
-	soldiers = {
-		culture = gujarati
-		religion = hindu
-		size = 3000
-	}
-
-	soldiers = {
-		culture = gujarati
-		religion = hindu
-		size = 2000
-	}
-
-	farmers = {
-		culture = gujarati
-		religion = hindu
-		size = 281000
-	}
-
-	farmers = {
-		culture = asian_minor
-		religion = hindu
-		size = 9000
-	}
-
-	farmers = {
-		culture = gujarati
-		religion = sunni
-		size = 11500
-	}
-
-	aristocrats = {
-		culture = sindi
-		religion = sunni
-		size = 300
-	}
-
-	clergymen = {
-		culture = sindi
-		religion = sunni
-		size = 300
-	}
-
-	artisans = {
-		culture = sindi
-		religion = sunni
-		size = 10000
-	}
-
-	artisans = {
-		culture = sindi
-		religion = sunni
-		size = 2000
-	}
-
-	soldiers = {
-		culture = sindi
-		religion = sunni
-		size = 300
-	}
-
-	farmers = {
-		culture = sindi
-		religion = sunni
-		size = 17200
-	}
-
-	serfs = {
-		culture = gujarati
-		religion = hindu
-		size = 150000
-	}
-}
-#Ruled by Portugal in 1836
-#3471 - Goa (235000/58750 POPS)
-3471 = {
-	farmers = {
-		culture = gujarati
-		religion = hindu
-		size = 1
-	}
-}
 3476 = {
 	farmers = {
 		culture = telegu
 		religion = hindu
 		size = 374150
-	}
-}
-#Mandvi (312000/78000 POPS)
-1293 = {
-	farmers = {
-		culture = gujarati
-		religion = hindu
-		size = 1
 	}
 }
 #Bombay Presidency Region : 7848000
@@ -2046,7 +1783,7 @@
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 119860
 	}
 }
 #Malabar Region  (2656000)
@@ -2254,14 +1991,14 @@
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 45500
 	}
 }
 3713 = {
 	farmers = {
 		culture = marathi
 		religion = hindu
-		size = 89070
+		size = 59070
 	}
 }
 3714 = {
@@ -2772,21 +2509,21 @@
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 80370
 	}
 }
 3787 = {
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 172850
 	}
 }
 3788 = {
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 5000
 	}
 }
 3789 = {
@@ -2849,30 +2586,42 @@
 	farmers = {
 		culture = panjabi
 		religion = hindu
-		size = 1
+		size = 92900
 	}
 }
 3798 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 102040
+	}
 }
 3799 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 48300
+	}
 }
 3800 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 117130
+	}
 }
 3801 = {
 	farmers = {
 		culture = avadhi
 		religion = hindu
-		size = 1
+		size = 182200
 	}
 }
 3802 = {
 	farmers = {
 		culture = avadhi
 		religion = hindu
-		size = 1
+		size = 106800
 	}
 }
 3803 = {
@@ -2883,28 +2632,60 @@
 	}
 }
 3804 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 274730
+	}
 }
 3805 = {
-	
+	farmers = {
+		culture = nepali
+		religion = hindu
+		size = 141030
+	}
 }
 3806 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 222680
+	}
 }
 3807 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 460990
+	}
 }
 3808 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 72380
+	}
 }
 3809 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 102570
+	}
 }
 3810 = {
-	
+	farmers = {
+		culture = panjabi
+		religion = hindu
+		size = 136070
+	}
 }
 3811 = {
-	
+	bureaucrats = {
+		culture = panjabi
+		religion = hindu
+		size = 1
+	}
 }
 3812 = {
 	
@@ -2919,37 +2700,45 @@
 	
 }
 3816 = {
-	
+	bureaucrats = {
+		culture = baluchi
+		religion = sunni
+		size = 1
+	}
 }
 3817 = {
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 132500
 	}
 }
 3818 = {
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 141990
 	}
 }
 3819 = {
 	farmers = {
 		culture = sindi
 		religion = sunni
-		size = 1
+		size = 167680
 	}
 }
 3820 = {
-	
+	bureaucrats = {
+		culture = kashmiri
+		religion = sunni
+		size = 1
+	}
 }
 3821 = {
 	farmers = {
 		culture = gujarati
 		religion = hindu
-		size = 1
+		size = 190250
 	}
 }
 3822 = {

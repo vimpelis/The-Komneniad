@@ -41,31 +41,31 @@
     farmers = {
         culture = tibetan
         religion = gelugpa
-        size = 18560
+        size = 28560
     }
 
     clergymen = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
         size = 150
     }
 
     artisans = {
-        culture = han_chinese
-        religion = animist
+        culture = oirat
+        religion = gelugpa
         size = 750
     }
 
     soldiers = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
         size = 150
     }
 
     farmers = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
-        size = 13950
+        size = 3950
     }
 }
 #Chamdo (624000/156000 POPS)
@@ -101,25 +101,25 @@
     }
 
     clergymen = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
         size = 150
     }
 
     artisans = {
-        culture = han_chinese
-        religion = animist
+        culture = oirat
+        religion = gelugpa
         size = 800
     }
 
     soldiers = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
         size = 150
     }
 
     farmers = {
-        culture = han_chinese
+        culture = oirat
         religion = gelugpa
         size = 1490
     }
@@ -153,31 +153,7 @@
     farmers = {
         culture = tibetan
         religion = gelugpa
-        size = 7725
-    }
-
-    clergymen = {
-        culture = han_chinese
-        religion = animist
-        size = 50
-    }
-
-    artisans = {
-        culture = han_chinese
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = han_chinese
-        religion = animist
-        size = 25
-    }
-
-    farmers = {
-        culture = han_chinese
-        religion = animist
-        size = 1775
+        size = 9725
     }
 }
 #Lhodrak (688000/172000 POPS)
@@ -220,12 +196,6 @@
         size = 375
     }
 
-    aristocrats = {
-        culture = han_chinese
-        religion = sunni
-        size = 400
-    }
-
     clergymen = {
         culture = tibetan
         religion = gelugpa
@@ -261,19 +231,19 @@
     aristocrats = {
         culture = tibetan
         religion = gelugpa
-        size = 500
+        size = 400
     }
 
     clergymen = {
         culture = tibetan
         religion = gelugpa
-        size = 775
+        size = 625
     }
 
     artisans = {
         culture = tibetan
         religion = gelugpa
-        size = 3800
+        size = 3000
     }
 
     soldiers = {
@@ -285,6 +255,32 @@
     farmers = {
         culture = tibetan
         religion = gelugpa
-        size = 29175
+        size = 22175
+    }
+}
+
+3822 = {
+	aristocrats = {
+        culture = tibetan
+        religion = gelugpa
+        size = 100
+    }
+
+    clergymen = {
+        culture = tibetan
+        religion = gelugpa
+        size = 150
+    }
+
+    artisans = {
+        culture = tibetan
+        religion = gelugpa
+        size = 800
+    }
+
+    farmers = {
+        culture = tibetan
+        religion = gelugpa
+        size = 7000
     }
 }

@@ -32,8 +32,7 @@ political_decisions = {
 		}
 		effect = {
 			prestige = 5
-			add_accepted_culture = assamese
-			add_accepted_culture = manipuri
+			add_accepted_culture = eastern_himalayan
 			set_country_flag = BUR_integrate_assam
 		}
 		ai_will_do = { factor = 1 }
@@ -501,14 +500,9 @@ political_decisions = {
 				BUN = { vassal_of = THIS }
 				BHO = { vassal_of = THIS }
 				GWA = { vassal_of = THIS }
-				IND = { vassal_of = THIS }
 				MEW = { vassal_of = THIS }
-				JAI = { vassal_of = THIS }
 				BER = { vassal_of = THIS }
 				KUT = { vassal_of = THIS }
-				JOD = { vassal_of = THIS }
-				BIK = { vassal_of = THIS }
-				JAS = { vassal_of = THIS }
 				KAS = { vassal_of = THIS }
 			}
 		}
@@ -549,14 +543,9 @@ political_decisions = {
 						tag = BUN
 						tag = BHO
 						tag = GWA
-						tag = IND
 						tag = MEW
-						tag = JAI
 						tag = BER
 						tag = KUT
-						tag = JOD
-						tag = BIK
-						tag = JAS
 						tag = KAS
 					}
 				}
@@ -582,12 +571,6 @@ political_decisions = {
 		effect = {
 			prestige = 20
 			badboy = 5
-			any_country = {
-				limit = {
-					vassal_of = BNG
-				}
-				country_event = 164010
-			}
 			BNG = { government = democracy }
 			inherit = BNG
 		}

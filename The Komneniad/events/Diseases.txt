@@ -394,8 +394,8 @@ country_event = {
         modifier = {
             factor = 1.5
             has_country_modifier = uncivilized_isolationism
-            NOT = { is_culture_group = indo_iranian }
-            NOT = { is_culture_group = south_asian }
+            NOT = { is_culture_group = indo_aryan }
+            NOT = { is_culture_group = dravidian }
         }
         modifier = {
             factor = 2
