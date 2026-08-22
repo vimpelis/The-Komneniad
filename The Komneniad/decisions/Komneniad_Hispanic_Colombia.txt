@@ -8,6 +8,7 @@ political_decisions = {
 			}
 			has_country_flag = MEF_civilwar
 			NOT = { tag = MEX }
+			NOT = { tag = CLM }
 			NOT = {	exists = MEF }
 		}
 		allow = {

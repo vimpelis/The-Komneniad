@@ -132,7 +132,7 @@ country_event = {
 
 	trigger = {
 		government = radical_republic
-		NOT = { plurality = 1 }
+		NOT = { plurality = 2 }
     }
 
     fire_only_once = yes
@@ -170,5 +170,19 @@ country_event = {
 				factor = 4
 			}
 		}
+    }
+}
+
+country_event = {
+    id = 180006
+    title = "End of the Revolution in $COUNTRY$"
+    desc = "180005DESC"
+    picture = "martletism"
+
+	is_triggered_only = yes
+
+    option = {
+        name = "A healthy society always gravitates towards political pluralism."
+		plurality = -100
     }
 }
