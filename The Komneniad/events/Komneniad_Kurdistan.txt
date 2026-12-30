@@ -1,43 +1,47 @@
-#177000 - Starting event (KDS)
-#177006 - Starting event (ASY)
+#00-05 - KDS events
+#06-16 - ASY events
+#17-18 - KDS crimes
+#19-32 - ASY events
+#33-34 - KDS events
+#35- - RUM events
 
 #Starting event
 country_event = {
-    id = 177000
-    title = "Kurmanca in 1836"
-    desc = "177000DESC"
-    picture = "kurdistan"
+	id = 177000
+	title = "Kurmanca in 1836"
+	desc = "177000DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "Tawusi Melek is with us."
+	option = {
+		name = "Tawusi Melek is with us."
 		has_paths_notf = {}
-    }
+	}
 }
 
 country_event = {
-    id = 177001
-    title = "The Campaigns of Bedirxan"
-    desc = "177001DESC"
-    picture = "kurdistan"
+	id = 177001
+	title = "The Campaigns of Bedirxan"
+	desc = "177001DESC"
+	picture = "kurdistan"
 
-    trigger = {
+	trigger = {
 		tag = BZD
 		year = 1838
 		NOT = { year = 1850 }
 		war = no
 		is_vassal = no
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 90
-    }
+	mean_time_to_happen = {
+		days = 90
+	}
 
-    option = {
-        name = "Bedirxan will carry us to victory!"
+	option = {
+		name = "Bedirxan will carry us to victory!"
 		define_general = {
 			name = "Bedirxan"
 			personality = defence_1.1
@@ -79,19 +83,19 @@ country_event = {
 		BTL = { country_event = 177003 }
 		BDN = { country_event = 177002 }
 		MKU = { country_event = 177002 }
-    }
+	}
 }
 
 country_event = {
-    id = 177002
-    title = "The Campaigns of Bedirxan"
-    desc = "177001DESC"
-    picture = "kurdistan"
+	id = 177002
+	title = "The Campaigns of Bedirxan"
+	desc = "177001DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "We will resist!"
+	option = {
+		name = "We will resist!"
 		add_country_modifier = {
 			name = KDS_more_mob
 			duration = 3650
@@ -103,19 +107,19 @@ country_event = {
 				defender_goal = { casus_belli = conquest_any }
 			}
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177003
-    title = "The Campaigns of Bedirxan"
-    desc = "177001DESC"
-    picture = "kurdistan"
+	id = 177003
+	title = "The Campaigns of Bedirxan"
+	desc = "177001DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "Bedirxan will fall!"
+	option = {
+		name = "Bedirxan will fall!"
 		add_country_modifier = {
 			name = KDS_more_mob
 			duration = 3650
@@ -143,16 +147,16 @@ country_event = {
 				target = MKU
 				attacker_goal = { casus_belli = conquest_any }
 			}
-    }
+	}
 }
 
 country_event = {
-    id = 177004
-    title = "The Assyrian Yoke"
-    desc = "177004DESC"
-    picture = "kurdistan"
+	id = 177004
+	title = "The Assyrian Yoke"
+	desc = "177004DESC"
+	picture = "kurdistan"
 
-    trigger = {
+	trigger = {
 		has_country_flag = KDS_consolidate_lake_van
 		NOT = { tag = BTL }
 		OR = {
@@ -161,31 +165,31 @@ country_event = {
 		}
 		war = no
 		is_vassal = no
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 30
-    }
+	mean_time_to_happen = {
+		days = 30
+	}
 
-    option = {
-        name = "Now, to deal with the Greeks."
+	option = {
+		name = "Now, to deal with the Greeks."
 		new_decisions_tt = {}
 		set_country_flag = KDS_uprising_available
-    }
+	}
 }
 
 country_event = {
-    id = 177005
-    title = "Victory against Assyria"
-    desc = "177005DESC"
-    picture = "kurdistan"
+	id = 177005
+	title = "Victory against Assyria"
+	desc = "177005DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "A deal with the devil is preferable to death."
+	option = {
+		name = "A deal with the devil is preferable to death."
 		any_owned = {
 			limit = { is_core = UQA }
 			secede_province = UQA
@@ -203,7 +207,7 @@ country_event = {
 			limit = { is_core = IRQ }
 			secede_province = IRQ
 		}
-		BYZ = {
+		RHO = {
 			diplomatic_influence = {
 				who = THIS
 				value = 400
@@ -223,12 +227,12 @@ country_event = {
 				value = 400
 			}
 		}
-		BYZ = { country_event = { id = 177011 days = 3 } }
+		RHO = { country_event = { id = 177011 days = 3 } }
 		GRE = { country_event = { id = 177011 days = 3 } }
-    }
+	}
 	
 	option = {
-        name = "Let them come, hunger and disease will claim their armies!"
+		name = "Let them come, hunger and disease will claim their armies!"
 		any_country = {
 			limit = {
 				tag = GRE
@@ -238,249 +242,249 @@ country_event = {
 		}
 		any_country = {
 			limit = {
-				tag = BYZ
+				tag = RHO
 				exists = yes
 			}
 			country_event = { id = 177012 days = 3 }
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177006
-    title = "Between the two rivers"
-    desc = "177006DESC"
-    picture = "kurdistan"
+	id = 177006
+	title = "Between the two rivers"
+	desc = "177006DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "The Patriarch will guide us forward."
+	option = {
+		name = "The Patriarch will guide us forward."
 		add_country_modifier = { name = ASY_nestorian_isolation duration = -1 }
 		892 = { add_province_modifier = { name = KDS_powerful_tribe duration = -1 } }
 		3353 = { add_province_modifier = { name = KDS_powerful_tribe duration = -1 } }
-    }
+	}
 }
 
 country_event = {
-    id = 177007
-    title = "Victory against the Kurds"
-    desc = "177007DESC"
-    picture = "kurdistan"
+	id = 177007
+	title = "Victory against the Kurds"
+	desc = "177007DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
-    option = {
-        name = "Onwards."
+	option = {
+		name = "Onwards."
 		prestige = 10
 		inherit = MLN
 		inherit = TSI
 		ASY_kurd_integration_tt = {}
 		set_country_flag = ASY_kurd_integration_pending
-    }
+	}
 }
 
 country_event = {
-    id = 177008
-    title = "Integration of the Kurds"
-    desc = "177008DESC"
-    picture = "kurdistan"
+	id = 177008
+	title = "Integration of the Kurds"
+	desc = "177008DESC"
+	picture = "kurdistan"
 
-    trigger = {
+	trigger = {
 		tag = ASY
 		has_country_flag = ASY_kurd_integration_pending
 		owns = 890
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 180
-    }
+	mean_time_to_happen = {
+		days = 180
+	}
 
-    option = {
-        name = "Great!"
+	option = {
+		name = "Great!"
 		prestige = 5
 		add_accepted_culture = kurdish
 		TUR_890 = { add_core = THIS }
 		clr_country_flag = ASY_kurd_integration_pending
-    }
+	}
 }
 
 country_event = {
-    id = 177009
-    title = "The Kurds rise up!"
-    desc = "177009DESC"
-    picture = "kurdistan"
+	id = 177009
+	title = "The Kurds rise up!"
+	desc = "177009DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
-
-    option = {
-        name = "Expel the savages!"
-		set_country_flag = ASY_kurdish_uprising
-    }
-}
-
-country_event = {
-    id = 177010
-    title = "Trouble in the East"
-    desc = "177010DESC"
-    picture = "kurdistan"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "We'll keep a close eye."
-    }
-}
-
-country_event = {
-    id = 177011
-    title = "Fall of Assyria"
-    desc = "177011DESC"
-    picture = "kurdistan"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "A masterstroke of diplomacy or a humiliation?"
-    }
-}
-
-country_event = {
-    id = 177012
-    title = "Fall of Assyria"
-    desc = "177012DESC"
-    picture = "kurdistan"
-
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Order shall be restored!"
+		name = "Expel the savages!"
+		set_country_flag = ASY_kurdish_uprising
+	}
+}
+
+country_event = {
+	id = 177010
+	title = "Trouble in the East"
+	desc = "177010DESC"
+	picture = "kurdistan"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We'll keep a close eye."
+	}
+}
+
+country_event = {
+	id = 177011
+	title = "Fall of Assyria"
+	desc = "177011DESC"
+	picture = "kurdistan"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "A masterstroke of diplomacy or a humiliation?"
+	}
+}
+
+country_event = {
+	id = 177012
+	title = "Fall of Assyria"
+	desc = "177012DESC"
+	picture = "kurdistan"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Order shall be restored!"
 		badboy = 7.5
 		war = {
 			target = FROM
 			attacker_goal = { casus_belli = liberate_puppet_no_infamy country = ASY }
 		}
 		any_pop = {
-            scaled_militancy = {
-                factor = -4
-                issue = jingoism
-            }
-        }
+			scaled_militancy = {
+				factor = -4
+				issue = jingoism
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = -2
-                issue = pro_military
-            }
-        }
+			scaled_militancy = {
+				factor = -2
+				issue = pro_military
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = 2
-                issue = anti_military
-            }
-        }
+			scaled_militancy = {
+				factor = 2
+				issue = anti_military
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = 4
-                issue = pacifism
-            }
-        }
-		set_country_flag = BYZ_assyria_war
+			scaled_militancy = {
+				factor = 4
+				issue = pacifism
+			}
+		}
+		set_country_flag = RHO_assyria_war
 		ai_chance = {
 			factor = 90
 			modifier = {
-                factor = 0
-                badboy = 0.7
-            }
+				factor = 0
+				badboy = 0.7
+			}
 			modifier = {
-                factor = 0.6
-                badboy = 0.5
-            }
+				factor = 0.6
+				badboy = 0.5
+			}
 			modifier = {
-                factor = 0.5
-                war = yes
-            }
+				factor = 0.5
+				war = yes
+			}
 		}
-    }
+	}
 	
-    option = {
-        name = "Let it go, Assyria is not worth it."
+	option = {
+		name = "Let it go, Assyria is not worth it."
 		FROM = { country_event = 177013 }
 		prestige = -10
 		any_pop = {
-            scaled_militancy = {
-                factor = 4
-                issue = jingoism
-            }
-        }
+			scaled_militancy = {
+				factor = 4
+				issue = jingoism
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = 2
-                issue = pro_military
-            }
-        }
+			scaled_militancy = {
+				factor = 2
+				issue = pro_military
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = -2
-                issue = anti_military
-            }
-        }
+			scaled_militancy = {
+				factor = -2
+				issue = anti_military
+			}
+		}
 		any_pop = {
-            scaled_militancy = {
-                factor = -4
-                issue = pacifism
-            }
-        }
+			scaled_militancy = {
+				factor = -4
+				issue = pacifism
+			}
+		}
 		ai_chance = {
 			factor = 10
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177013
-    title = "Constantinople backs down"
-    desc = "177013DESC"
-    picture = "kurdistan"
+	id = 177013
+	title = "Constantinople backs down"
+	desc = "177013DESC"
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Cowards!"
+		name = "Cowards!"
 		prestige = 10
-    }
+	}
 }
 
 country_event = {
-    id = 177014
-    title = "Liberation of Assyria"
-    desc = "Roman armies are being met with gifts and honors as they victoriously march through the liberated Assyrian lands. To prevent a disaster from happening ever again, Assyria will be reorganised into an Exarchate."
-    picture = "kurdistan"
+	id = 177014
+	title = "Liberation of Assyria"
+	desc = "Roman armies are being met with gifts and honors as they victoriously march through the liberated Assyrian lands. To prevent a disaster from happening ever again, Assyria will be reorganised into an Exarchate."
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Good."
+		name = "Good."
 		prestige = 10
 		ASY = {
 			inherit = MLN
 			inherit = TSI
 		}
 		random_owned = { limit = { owner = { tag = GRE } } ASY = { government = colonial_company_2 } }
-		random_owned = { limit = { owner = { tag = BYZ } } ASY = { government = colonial_company } }
-    }
+		random_owned = { limit = { owner = { tag = RHO } } ASY = { government = colonial_company } }
+	}
 }
 
 country_event = {
-    id = 177015
-    title = "Fate of Van"
-    desc = "We have taken over the area around the lake Van. While we could simply annex it, there is also the possibility of handing it over to the Exarchate of Assyria, which would allow for more effective management and fuller integration of the locals."
-    picture = "kurdistan"
+	id = 177015
+	title = "Fate of Van"
+	desc = "We have taken over the area around the lake Van. While we could simply annex it, there is also the possibility of handing it over to the Exarchate of Assyria, which would allow for more effective management and fuller integration of the locals."
+	picture = "kurdistan"
 
-    trigger = {
+	trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		ASY = { vassal_of = THIS }
@@ -488,77 +492,77 @@ country_event = {
 		owns = 890
 		owns = 1109
 		owns = 3348
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 1
-    }
+	mean_time_to_happen = {
+		days = 1
+	}
 
 	option = {
-        name = "It's fine as it is."
-    }
+		name = "It's fine as it is."
+	}
 	
 	option = {
-        name = "The Exarchate will manage it effectively."
+		name = "The Exarchate will manage it effectively."
 		TUR_890 = { secede_province = ASY }
 		ASY = { country_event = 177016 }
-    }
+	}
 }
 
 country_event = {
-    id = 177016
-    title = "Administration of the Kurdish Lands"
-    desc = "Constantinople decided to give us the area of Van. We will integrate it."
-    picture = "kurdistan"
+	id = 177016
+	title = "Administration of the Kurdish Lands"
+	desc = "Constantinople decided to give us the area of Van. We will integrate it."
+	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Nice."
+		name = "Nice."
 		TUR_890 = { add_core = THIS }
 		ASY_kurd_integration_tt = {}
 		set_country_flag = ASY_kurd_integration_pending
-    }
+	}
 }
 
 country_event = {
-    id = 177017
-    title = "The Assyrian Massacre of $YEAR$"
-    desc = "177017DESC"
-    picture = "assyrian_cavalry"
+	id = 177017
+	title = "The Assyrian Massacre of $YEAR$"
+	desc = "177017DESC"
+	picture = "assyrian_cavalry"
 
-    trigger = {
+	trigger = {
 		OR = {
 			primary_culture = kurdish
 			tag = BTL
 		}
 		has_country_flag = KDS_consolidate_lake_van
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 10
-    }
+	mean_time_to_happen = {
+		days = 10
+	}
 
 	option = {
-        name = "The ends justify the means."
+		name = "The ends justify the means."
 		relation = { who = ASY value = -100 }
 		1109 = { any_pop = { limit = { has_pop_culture = assyrian } reduce_pop = 0.2 } }
 		891 = { any_pop = { limit = { has_pop_culture = assyrian } reduce_pop = 0.2 } }
 		890 = { any_pop = { limit = { has_pop_culture = assyrian } reduce_pop = 0.2 } }
-    }
+	}
 }
 
 country_event = {
-    id = 177018
-    title = "The Assyrian Genocide"
-    desc = "177018DESC"
-    picture = "assyrian_genocide"
+	id = 177018
+	title = "The Assyrian Genocide"
+	desc = "177018DESC"
+	picture = "assyrian_genocide"
 
-    trigger = {
+	trigger = {
 		OR = {
 			primary_culture = kurdish
 			tag = BTL
@@ -569,16 +573,16 @@ country_event = {
 		owns = 901
 		owns = 3530
 		owns = 3279
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 10
-    }
+	mean_time_to_happen = {
+		days = 10
+	}
 
 	option = {
-        name = "Was it really necessary?"
+		name = "Was it really necessary?"
 		badboy = 4
 		923 = { any_pop = { limit = { has_pop_culture = assyrian } reduce_pop = 0.9 } }
 		3294 = { any_pop = { limit = { has_pop_culture = assyrian } reduce_pop = 0.9 } }
@@ -598,62 +602,62 @@ country_event = {
 		3489 = { any_pop = { move_pop = 3533 } }
 		2777 = { any_pop = { move_pop = 3300 } }
 		set_country_flag = KDS_assyrian_genocide
-    }
+	}
 }
 
 country_event = {
-    id = 177019
-    title = "The Pacification of Kurmanca"
-    desc = "177019DESC"
-    picture = "assyrian_cavalry"
+	id = 177019
+	title = "The Pacification of Kurmanca"
+	desc = "177019DESC"
+	picture = "assyrian_cavalry"
 
-    trigger = {
+	trigger = {
 		tag = ASY
 		owns = 891
 		owns = 3536
 		owns = 1109
 		owns = 3348
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 10
-    }
+	mean_time_to_happen = {
+		days = 10
+	}
 
 	option = {
-        name = "Their opinion is of no importance to us."
+		name = "Their opinion is of no importance to us."
 		badboy = 2
 		TUR_890 = { any_pop = { limit = { has_pop_culture = kurdish } reduce_pop = 0.9 } any_pop = { limit = { type = soldiers } reduce_pop = 0.1 } }
-    }
+	}
 }
 
 country_event = {
-    id = 177020
-    title = "The Assyrian Diaspora"
-    desc = "177020DESC"
-    picture = "ASY_shiraz"
+	id = 177020
+	title = "The Assyrian Diaspora"
+	desc = "177020DESC"
+	picture = "ASY_shiraz"
 
-    trigger = {
+	trigger = {
 		tag = ASY
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 90
+	mean_time_to_happen = {
+		days = 90
 		modifier = {
-            factor = 0.1
-            month = 6
-        }
+			factor = 0.1
+			month = 6
+		}
 		modifier = {
-            factor = 0.01
-            year = 1837
-        }
-    }
+			factor = 0.01
+			year = 1837
+		}
+	}
 
 	option = {
-        name = "Assyria protects its sons."
+		name = "Assyria protects its sons."
 		set_country_flag = ASY_iran_available
 		research_points = 500
 		923 = {
@@ -666,19 +670,19 @@ country_event = {
 		}
 		add_country_modifier = { name = ASY_persian_refugees duration = 1825 }
 		new_decisions_tt = {}
-    }
+	}
 }
 
 country_event = {
-    id = 177021
-    title = "Greek Military Mission arrives in Nineveh"
-    desc = "177021DESC"
-    picture = "ASY_military_mission"
+	id = 177021
+	title = "Greek Military Mission arrives in Nineveh"
+	desc = "177021DESC"
+	picture = "ASY_military_mission"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Thank you Uncle Samouil!"
+		name = "Thank you Uncle Samouil!"
 		treasury = 15000
 		artillery = 10
 		canned_food = 25
@@ -692,9 +696,9 @@ country_event = {
 		}
 		random_owned = {
 			limit = {
-				exists = BYZ
+				exists = RHO
 			}
-			BYZ = { diplomatic_influence = { who = ASY value = 100 } relation = { who = ASY value = 100 } }
+			RHO = { diplomatic_influence = { who = ASY value = 100 } relation = { who = ASY value = 100 } }
 		}
 		random_owned = {
 			limit = {
@@ -704,30 +708,30 @@ country_event = {
 		}
 		add_country_modifier = { name = ASY_conquest_of_persia_modf duration = 1825 }
 		ASY_persia_warning_tt = {}
-    }
+	}
 }
 
 country_event = {
-    id = 177022
-    title = "Collapse of the Assyrian state"
-    desc = "177022DESC"
-    picture = "taiping_defeated"
+	id = 177022
+	title = "Collapse of the Assyrian state"
+	desc = "177022DESC"
+	picture = "taiping_defeated"
 
-    trigger = {
+	trigger = {
 		tag = ASY
 		has_country_flag = ASY_persia_conquest
 		NOT = { has_country_modifier = ASY_conquest_of_persia_modf }
 		NOT = { all_core = { owned_by = THIS } }
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 10
-    }
+	mean_time_to_happen = {
+		days = 10
+	}
 
 	option = {
-        name = "Today's lesson: decapitation is only as effective if you're not fighting a hydra."
+		name = "Today's lesson: decapitation is only as effective if you're not fighting a hydra."
 		prestige = -50
 		remove_random_economic_reforms = 1
 		remove_random_military_reforms = 1
@@ -764,19 +768,19 @@ country_event = {
 			remove_core = ASY
 		}
 		clr_country_flag = ASY_persia_conquest
-    }
+	}
 }
 
 country_event = {
-    id = 177023
-    title = "Elections of the King of Persia"
-    desc = "177023DESC"
-    picture = "ASY_king_elections"
+	id = 177023
+	title = "Elections of the King of Persia"
+	desc = "177023DESC"
+	picture = "ASY_king_elections"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "An Eshaya!"
+		name = "An Eshaya!"
 		PER_eshaya_tt = {}
 		change_tag = PER
 		add_accepted_culture = persian
@@ -798,11 +802,11 @@ country_event = {
 		3428 = { add_core = ASY }
 		3325 = { add_core = ASY }
 		set_country_flag = PER_absolute
-    }
+	}
 	
 	#Zazoyo
 	option = {
-        name = "A Zazoyo!"
+		name = "A Zazoyo!"
 		PER_zazoyo_tt = {}
 		change_tag = PER
 		add_accepted_culture = persian
@@ -824,11 +828,11 @@ country_event = {
 		3428 = { add_core = ASY }
 		3325 = { add_core = ASY }
 		set_country_flag = PER_semiabsolute
-    }
+	}
 	
 	#Qavam
 	option = {
-        name = "A Qavam!"
+		name = "A Qavam!"
 		PER_qavam_tt = {}
 		change_tag = PER
 		add_accepted_culture = persian
@@ -850,19 +854,19 @@ country_event = {
 		3428 = { add_core = ASY }
 		3325 = { add_core = ASY }
 		set_country_flag = PER_constitutional
-    }
+	}
 }
 
 country_event = {
-    id = 177024
-    title = "Synod convenes in $CAPITAL$"
-    desc = "177024DESC"
-    picture = "ASY_council"
+	id = 177024
+	title = "Synod convenes in $CAPITAL$"
+	desc = "177024DESC"
+	picture = "ASY_council"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "We will enter communion with the Greek Church."
+		name = "We will enter communion with the Greek Church."
 		random_owned = {
 			limit = {
 				owner = { has_country_flag = PER_semiabsolute }
@@ -879,9 +883,9 @@ country_event = {
 		}
 		random_owned = {
 			limit = {
-				exists = BYZ
+				exists = RHO
 			}
-			BYZ = { relation = { who = THIS value = 100 } }
+			RHO = { relation = { who = THIS value = 100 } }
 		}
 		random_owned = {
 			limit = {
@@ -914,28 +918,28 @@ country_event = {
 		ai_chance = {
 			factor = 10
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_productivity
-            }
+				nationalvalue = nv_productivity
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_autocracy
-            }
+				nationalvalue = nv_autocracy
+			}
 			modifier = {
-                factor = 100
-				in_sphere = BYZ
-            }
+				factor = 100
+				in_sphere = RHO
+			}
 			modifier = {
-                factor = 100
+				factor = 100
 				in_sphere = GRE
-            }
+			}
 		}
-    }
+	}
 	
 	option = {
-        name = "We will enter communion with the Roman Church."
+		name = "We will enter communion with the Roman Church."
 		random_owned = {
 			limit = {
 				owner = { has_country_flag = PER_constitutional }
@@ -943,15 +947,15 @@ country_event = {
 			owner = {
 				PER_constitutional_reward_tt = {}
 				prestige = 10
-				plurality = 20
+				any_pop = { militancy = -3 }
 				add_country_modifier = { name = PER_catholic_alliance duration = -1 }
 			}
 		}
 		random_owned = {
 			limit = {
-				exists = BYZ
+				exists = RHO
 			}
-			BYZ = { relation = { who = THIS value = -100 } }
+			RHO = { relation = { who = THIS value = -100 } }
 		}
 		random_owned = {
 			limit = {
@@ -984,28 +988,28 @@ country_event = {
 		ai_chance = {
 			factor = 5
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_autocracy
-            }
+				nationalvalue = nv_autocracy
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_order
-            }
+				nationalvalue = nv_order
+			}
 			modifier = {
-                factor = 0
-				vassal_of = BYZ
-            }
+				factor = 0
+				vassal_of = RHO
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				vassal_of = GRE
-            }
+			}
 		}
-    }
+	}
 	
 	option = {
-        name = "We will reaffirm the Nestorian theology and remain independent."
+		name = "We will reaffirm the Nestorian theology and remain independent."
 		random_owned = {
 			limit = {
 				owner = { has_country_flag = PER_absolute }
@@ -1020,9 +1024,9 @@ country_event = {
 		}
 		random_owned = {
 			limit = {
-				exists = BYZ
+				exists = RHO
 			}
-			BYZ = { relation = { who = THIS value = -50 } }
+			RHO = { relation = { who = THIS value = -50 } }
 		}
 		random_owned = {
 			limit = {
@@ -1055,41 +1059,41 @@ country_event = {
 		ai_chance = {
 			factor = 1
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_productivity
-            }
+				nationalvalue = nv_productivity
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				tag = PER
-                nationalvalue = nv_order
-            }
+				nationalvalue = nv_order
+			}
 			modifier = {
-                factor = 50
+				factor = 50
 				is_greater_power = yes
-            }
+			}
 			modifier = {
-                factor = 0
-				vassal_of = BYZ
-            }
+				factor = 0
+				vassal_of = RHO
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				vassal_of = GRE
-            }
+			}
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177025
-    title = "Unification of the Syrias?"
-    desc = "177025DESC"
-    picture = "syria_map"
+	id = 177025
+	title = "Unification of the Syrias?"
+	desc = "177025DESC"
+	picture = "syria_map"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "A strong ally is better than another troublesome province."
+		name = "A strong ally is better than another troublesome province."
 		any_country = {
 			limit = {
 				tag = LBN
@@ -1115,117 +1119,117 @@ country_event = {
 		ai_chance = {
 			factor = 5
 			modifier = {
-                factor = 2
+				factor = 2
 				FROM = { is_greater_power = yes }
 				relation = { who = FROM value = 100 }
-            }
+			}
 			modifier = {
-                factor = 4
+				factor = 4
 				FROM = { in_sphere = THIS }
-            }
+			}
 			modifier = {
-                factor = 10
+				factor = 10
 				alliance_with = FROM
 				FROM = { ai = no }
-            }
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				NOT = { relation = { who = FROM value = 0 } }
-            }
+			}
 			modifier = {
-                factor = 0
+				factor = 0
 				897 = { is_core = THIS }
-            }
+			}
 		}
-    }
+	}
 	
 	option = {
-        name = "Asking for the entirety of Syria?! What audacity!"
+		name = "Asking for the entirety of Syria?! What audacity!"
 		FROM = { country_event = 177027 }
 		relation = { who = FROM value = -100 }
 		ai_chance = {
 			factor = 2
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177026
-    title = "The Syrias are united!"
-    desc = "The Greeks have accepted our plea for unification of the Aramaeans. We are now in control of both sides of the Euphrates!"
-    picture = "syria_map"
+	id = 177026
+	title = "The Syrias are united!"
+	desc = "The Greeks have accepted our plea for unification of the Aramaeans. We are now in control of both sides of the Euphrates!"
+	picture = "syria_map"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "What a wonderful ally we have."
+		name = "What a wonderful ally we have."
 		relation = { who = FROM value = 100 }
-    }
+	}
 }
 
 country_event = {
-    id = 177027
-    title = "The Greeks keep Syria"
-    desc = "Despite our compelling arguments, the Greeks have refused to allow unification of the Aramaeans. They intend to keep Syria to fulfill whatever imperialist desires they have."
-    picture = "syria_map"
+	id = 177027
+	title = "The Greeks keep Syria"
+	desc = "Despite our compelling arguments, the Greeks have refused to allow unification of the Aramaeans. They intend to keep Syria to fulfill whatever imperialist desires they have."
+	picture = "syria_map"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "We will take it by other means."
-    }
+		name = "We will take it by other means."
+	}
 }
 
 country_event = {
-    id = 177028
-    title = "Foundation of the University of $CAPITAL$"
-    desc = "177028DESC"
-    picture = "ASY_university_evt"
+	id = 177028
+	title = "Foundation of the University of $CAPITAL$"
+	desc = "177028DESC"
+	picture = "ASY_university_evt"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Fund the Social Sciences faculty."
+		name = "Fund the Social Sciences faculty."
 		treasury = -50000
 		tech_school = culture_tech_school
-    }
+	}
 	
 	option = {
-        name = "Fund the Economic Theory faculty."
+		name = "Fund the Economic Theory faculty."
 		treasury = -50000
 		tech_school = commerce_tech_school
-    }
+	}
 	
 	option = {
-        name = "Fund the Natural Sciences faculty."
+		name = "Fund the Natural Sciences faculty."
 		treasury = -50000
 		tech_school = industrial_tech_school
-    }
+	}
 }
 
 country_event = {
-    id = 177029
-    title = "Resitance to the new education system"
-    desc = "177029DESC"
-    picture = "ASY_unrest"
+	id = 177029
+	title = "Resitance to the new education system"
+	desc = "177029DESC"
+	picture = "ASY_unrest"
 
-    trigger = {
+	trigger = {
 		OR = {
 			tag = ASY
 			tag = PER
 		}
 		has_country_flag = culture_conversion
 		NOT = { has_country_modifier = ASY_resitance_to_conversion }
-    }
+	}
 
-    fire_only_once = yes
+	fire_only_once = yes
 
-    mean_time_to_happen = {
-        days = 30
-    }
+	mean_time_to_happen = {
+		days = 30
+	}
 
 	option = {
-        name = "You may resist, but your children will not."
+		name = "You may resist, but your children will not."
 		any_pop = {
 			limit = {
 				is_accepted_culture = no
@@ -1234,15 +1238,15 @@ country_event = {
 			consciousness = 2
 		}
 		add_country_modifier = { name = ASY_resitance_to_conversion duration = -1 }
-    }
+	}
 }
 
 province_event = {
-    id = 177030
-    title = "Nationalism takes hold in $STATE$"
-    desc = "177030DESC"
+	id = 177030
+	title = "Nationalism takes hold in $STATE$"
+	desc = "177030DESC"
 
-    trigger = {
+	trigger = {
 		OR = {
 			province_id = 3495
 			province_id = 1127
@@ -1265,34 +1269,34 @@ province_event = {
 		NOT = {
 			is_core = TUR
 		}
-    }
+	}
 	
-    mean_time_to_happen = {
-        days = 1440
-    }
+	mean_time_to_happen = {
+		days = 1440
+	}
 
 	option = {
-        name = "Terrible news for assimilation advocates."
+		name = "Terrible news for assimilation advocates."
 		add_core = TUR
 		add_province_modifier = { name = nationalist_agitation duration = 720 }
 		any_pop = { limit = { has_pop_culture = turki } militancy = 2 consciousness = 4 }
 		state_scope = {
-            any_owned = {
-                add_core = TUR
+			any_owned = {
+				add_core = TUR
 				add_province_modifier = { name = nationalist_agitation duration = 720 }
 				any_pop = { limit = { has_pop_culture = turki } militancy = 2 consciousness = 4 }
-            }
-        }
-    }
+			}
+		}
+	}
 }
 
 country_event = {
-    id = 177031
-    title = "Birth of Arab Nationalism"
-    desc = "177031DESC"
+	id = 177031
+	title = "Birth of Arab Nationalism"
+	desc = "177031DESC"
 	picture = "arab_nationalists"
 
-    trigger = {
+	trigger = {
 		OR = {
 			tag = ASY
 			tag = PER
@@ -1300,28 +1304,28 @@ country_event = {
 		has_country_modifier = ASY_resitance_to_conversion
 		invention = nostalgic_romanticism
 		NOT = { has_country_flag = ASY_arab_nationalism }
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 3650
+	mean_time_to_happen = {
+		days = 3650
 		modifier = {
-            factor = 0.1
-            exists = ARU
-        }
+			factor = 0.1
+			exists = ARA
+		}
 		modifier = {
-            factor = 0.5
-            year = 1890
-        }
+			factor = 0.5
+			year = 1890
+		}
 		modifier = {
-            factor = 0.1
-            year = 1900
-        }
-    }
+			factor = 0.1
+			year = 1900
+		}
+	}
 
 	option = {
-        name = "We defeated them once, we will defeat them again if needed."
+		name = "We defeated them once, we will defeat them again if needed."
 		any_pop = { limit = { has_pop_culture = mashriqi } militancy = 2 consciousness = 4 }
 		any_pop = { limit = { has_pop_culture = bedouin } militancy = 2 consciousness = 4 }
 		TUR_931 = { add_core = IRQ }
@@ -1345,16 +1349,16 @@ country_event = {
 			add_province_modifier = { name = nationalist_agitation duration = 720 }
 		}
 		set_country_flag = ASY_arab_nationalism
-    }
+	}
 }
 
 country_event = {
-    id = 177032
-    title = "Missionary rebirth in the Assyrian Church"
-    desc = "177032DESC"
+	id = 177032
+	title = "Missionary rebirth in the Assyrian Church"
+	desc = "177032DESC"
 	picture = "ASY_missionaries"
 
-    trigger = {
+	trigger = {
 		OR = {
 			AND = {
 				tag = ASY
@@ -1362,16 +1366,16 @@ country_event = {
 			}
 			tag = PER
 		}
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 365
-    }
+	mean_time_to_happen = {
+		days = 365
+	}
 
 	option = {
-        name = "The Eastern Martyrs smile at us!"
+		name = "The Eastern Martyrs smile at us!"
 		add_country_modifier = { name = religious_effort duration = 3650 }
 		any_pop = {
 			limit = {
@@ -1387,19 +1391,19 @@ country_event = {
 			}
 			owner = { new_decisions_tt = {} set_country_flag = PER_sword_and_fire_available }
 		}
-    }
+	}
 }
 
 country_event = {
-    id = 177033
-    title = "Zenith"
-    desc = "177033DESC"
+	id = 177033
+	title = "Zenith"
+	desc = "177033DESC"
 	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "A Kurdish state we were, a Kurdish state we will remain!"
+		name = "A Kurdish state we were, a Kurdish state we will remain!"
 		prestige = 15
 		add_accepted_culture = assyrian
 		add_accepted_culture = mashriqi
@@ -1408,10 +1412,10 @@ country_event = {
 		PER_1127 = { add_core = KDS }
 		1136 = { add_core = KDS }
 		add_country_modifier = { name = religious_effort duration = 3650 }
-    }
+	}
 	
 	option = {
-        name = "We are but a part of the greater whole. We must stake our claim to Iran!"
+		name = "We are but a part of the greater whole. We must stake our claim to Iran!"
 		KDS_canformiran_tt = {}
 		add_accepted_culture = persian
 		PER_1121 = { add_core = KDS }
@@ -1424,63 +1428,63 @@ country_event = {
 		set_country_flag = KDS_can_form_iran
 		set_country_flag = IRA_eat_assyria
 		add_country_modifier = { name = religious_effort duration = 3650 }
-    }
+	}
 }
 
 country_event = {
-    id = 177034
-    title = "A Kurdish Empire"
-    desc = "177034DESC"
+	id = 177034
+	title = "A Kurdish Empire"
+	desc = "177034DESC"
 	picture = "kurdistan"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Perhaps this day will be tomorrow."
+		name = "Perhaps this day will be tomorrow."
 		prestige = 5
 		any_pop = { militancy = -1 }
-    }
+	}
 }
 
 country_event = {
-    id = 177035
-    title = "The Turks revolt in Kirkuk!"
-    desc = "177035DESC"
-	picture = "kurdistan"
+	id = 177035
+	title = "The Turks revolt in Kirkuk!"
+	desc = "177035DESC"
+	picture = "turkoman_raid"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "Damn them!"
+		name = "Damn them!"
 		any_pop = { limit = { has_pop_culture = rumi } militancy = 4 }
-    }
+	}
 }
 
 country_event = {
-    id = 177036
-    title = "Trouble in Assyria"
-    desc = "177036DESC"
-	picture = "kurdistan"
+	id = 177036
+	title = "Trouble in Assyria"
+	desc = "177036DESC"
+	picture = "turkoman_raid"
 
-    trigger = {
+	trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		owns = 889
 		has_global_flag = RUM_liberate_gokyurt
 		NOT = { exists = ASY }
 		BTL = { owns = 923 }
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 1
-    }
+	mean_time_to_happen = {
+		days = 1
+	}
 
 	option = {
-        name = "How many times do we have to teach you this lesson, Turkoman?"
+		name = "How many times do we have to teach you this lesson, Turkoman?"
 		badboy = 7.5
 		war = {
 			target = BTL
@@ -1488,205 +1492,393 @@ country_event = {
 		}
 		any_pop = { limit = { has_pop_culture = rumi } militancy = 4 }
 		BTL = { country_event = 177037 }
-		set_country_flag = BYZ_assyria_war
+		set_country_flag = RHO_assyria_war
 		ai_chance = { factor = 1 modifier = { factor = 0 badboy = 0.7 } }
-    }
+	}
 	
-    option = {
-        name = "We're not saving these idiots again, even a Turkish state is preferable to them"
+	option = {
+		name = "We're not saving these idiots again, even a Turkish state is preferable to them"
 		prestige = -10
 		BTL = { country_event = 177038 }
 		any_pop = { militancy = 2 }
 		ai_chance = { factor = 1 modifier = { factor = 0 NOT = { badboy = 0.7 } } }
-    }
+	}
 }
 
 country_event = {
-    id = 177037
-    title = "The Second Mahiv"
-    desc = "177037DESC"
-	picture = "kurdistan"
+	id = 177037
+	title = "The Second Mahiv"
+	desc = "177037DESC"
+	picture = "turkoman_raid"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "To the last man."
-    }
+		name = "To the last man."
+	}
 }
 
 country_event = {
-    id = 177038
-    title = "An Awkward Silence"
-    desc = "177038DESC"
-	picture = "kurdistan"
+	id = 177038
+	title = "An Awkward Silence"
+	desc = "177038DESC"
+	picture = "turkoman_raid"
 
-    is_triggered_only = yes
+	is_triggered_only = yes
 
 	option = {
-        name = "It's afraid!"
-    }
+		name = "It's afraid!"
+	}
 }
 
 country_event = {
-    id = 177039
-    title = "End of the Blue Turks"
-    desc = "177039DESC"
-	picture = "kurdistan"
+	id = 177039
+	title = "End of the Blue Turks"
+	desc = "177039DESC"
+	picture = "turkoman_raid"
 
-    trigger = {
+	trigger = {
 		tag = BTL
 		government = absolute_empire
 		owns = 891
 		NOT = { owns = 923 }
 		war = no
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 30
-    }
+	mean_time_to_happen = {
+		days = 30
+	}
 
 	option = {
-        name = "The Rumi homeland is lost, perhaps this time forever."
+		name = "The Rumi homeland is lost, perhaps this time forever."
 		change_tag = KDS
 		primary_culture = kurdish
 		add_accepted_culture = rumi
 		government = theocracy
-    }
+	}
 }
 
 country_event = {
-    id = 177040
-    title = "Sunrise over Rumelia"
-    desc = "177040DESC"
-	picture = "kurdistan"
+	id = 177040
+	title = "Sunrise over Rumelia"
+	desc = "177040DESC"
+	picture = "turkoman_raid"
 
-    trigger = {
+	trigger = {
 		tag = BTL
 		government = absolute_empire
 		OR = {
-			BYZ = { has_country_flag = BYZ_assyria_war }
-			GRE = { has_country_flag = BYZ_assyria_war }
+			RHO = { has_country_flag = RHO_assyria_war }
+			GRE = { has_country_flag = RHO_assyria_war }
 		}
 		war = no
 		owns = 923
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 1
-    }
+	mean_time_to_happen = {
+		days = 1
+	}
 
 	option = {
-        name = "And this is just the beginning."
+		name = "And this is just the beginning."
 		prestige = 25
 		change_tag = RUM
 		research_points = 10000
 		add_country_modifier = { name = religious_effort duration = 3650 }
 		all_core = { remove_core = BTL }
-    }
+		set_country_flag = RUM_was_BTL
+	}
 }
 
 country_event = {
-    id = 177041
-    title = "Triumph of the Will"
-    desc = "177041DESC"
-	picture = "kurdistan"
+	id = 177041
+	title = "Triumph of the Will"
+	desc = "177041DESC"
+	picture = "karayamid"
 
-    trigger = {
+	trigger = {
 		has_country_modifier = exceptional_willpower
 		war = no
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 60
-    }
+	mean_time_to_happen = {
+		days = 60
+	}
 	
 	immediate = {
 		remove_country_modifier = exceptional_willpower
 	}
 
 	option = {
-        name = "It hurts."
+		name = "It hurts."
 		any_pop = { militancy = 5 consciousness = 5 }
 		war_exhaustion = 75
 		add_country_modifier = { name = wartime_recovery duration = 1825 }
-    }
+	}
 }
 
 country_event = {
-    id = 177042
-    title = "A Minority in Power"
-    desc = "177042DESC"
-	picture = "kurdistan"
+	id = 177042
+	title = "A Minority in Power"
+	desc = "177042DESC"
+	picture = "karayamid"
 
-    trigger = {
+	trigger = {
 		tag = BTL
 		primary_culture = rumi
 		has_country_flag = KDS_consolidate_lake_van
-    }
+	}
 	
 	fire_only_once = yes
 	
-    mean_time_to_happen = {
-        days = 30
-    }
+	mean_time_to_happen = {
+		days = 30
+	}
 
 	option = {
-        name = "More Turks will have to be made."
+		name = "More Turks will have to be made."
 		any_pop = { limit = { NOT = { has_pop_culture = rumi } } militancy = 2 }
 		set_country_flag = RUM_minority_gov
-    }
+	}
 }
 
 province_event = {
-    id = 177043
-    title = "New Tribes in $PROVINCENAME$"
-    desc = "177043DESC"
+	id = 177043
+	title = "New Tribes in $PROVINCENAME$"
+	desc = "177043DESC"
 
-    trigger = {
+	trigger = {
 		owner = { tag = BTL }
 		owner = { has_country_flag = RUM_minority_gov }
 		NOT = { year = 1860 }
 		NOT = { has_province_modifier = RUM_new_tribes }
 		any_pop = { has_pop_culture = rumi }
 		is_core = THIS
-    }
+	}
 	
-    mean_time_to_happen = {
-        days = 180
+	mean_time_to_happen = {
+		days = 180
 		modifier = {
-            factor = 2
-            owner = { any_owned_province = { has_province_modifier = RUM_new_tribes } }
-        }
+			factor = 2
+			owner = { any_owned_province = { has_province_modifier = RUM_new_tribes } }
+		}
 		modifier = {
-            factor = 2
-            owner = { war = yes }
-        }
+			factor = 2
+			owner = { war = yes }
+		}
 		modifier = {
-            factor = 4
-            year = 1850
-        }
+			factor = 4
+			year = 1850
+		}
 		modifier = {
-            factor = 1000
-            owner = {
+			factor = 1000
+			owner = {
 				OR = {
-					war_with = BYZ
+					war_with = RHO
 					war_with = GRE
 				}
 			}
-        }
-    }
+		}
+	}
 
 	option = {
-        name = "It's as if the Rum Sultanate is alive again."
+		name = "It's as if the Rum Sultanate is alive again."
 		owner = { research_points = 100 }
 		add_province_modifier = { name = RUM_new_tribes duration = 600 }
 		any_pop = { limit = { location = { NOT = { pop_majority_culture = rumi } } has_pop_culture = rumi } reduce_pop = 1.25 }
 		any_pop = { limit = { location = { pop_majority_culture = rumi } has_pop_culture = rumi } reduce_pop = 1.1 }
-    }
+	}
+}
+
+country_event = {
+	id = 177044
+	title = "Rhomanioi Exiles"
+	desc = "177044DESC"
+	picture = "karayamid"
+
+	trigger = {
+		tag = RUM
+		has_country_flag = RUM_was_BTL
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+
+	option = {
+		name = "text"
+		set_country_flag = RUM_had_exiles
+	}
+}
+
+country_event = {
+	id = 177045
+	title = "A State, an Apparition"
+	desc = "177045DESC"
+	picture = "karayamid"
+
+	trigger = {
+		tag = RUM
+		has_country_flag = RUM_had_exiles
+		any_owned_province = { OR = { is_core = RHO is_core = GRE } }
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+
+	option = {
+		name = "Russia is the natural enemy of the Greeks."
+		#if russia is available, send them and event. if not, the option does nothing. if they decline, return back to this event, option is NOT available now
+		#if everyone declines every option says something in red text and closes the event
+	}
+	
+	option = {
+		name = "Al-Andalus will happily recognize us."
+	}
+	
+	option = {
+		name = "Gaels seem to like intervening in places."
+	}
+	
+	option = {
+		name = "I've heard Italy has some interests in the Eastern Mediterranean."
+	}
+}
+
+country_event = {
+	id = 177046
+	title = "Turkomans seek support"
+	desc = "177046DESC"
+	picture = "karayamid"
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "We have just been looking for an opportunity to mess with the Greeks."
+	}
+
+	option = {
+		name = "Savages, savages, barely even human!"
+	}
+}
+
+country_event = {
+	id = 177047
+	title = "$FROMCOUNTRY$ recognizes us"
+	desc = "177047DESC"
+	picture = "karayamid"
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "Rumelia now officially exists!"
+	}
+}
+
+country_event = {
+	id = 177048
+	title = "$FROMCOUNTRY$ refuses to recognize us"
+	desc = "177048DESC"
+	picture = "karayamid"
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "Onto the next option..."
+		#back to original event
+	}
+}
+
+country_event = {
+	id = 177049
+	title = "Kaisar-i-Rum"
+	desc = "177049DESC"
+	picture = "karayamid"
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = RUM
+		has_country_flag = RUM_had_exiles
+		OR = {
+			government = absolute_empire
+			government = absolute_monarchy
+		}
+	}
+	
+	option = {
+		name = "text"
+		#exiles bestow the title of kaisar-i-rum, tall anatolian modernist turkey, monarchy
+		#westernization
+	}
+}
+
+country_event = {
+	id = 177050
+	title = "Hizir I dies"
+	desc = "177050DESC"
+	picture = "karayamid"
+
+	trigger = {
+		tag = RUM
+		has_country_flag = RUM_had_exiles
+		civilized = yes
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 400
+	}
+	
+	option = {
+		name = "Turkoman elites successfully install his son on the throne."
+		#monarchy continues
+	}
+	
+	option = {
+		name = "Greek exiles make convincing arguments for collective governance."
+		#republic
+	}
+}
+
+country_event = {
+	id = 177051
+	title = "Karayamid, Rumelia"
+	desc = "177051DESC"
+	picture = "karayamid"
+
+	trigger = {
+		tag = RUM
+		has_country_flag = RUM_had_exiles
+		owns = 893
+		civilized = yes
+		OR = {
+			year = 1860
+			organized_factories = 1
+		}
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 100
+	}
+	
+	option = {
+		name = "text"
+		#rename, bonuses
+		#need to make room for the tribes that settle down, blow up the armenians
+	}
 }

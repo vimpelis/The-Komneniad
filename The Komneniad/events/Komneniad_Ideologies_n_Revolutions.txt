@@ -9,12 +9,12 @@ country_event = {
 		OR = {
 			tag = FRA
 			tag = OCC
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 			tag = BAV
 			tag = DAN
 			tag = ARE
-			tag = ZPD
+			tag = SLV
 			tag = LOM
 		}
     }
@@ -50,7 +50,7 @@ country_event = {
 		NOT = {
 			OR = {
 				tag = FRA
-				tag = BYZ
+				tag = RHO
 				tag = GRE
 			}
 		}
@@ -170,19 +170,5 @@ country_event = {
 				factor = 4
 			}
 		}
-    }
-}
-
-country_event = {
-    id = 180006
-    title = "End of the Revolution in $COUNTRY$"
-    desc = "180005DESC"
-    picture = "martletism"
-
-	is_triggered_only = yes
-
-    option = {
-        name = "A healthy society always gravitates towards political pluralism."
-		plurality = -100
     }
 }

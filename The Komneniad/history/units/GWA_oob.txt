@@ -1,22 +1,95 @@
+BRB = { value = -25 }
+NAG = { value = 200 truce_until = 1841.1.1 }
+BHO = { value = 200 }
+MEW = { value = 200 }
+SUR = { value = 50 }
+BUN = { value = -50 }
+AWA = { value = -200 }
+GAE = { value = -25 }
+KOL = { value = 100 }
+TNJ = { value = 50 }
+GOL = { value = 50 }
+SAU = { value = -200 }
+FRA = { value = -25 }
+MAR = { value = -200 }
+MYS = { value = -50 }
+
 army = {
-    name = "Army of Gwalior"
-    location = 1270
-    regiment = {
-        name = "1. Gwailor Contingent"
-        type = irregular
-        home = 1270
-    }
+	name = "Army of the Scindia Marathas"
+	location = 1264
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1270
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 3773
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 3775
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1269
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1269
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 3780
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 3781
+	}
+}
 
-    regiment = {
-        name = "2. Gwailor Contingent"
-        type = irregular
-        home = 1270
-    }
-
-    regiment = {
-        name = "3. Gwailor Contingent"
-        type = irregular
-        home = 1270
-    }
-
+army = {
+	name = "2nd Army"
+	location = 1270
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1264
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 3794
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1271
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3792
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 3779
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3777
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 3793
+	}
 }

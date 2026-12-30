@@ -11,7 +11,7 @@
     bureaucrats = {
         culture = sinhala
         religion = theravada
-        size = 150
+        size = 75
     }
 
     clergymen = {
@@ -29,7 +29,7 @@
     soldiers = {
         culture = sinhala
         religion = theravada
-        size = 750
+        size = 1500
     }
 
     farmers = {
@@ -47,7 +47,7 @@
     bureaucrats = {
         culture = tamil
         religion = hindu
-        size = 100
+        size = 50
     }
 
     clergymen = {
@@ -183,37 +183,37 @@
     }
 
     aristocrats = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
         size = 25
     }
 
     bureaucrats = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
-        size = 50
+        size = 25
     }
 
     clergymen = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
         size = 50
     }
 
     artisans = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
         size = 1100
     }
 
     soldiers = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
         size = 100
     }
 
     farmers = {
-        culture = anglo_saxon
+        culture = danish
         religion = protestant
         size = 675
     }
@@ -277,7 +277,7 @@
     labourers = {
         culture = tamil
         religion = hindu
-        size = 21000
+        size = 26000
     }
 }
 #Kandy (304000/76000 POPS)
@@ -341,7 +341,7 @@
     farmers = {
         culture = sinhala
         religion = theravada
-        size = 19825
+        size = 29825
     }
 
     aristocrats = {
@@ -371,7 +371,7 @@
     labourers = {
         culture = tamil
         religion = hindu
-        size = 22750
+        size = 12750
     }
 
     clergymen = {
@@ -479,33 +479,94 @@
 #Maldives (24000/6000 POPS) #now independent
 1325 = {
     aristocrats = {
-        culture = asian_minor
+        culture = sinhala
         religion = sunni
         size = 50
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = sinhala
         religion = sunni
         size = 50
     }
 
     artisans = {
-        culture = asian_minor
+        culture = sinhala
         religion = sunni
         size = 500
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = sinhala
         religion = sunni
         size = 75
     }
 
     farmers = {
-        culture = asian_minor
+        culture = sinhala
         religion = sunni
         size = 5325
     }
+}
+3698 = {
+    aristocrats = {
+        culture = sinhala
+        religion = theravada
+        size = 650
+    }
 
+    clergymen = {
+        culture = sinhala
+        religion = theravada
+        size = 650
+    }
+
+    artisans = {
+        culture = sinhala
+        religion = theravada
+        size = 3200
+    }
+
+    soldiers = {
+        culture = sinhala
+        religion = theravada
+        size = 575
+    }
+
+    farmers = {
+        culture = sinhala
+        religion = theravada
+        size = 60780
+    }
+}
+3699 = {
+    aristocrats = {
+        culture = sinhala
+        religion = theravada
+        size = 500
+    }
+
+    clergymen = {
+        culture = sinhala
+        religion = theravada
+        size = 500
+    }
+
+    artisans = {
+        culture = sinhala
+        religion = theravada
+        size = 2500
+    }
+
+    soldiers = {
+        culture = sinhala
+        religion = theravada
+        size = 500
+    }
+
+    farmers = {
+        culture = sinhala
+        religion = theravada
+        size = 36250
+    }
 }

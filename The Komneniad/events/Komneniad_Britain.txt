@@ -103,7 +103,7 @@ country_event = {
     picture = "ireland_poverty"
 
     trigger = {
-        tag = CLT
+        tag = GAE
 		any_owned_province = {
 			NOT = {
 				OR = {
@@ -190,7 +190,7 @@ country_event = {
 		ENG = { capital = 296 }
 		set_country_flag = english_uprising
 		set_global_flag = english_uprising
-		CLT = { set_country_flag = english_uprising }
+		GAE = { set_country_flag = english_uprising }
     }
 	option = {
         name = "For England!"
@@ -208,7 +208,7 @@ country_event = {
 		change_tag_no_core_switch = ENG
 		set_country_flag = english_uprising
 		set_global_flag = english_uprising
-		CLT = { set_country_flag = english_uprising }
+		GAE = { set_country_flag = english_uprising }
 		ai_chance = { factor = 0 }
     }
 }

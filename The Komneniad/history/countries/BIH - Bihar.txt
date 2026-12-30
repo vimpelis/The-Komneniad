@@ -1,11 +1,13 @@
-capital = 1247
-primary_culture = avadhi
-religion = hindu
+capital = 3734
+primary_culture = bihari
+culture = pashtun
+religion = sunni
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
-literacy = 0.1
-non_state_culture_literacy = 0.05
+prestige = 5
+literacy = 0.013
+non_state_culture_literacy = 0.01
 
 #Political Reforms
 slavery = no_slavery
@@ -37,12 +39,20 @@ border_policy = open_borders
 centralization = unitary
 colonial_policy = no_colonies
 
-set_country_flag = hindu_country
+set_country_flag = sunni_country
+
+foreign_weapons = yes_foreign_weapons
+foreign_artillery = yes_foreign_artillery
+monetary_reform = yes_monetary_reform
+
+#Technologies
+flintlock_rifles = 1
+bronze_muzzle_loaded_artillery = 1
 
 #Inventions
 modern_winemaking = yes
 
-ruling_party = BIH_conservative
+ruling_party = default_conservative
 upper_house = {
     fascist = 0
     liberal = 11
@@ -52,3 +62,10 @@ upper_house = {
     socialist = 0
     communist = 0
 }
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}
+
+oob = "BIH_oob.txt"

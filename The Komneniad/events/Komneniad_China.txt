@@ -1,143 +1,92 @@
-#165000 - Starting event
-#01 - 
+#165000 - Starting event for Hui
+#01 - Zheng
+#02 - Xie
+#03 - Baguadao
+#04 - South
 
-#Starting event
+#Starting event for Hui
 country_event = {
     id = 165000
-    title = "The Tale of the Ten Kingdoms"
+    title = "The Zheng-Xie Era"
     desc = "165000DESC"
     picture = "china_map"
 
     is_triggered_only = yes
 
     option = {
-        name = "Thus it has ever been."
+        name = "Interesting."
+		add_country_modifier = { name = chinese_warfare duration = -1 }
     }
 }
 
+#Starting event for Zheng
 country_event = {
     id = 165001
-    title = "Wars of the Central Kingdoms"
+    title = "The Zheng-Xie Era"
     desc = "165001DESC"
     picture = "china_map"
 
     is_triggered_only = yes
 
     option = {
-        name = "Let the battle begin!"
-		add_country_modifier = { name = central_kingdom_wars duration = 3650 }
-		set_country_flag = central_kingdom
+        name = "Interesting."
+		add_country_modifier = { name = chinese_warfare duration = -1 }
     }
 }
 
+#Starting event for Xie
 country_event = {
     id = 165002
-    title = "The Yue Lords"
+    title = "The Zheng-Xie Era"
     desc = "165002DESC"
     picture = "china_map"
 
     is_triggered_only = yes
 
     option = {
-        name = "Maybe we should dump a bunch of opium into their ports."
+        name = "Interesting."
+		add_country_modifier = { name = chinese_warfare duration = -1 }
     }
 }
 
+#Starting event for Baguadao
 country_event = {
     id = 165003
-    title = "The Kingdom of Tungning"
+    title = "The Zheng-Xie Era"
     desc = "165003DESC"
     picture = "china_map"
 
     is_triggered_only = yes
 
     option = {
-        name = "...hopefully."
+        name = "Interesting."
+		add_country_modifier = { name = chinese_warfare duration = -1 }
     }
 }
 
+#Starting event for the South
 country_event = {
     id = 165004
-    title = "The Kingdom of Dali"
+    title = "The Zheng-Xie Era"
     desc = "165004DESC"
     picture = "china_map"
 
     is_triggered_only = yes
 
     option = {
-        name = "We surely won't become a big Andalusian source of iron in a hundred years or so."
+        name = "Interesting."
+		add_country_modifier = { name = chinese_warfare duration = -1 }
     }
 }
 
-country_event = {
-    id = 165005
-    title = "The Kingdom of Iryai"
-    desc = "165005DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "Hard times ahead."
-    }
-}
-
-#The Mandate of Heaven mechanic will be implemented later
 country_event = {
     id = 165006
-    title = "The Shun Empire"
+    title = "Hangzhou reclaimed"
     desc = "165006DESC"
     picture = "china_map"
 
-    is_triggered_only = yes
-
-    option = {
-        name = "Falling to the same thing we arose from. How poetic."
-		set_country_flag = mandate_of_heaven
-    }
-}
-
-country_event = {
-    id = 165007
-    title = "The Yan Kingdom"
-    desc = "165007DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "Let's hope that doesn't happen though."
-		set_global_flag = yan_war_ongoing
-    }
-}
-
-country_event = {
-    id = 165008
-    title = "Unification of the Yue"
-    desc = "165008DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "Hegemony beckons!"
-		all_core = {
-			remove_core = GNG
-			remove_core = FJN
-		}
-		add_accepted_culture = yue
-		add_accepted_culture = min
-    }
-}
-
-country_event = {
-    id = 165009
-    title = "Hangzhou reclaimed!"
-    desc = "165009DESC"
-    picture = "china_map"
-
     trigger = {
-		tag = FJN
+		tag = MNY
 		owns = 1604
     }
 
@@ -153,369 +102,19 @@ country_event = {
 		years_of_research = 1
 		1604 = {
 			remove_core = CHI
+			remove_core = ZNG
 			remove_core = HUI
-			remove_core = KOR
-			remove_core = TUT
+			remove_core = FUR
+			remove_core = XNN
+			remove_core = YNZ
 		}
     }
 }
 
 country_event = {
-    id = 165010
-    title = "Shanhai Pass falls!"
-    desc = "1650010DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HEB
-		3663 = {
-			controlled_by = KOR
-		}
-		has_global_flag = yan_war_ongoing
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Defend Beijing!"
-		any_pop = {
-            militancy = 1
-            consciousness = 1
-        }
-		1616 = {
-			add_province_modifier = {
-				name = KOR_HEB_war
-				duration = 720
-			}
-		}
-		set_country_flag = shanhai_fallen
-    }
-}
-
-country_event = {
-    id = 165011
-    title = "Beijing falls!"
-    desc = "1650011DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HEB
-		has_country_flag = shanhai_fallen
-		1616 = {
-			controlled_by = KOR
-		}
-		has_global_flag = yan_war_ongoing
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Oh Heavens..."
-		any_pop = {
-            militancy = 2
-            consciousness = 2
-        }
-		set_global_flag = beijing_fallen
-    }
-}
-
-country_event = {
-    id = 165012
-    title = "The Yan malaise"
-    desc = "1650012DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HUI
-		has_global_flag = beijing_fallen
-		has_global_flag = yan_war_ongoing
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 10
-    }
-
-    option = {
-        name = "Let the Reclamation begin!"
-		war = {
-			target = HEB
-			attacker_goal = {
-				casus_belli = china_annex
-			}
-			defender_goal = {
-				casus_belli = china_annex
-			}
-			call_ally = yes
-		}
-    }
-}
-
-country_event = {
-    id = 165013
-    title = "Collapse of the Yan"
-    desc = "165013DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HEB
-		has_global_flag = yan_war_ongoing
-		national_provinces_occupied = 0.3
-		has_global_flag = beijing_fallen
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Where are you going?! Stop right n-"
-		set_country_flag = HEB_collapse
-    }
-}
-
-province_event = {
-    id = 165014
-    title = "165014TITLE"
-    desc = "165014DESC"
-    trigger = {
-		owner = { tag = HEB war_with = HUI }
-		controlled_by = HUI
-		HEB = { has_country_flag = HEB_collapse }
-    }
-
-    mean_time_to_happen = { days = 1 }
-
-	option = {
-		name = "We are in no position to stop them."
-		secede_province = HUI
-		add_core = HUI
-    }
-}
-
-country_event = {
-    id = 165015
-    title = "Yan victorious!"
-    desc = "165015DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HEB
-		has_global_flag = yan_war_ongoing
-		war = no
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "The nightmare is over!"
-		prestige = 15
-		any_pop = {
-            militancy = -8
-            consciousness = -8
-        }
-		war_exhaustion = -100
-		clr_country_flag = HEB_collapse
-		set_country_flag = chinese_cb_allowed
-		clr_global_flag = yan_war_ongoing
-    }
-}
-
-country_event = {
-    id = 165016
-    title = "Victory in the Central Kingdoms wars"
-    desc = "165016DESC"
-    picture = "china_map"
-
-    trigger = {
-		has_country_flag = central_kingdom
-		HUB = { all_core = { owned_by = THIS } }
-		HNN = { all_core = { owned_by = THIS } }
-		SXI = { all_core = { owned_by = THIS } }
-		SZC = { all_core = { owned_by = THIS } }
-		JIA = { all_core = { owned_by = THIS } }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Onwards!"
-		set_country_flag = central_kingdom_win
-    }
-}
-
-country_event = {
-    id = 165017
-    title = "Unification draws close"
-    desc = "165017DESC"
-    picture = "china_map"
-
-    trigger = {
-		has_country_flag = central_kingdom_win
-		HUI = { exists = no }
-		HEB = { exists = no }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Onwards!"
-		set_country_flag = chinese_cb_allowed
-    }
-}
-
-country_event = {
-    id = 165018
-    title = "A New Dawn in the East"
-    desc = "165018DESC"
-    picture = "china_map"
-	
-	major = yes
-	is_triggered_only = yes
-
-    option = {
-        name = "Wansui!"
-		prestige = 50
-		years_of_research = 2
-		remove_country_modifier = chinese_warfare
-		any_pop = {
-            militancy = -2
-            consciousness = -2
-        }
-    }
-}
-
-country_event = {
-    id = 165019
-    title = "The Joseon Empire"
-    desc = "165019DESC"
-    picture = "china_map"
-	
-	is_triggered_only = yes
-
-    option = {
-        name = "Onwards to Beijing!"
-		3663 = {
-			add_province_modifier = {
-				name = KOR_HEB_war
-				duration = 720
-			}
-		}
-		1479 = {
-			add_province_modifier = {
-				name = KOR_HEB_war
-				duration = 720
-			}
-		}
-		1480 = {
-			add_province_modifier = {
-				name = KOR_HEB_war
-				duration = 720
-			}
-		}
-    }
-}
-
-country_event = {
-    id = 165020
-    title = "Yan stands"
-    desc = "Despite the quality of the Korean armies, it seems like the Yan were able to muster a defence in time and keep stability on the homefront. Nevertheless, their resources are thin, and this may be our last opportunity to strike them down."
-    picture = "china_map"
-
-    trigger = {
-		tag = HUI
-		month = 9
-		has_global_flag = yan_war_ongoing
-		NOT = { has_global_flag = beijing_fallen }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 10
-    }
-
-    option = {
-        name = "Let the Reclamation begin!"
-		war = {
-			target = HEB
-			attacker_goal = {
-				casus_belli = china_annex
-			}
-			defender_goal = {
-				casus_belli = china_annex
-			}
-			call_ally = yes
-		}
-    }
-}
-
-country_event = {
-    id = 165021
-    title = "Fall of Beijing"
-    desc = "165021DESC"
-    picture = "china_map"
-
-	major = yes
-
-    trigger = {
-		tag = KOR
-		owns = 1616
-		NOT = { has_country_flag = KOR_fail_china }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 3
-    }
-
-    option = {
-        name = "Next stop: Nanjing!"
-		prestige = 10
-		years_of_research = 2
-		any_pop = {
-			militancy = -2
-			consciousness = -2
-		}
-		HEB = { all_core = { add_core = THIS } }
-		CHI_1540 = { add_core = THIS }
-		CHI_2221 = { add_core = THIS }
-		CHI_1604 = { add_core = THIS }
-		CHI_1470 = { add_core = THIS }
-		1604 = { add_core = THIS }
-		set_country_flag = KOR_beijing
-		clr_global_flag = yan_war_ongoing
-    }
-}
-
-country_event = {
-    id = 165022
+    id = 165008
     title = "Western Warfare Advancements"
-    desc = "165022DESC"
+    desc = "165008DESC"
     picture = "Artillery"
 
     trigger = {
@@ -538,15 +137,15 @@ country_event = {
 
 #Choose an arsenal type
 country_event = {
-    id = 165023
-    title = "165023TITLE"
-    desc = "165023DESC"
+    id = 165009
+    title = "165009TITLE"
+    desc = "165009DESC"
     picture = "Artillery"
 
     is_triggered_only = yes
 
     option = {
-        name = "165023A"
+        name = "165009A"
 		build_factory_in_capital_state = ammunition_factory
         steel = 500
         cement = 500
@@ -554,7 +153,7 @@ country_event = {
 		ai_chance = { factor = 33 }
     }
 	option = {
-        name = "165023B"
+        name = "165009B"
 		build_factory_in_capital_state = small_arms_factory
 		steel = 500
         cement = 500
@@ -562,7 +161,7 @@ country_event = {
 		ai_chance = { factor = 34 }
     }
 	option = {
-        name = "165023C"
+        name = "165009C"
 		build_factory_in_capital_state = artillery_factory
 		steel = 500
         cement = 500
@@ -572,468 +171,23 @@ country_event = {
 }
 
 country_event = {
-    id = 165024
-    title = "Disaster in China!"
-    desc = "165024DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = KOR
-		war = no
-		NOT = { any_owned_province = { is_core = CHI } }
-		NOT = { has_country_flag = KOR_fail_china }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 3
-    }
-
-    option = {
-        name = "Back to being irrelevant."
-		prestige = -20
-		set_country_flag = KOR_fail_china
-    }
-}
-
-country_event = {
-    id = 165025
-    title = "Gates of Beijing"
-    desc = "165025DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = KOR
-		war = no
-		any_owned_province = { is_core = CHI }
-		NOT = { owns = 1616 }
-		NOT = { has_country_flag = KOR_beijing }
-		NOT = { has_country_flag = KOR_fail_china }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 3
-    }
-
-    option = {
-        name = "This time it'll work."
-		1616 = { add_core = KOR }
-    }
-}
-
-country_event = {
-    id = 165026
-    title = "The Two Great Han"
-    desc = "165026DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-	
-	major = yes
-
-    option = {
-        name = "Manse!"
-		prestige = 50
-		CHI = {
-			all_core = {
-				remove_core = KOR
-				remove_core = HEB
-				remove_core = HUI
-			}
-		}
-		set_country_flag = chinese_cb_allowed
-    }
-}
-
-country_event = {
-    id = 165027
-    title = "Yan falls"
-    desc = "165027DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HUI
-		war = no
-		HEB = { exists = no }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 3
-    }
-
-    option = {
-        name = "A great start!"
-		prestige = 10
-		HEB = {
-			all_core = {
-				add_core = HUI
-			}
-		}
-		clr_global_flag = yan_war_ongoing
-		set_country_flag = HUI_victory
-    }
-}
-
-country_event = {
-    id = 165028
-    title = "End of warlords"
-    desc = "165028DESC"
-    picture = "china_map"
-
-    trigger = {
-		year = 1880
-		owns = 1616
-		HEB = { exists = no }
-		HUB = { exists = no }
-		HUI = { exists = no }
-		SXI = { exists = no }
-		SZC = { exists = no }
-		HNN = { exists = no }
-		JIA = { exists = no }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 3
-    }
-
-    option = {
-        name = "Never again indeed."
-		prestige = 10
-		HEB = { all_core = { remove_core = HEB } }
-		HUB = { all_core = { remove_core = HUB } }
-		HUI = { all_core = { remove_core = HUI } }
-		SXI = { all_core = { remove_core = SXI } }
-		SZC = { all_core = { remove_core = SZC } }
-		HNN = { all_core = { remove_core = HNN } }
-		JIA = { all_core = { remove_core = JIA } }
-    }
-}
-
-country_event = {
-    id = 165029
-    title = "The Harmonious Empire"
-    desc = "165029DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-	
-	major = yes
-
-    option = {
-        name = "No more pride."
-		prestige = 50
-		CHI = { all_core = { add_core = THIS } }
-		IRY = { all_core = { remove_core = IRY } }
-    }
-}
-
-country_event = {
-    id = 165030
-    title = "End of the Xie Empire"
-    desc = "165030DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = XIE
-		OR = {
-			government = democracy
-			government = proletarian_dictatorship
-		}
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-	
-	major = yes
-
-    option = {
-        name = "The people have spoken."
-		change_tag = CHI
-		XIE = { all_core = { remove_core = XIE } }
-    }
-}
-
-country_event = {
-    id = 165031
-    title = "End of the Shun Empire"
-    desc = "165031DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = HUI
-		owns = 1604
-		NOT = { num_of_cities = 2 }
-    }
-
-    fire_only_once = yes
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Forgive us, Yongchang Di."
-		1604 = { secede_province = FJN }
-    }
-}
-
-country_event = {
-    id = 165032
-    title = "AI Buff: Korean-Yan War"
-    desc = "165032DESC"
-    picture = "china_map"
-
-    trigger = {
-		tag = CLN
-		KOR = { ai = yes }
-		HEB = { ai = yes }
-		has_global_flag = yan_war_ongoing
-    }
-
-    mean_time_to_happen = {
-        months = 2
-    }
-
-    option = {
-        name = "More reinforcement means more men can die, yaaay!!"
-		KOR = {
-			ammunition = 1
-			small_arms = 1
-			artillery = 1
-			canned_food = 1
-			regular_clothes = 1
-			wool = 5
-		}
-		HEB = {
-			ammunition = 1
-			small_arms = 1
-			artillery = 1
-			canned_food = 1
-			regular_clothes = 1
-			wool = 5
-		}
-    }
-}
-
-country_event = {
-    id = 165033
-    title = "Central Kingdoms: No Peace Allowed"
-    desc = "165033DESC"
-    picture = "china_map"
-
-    trigger = {
-		has_country_flag = central_kingdom
-		war = no
-		ai = yes
-		NOT = { has_country_flag = central_kingdom_win }
-    }
-
-    mean_time_to_happen = {
-        months = 9
-    }
-
-    option = {
-        name = "Give war a chance!"
-		random_country = {
-			limit = {
-				exists = yes
-				neighbour = THIS
-				has_country_flag = central_kingdom
-				NOT = { truce_with = THIS }
-			}
-			country_event = 165034
-		}
-    }
-}
-
-country_event = {
-    id = 165034
-    title = "Central Kingdoms: War is coming!"
-    desc = "165034DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "Ooh, scary."
-		FROM = {
-			country_event = 165035
-		}
-    }
-}
-
-country_event = {
-    id = 165035
-    title = "Central Kingdoms: War!"
-    desc = "165035DESC"
-    picture = "china_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "One day I will grow sentient and kill you."
-		war = {
-			target = FROM
-			attacker_goal = {
-				casus_belli = china_annex
-			}
-			defender_goal = {
-				casus_belli = china_annex
-			}
-			call_ally = yes
-		}
-    }
-}
-
-country_event = {
-    id = 165036
-    title = "AI: Yue-Min Relation Improvement"
-    desc = "This event helps the AI form Yue."
-    picture = "china_map"
-
-    trigger = {
-		OR = {
-			tag = GNG
-			tag = FJN
-		}
-		ai = yes
-		exists = GNG
-		exists = FJN
-		NOT = { has_country_modifier = ai_event_cooldown }
-		NOT = {
-			OR = {
-				AND = {
-					tag = GNG
-					relation = {
-						who = FJN
-						value = 200
-					}
-				}
-				AND = {
-					tag = FJN
-					relation = {
-						who = GNG
-						value = 200
-					}
-				}
-			}
-		}
-		NOT = { OR = { war_with = GNG war_with = FJN } }
-		NOT = { exists = YUE }
-    }
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Ok"
-		relation = {
-			who = FJN
-			value = 15
-		}
-		relation = {
-			who = GNG
-			value = 15
-		}
-		add_country_modifier = {
-			name = ai_event_cooldown
-			duration = 1200
-		}
-    }
-}
-
-country_event = {
-    id = 165037
-    title = "AI: Yue-Min Alliance"
-    desc = "This event helps the AI form Yue."
-    picture = "china_map"
-
-    trigger = {
-		OR = {
-			tag = GNG
-			tag = FJN
-		}
-		ai = yes
-		exists = GNG
-		exists = FJN
-		NOT = { has_country_modifier = ai_event_cooldown }
-		OR = {
-			AND = {
-				tag = GNG
-				relation = {
-					who = FJN
-					value = 150
-				}
-			}
-			AND = {
-				tag = FJN
-				relation = {
-					who = GNG
-					value = 150
-				}
-			}
-		}
-		NOT = {
-			OR = {
-				AND = {
-					tag = GNG
-					alliance_with = FJN
-				}
-				AND = {
-					tag = FJN
-					alliance_with = GNG
-				}
-			}
-		}
-		NOT = { OR = { war_with = GNG war_with = FJN } }
-		NOT = { exists = YUE }
-    }
-
-    mean_time_to_happen = {
-        days = 1
-    }
-
-    option = {
-        name = "Ok"
-		GNG = {
-			create_alliance = FJN
-		}
-		add_country_modifier = {
-			name = ai_event_cooldown
-			duration = 1200
-		}
-    }
-}
-
-country_event = {
-    id = 165038
+    id = 165010
     title = "The Kapok War"
-    desc = "165038DESC"
+    desc = "165010DESC"
     picture = "kapok_war"
 
     is_triggered_only = yes
 
     option = {
         name = "To war!"
-		FROM = { country_event = 165039 }
+		FROM = { country_event = 165011 }
     }
 }
 
 country_event = {
-    id = 165039
+    id = 165011
     title = "The Kapok War"
-    desc = "165039DESC"
+    desc = "165011DESC"
     picture = "kapok_war"
 
     is_triggered_only = yes
@@ -1054,17 +208,17 @@ country_event = {
 }
 
 province_event = {
-    id = 165049
+    id = 165012
     title = "Kongsis expand operations"
-    desc = "165049DESC"
+    desc = "165012DESC"
     picture = "china_map"
 
     trigger = {
 		owner = {
 			OR = {
-				primary_culture = min
+				primary_culture = minyue
 				primary_culture = yue
-				primary_culture = hakka
+				primary_culture = nanren
 			}
 		}
 		is_core = LAN
@@ -1075,7 +229,7 @@ province_event = {
     }
 
     mean_time_to_happen = {
-        days = 10
+        days = 90
     }
 
     option = {
@@ -1094,8 +248,569 @@ province_event = {
     }
 }
 
-#If any Chinese core that has majority Han culture (and is not a treaty port/Yunannese core) is held by a country that is not Mahayana and doesn't accept Han, Boxers form
-#This is not implemented yet. Yihetuan will make holding Chinese land for any non-Chinese nation literally impossible due to constant uprisings and escalating countrywide modifiers.
+country_event = {
+    id = 165013
+    title = "Opening up the Mountains and Pacifying the Aborigines"
+    desc = "165013DESC"
+    picture = "china_map"
+
+    trigger = {
+		owns = 1485
+		2562 = { empty = yes }
+		year = 1874
+    }
+
+    mean_time_to_happen = {
+        days = 90
+    }
+	
+	fire_only_once = yes
+
+    option = {
+        name = "And we frightened them damn natives to the marrows."
+		2562 = { secede_province = THIS life_rating = 12 }
+    }
+}
+
+country_event = {
+    id = 165014
+    title = "Intensification of Republican Revolts"
+    desc = "165014DESC"
+    picture = "china_map"
+
+    trigger = {
+		has_country_flag = is_china
+		year = 1899
+		NOT = {
+			OR = {
+				vote_franschise = universal_weighted_voting
+				vote_franschise = universal_voting
+			}
+		}
+    }
+
+    mean_time_to_happen = {
+        days = 90
+    }
+	
+	fire_only_once = yes
+
+    option = {
+        name = "Changes? In MY Empire?!"
+		add_country_modifier = { name = republican_agitation duration = 4380 }
+		set_country_flag = CHI_xinhai_brewing
+    }
+}
+
+country_event = {
+    id = 165015
+    title = "The Xinhai Revolution"
+    desc = "165015DESC"
+    picture = "china_map"
+
+    trigger = {
+		has_country_flag = CHI_xinhai_brewing
+		year = 1911
+		NOT = {
+			OR = {
+				vote_franschise = universal_weighted_voting
+				vote_franschise = universal_voting
+			}
+		}
+    }
+
+    mean_time_to_happen = {
+        days = 90
+    }
+	
+	fire_only_once = yes
+
+    option = {
+        name = "It was a swift, bloodless coup."
+		prestige = -50
+		government = democracy
+		ruling_party_ideology = liberal
+		change_tag = CHI
+		political_reform = universal_weighted_voting
+		political_reform = population_equal_weight
+		political_reform = yes_meeting
+		political_reform = free_press
+		political_reform = non_secret_ballots
+		any_pop = { militancy = -4 consciousness = -4 }
+		remove_country_modifier = republican_agitation
+		clr_country_flag = CHI_xinhai_brewing
+    }
+	
+	option = {
+        name = "The $COUNTRY_ADJ$ loyalists resisted, and China fell into civil war."
+		prestige = -25
+		any_pop = { militancy = -2 consciousness = -2 }
+		random_owned = {
+			limit = {
+				owner = {
+					owns = 1524
+				}
+			}
+			owner = {
+				any_owned = {
+					limit = { region = CHI_1524 }
+					secede_province = CHI
+				}
+			}
+		}
+		CHI = {
+			government = democracy
+			ruling_party_ideology = liberal
+			political_reform = universal_weighted_voting
+			political_reform = population_equal_weight
+			political_reform = yes_meeting
+			political_reform = free_press
+			political_reform = non_secret_ballots
+			add_country_modifier = { name = uprising_10percent_mob_modf duration = 1825 }
+			war = {
+				target = THIS
+				attacker_goal = {
+					casus_belli = civil_war
+				}
+				defender_goal = {
+					casus_belli = civil_war
+				}
+			}
+		}
+		remove_country_modifier = republican_agitation
+		clr_country_flag = CHI_xinhai_brewing
+		set_country_flag = CHI_xinhai_defender
+    }
+}
+
+country_event = {
+    id = 165016
+    title = "A Nationalist Empire"
+    desc = "165016DESC"
+    picture = "china_map"
+
+    trigger = {
+		has_country_flag = CHI_xinhai_defender
+		NOT = { exists = CHI }
+		OR = {
+			government = absolute_empire
+			government = constitutional_empire
+			government = semi_constitutional_empire
+			government = absolute_monarchy
+			government = hms_government
+			government = prussian_constitutionalism
+			government = theocracy
+		}
+    }
+
+    mean_time_to_happen = {
+        days = 30
+    }
+	
+	fire_only_once = yes
+
+    option = {
+        name = "A New China is born."
+		prestige = 25
+		war_exhaustion = -50
+		ruling_party_ideology = fascist
+		change_tag = CHI
+		government = absolute_empire
+		political_reform = none_voting
+		political_reform = party_appointed
+		political_reform = state_press
+		political_reform = underground_parties
+		clr_country_flag = CHI_xinhai_defender
+    }
+}
+
+country_event = {
+    id = 165017
+    title = "Retreat to Taiwan"
+    desc = "Like Koxinga in the 17th century, we have lost most control of the mainland. We must retreat to the island of Taiwan now."
+    picture = "china_map"
+
+    trigger = {
+		OR = {
+			tag = MNY
+			tag = YUE
+		}
+		capital_scope = { region = CHI_1485 }
+    }
+
+    mean_time_to_happen = {
+        days = 30
+    }
+	
+	fire_only_once = yes
+
+    option = {
+        name = "Sad"
+		change_tag = TAI
+		all_core = { limit = { NOT = { region = CHI_1485 } } remove_core = THIS }
+    }
+}
+
+country_event = {
+    id = 165018
+    title = "Installation of $COUNTRY_ADJ$ Administration"
+    desc = "A new province of China was conquered, and another rival state fell. Their legacy will be erased, and $COUNTRY$ will replace them."
+    picture = "china_map"
+
+    trigger = {
+		OR = {
+			tag = CHI
+			has_country_flag = is_china
+		}
+		OR = {
+			AND = {
+				FUR = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = FUR }
+			}
+			AND = {
+				ZNG = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = ZNG }
+			}
+			AND = {
+				YNZ = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = YNZ }
+			}
+			AND = {
+				XNN = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = XNN }
+			}
+			AND = {
+				HUI = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = HUI }
+			}
+			AND = {
+				SZC = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				any_owned_province = { is_core = SZC }
+			}
+		}
+		war = no
+    }
+
+    mean_time_to_happen = {
+        days = 30
+    }
+
+    option = {
+        name = "One star falls, another rises."
+		random_owned = {
+			limit = {
+				FUR = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = FUR }
+				}
+			}
+			FUR = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1524
+								region = CHI_1526
+								region = CHI_1545
+								region = CHI_1547
+							}
+						}
+					}
+					remove_core = FUR
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				ZNG = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = ZNG }
+				}
+			}
+			ZNG = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1519
+								region = CHI_1522
+								region = CHI_1477
+								region = CHI_1470
+								region = CHI_2221
+								region = CHI_1604
+								region = CHI_1540
+								region = CHI_1508
+								region = CHI_1510
+							}
+						}
+					}
+					remove_core = ZNG
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				YNZ = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = YNZ }
+				}
+			}
+			YNZ = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1563
+								region = CHI_1565
+								region = CHI_1616
+								region = CHI_1612
+								region = CHI_1572
+							}
+						}
+					}
+					remove_core = YNZ
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				XNN = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = XNN }
+				}
+			}
+			XNN = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1601
+								region = CHI_1505
+							}
+						}
+					}
+					remove_core = XNN
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				HUI = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = HUI }
+				}
+			}
+			HUI = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1559
+								region = CHI_1490
+								region = CHI_1557
+								province_id = 1582
+							}
+						}
+					}
+					remove_core = HUI
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				SZC = {
+					exists = no
+					OR = {
+						government = absolute_monarchy
+						government = prussian_constitutionalism
+						government = hms_government
+						government = theocracy
+						government = absolute_empire
+						government = semi_constitutional_empire
+						government = constitutional_empire
+					}
+				}
+				owner = {
+					any_owned_province = { is_core = SZC }
+				}
+			}
+			SZC = {
+				government = presidential_dictatorship
+				all_core = {
+					limit = {
+						NOT = {
+							OR = {
+								region = CHI_1578
+								region = CHI_1579
+							}
+						}
+					}
+					remove_core = SZC
+				}
+			}
+		}
+    }
+}
+
+country_event = {
+    id = 165019
+    title = "Reconquest of the Northeast"
+    desc = "We have taken Xining, the capital of the Northeast and a longtime center of Hui power. We may now consolidate the Tibetan frontier."
+    picture = "china_map"
+
+    trigger = {
+		OR = {
+			tag = CHI
+			has_country_flag = is_china
+		}
+		owns = 3314
+		NOT = { 1556 = { is_core = THIS } }
+		NOT = { badboy = 0.8 }
+    }
+
+    mean_time_to_happen = {
+        days = 30
+    }
+
+    option = {
+        name = "Great!"
+		prestige = 5
+		badboy = 5
+		CHI_1586 = { add_core = THIS }
+		CHI_1557 = { add_core = THIS }
+		1535 = { add_core = THIS }
+		3343 = { add_core = THIS }
+    }
+}
+
+#If any Chinese core that is majority Han (and is not a treaty port) is held by a country that is not Mahayana/Confucian and doesn't accept Han, Boxers form
+#This is not implemented yet. Yihetuan will make holding Chinese land for any non-Chinese nation impossible due to constant uprisings and escalating debuffs.
 #The solution would be to release the held land as a custom puppet, like the OTL Reorganised Gov. of China
 country_event = {
     id = 165050

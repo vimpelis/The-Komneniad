@@ -1,62 +1,4 @@
 political_decisions = {
-    approach_for_liberation = {
-        picture = crusade
-        potential = {
-            is_vassal = yes
-            national_provinces_occupied = 0.75
-        }
-        allow = {
-            mass_politics = 1
-            capital_scope = {
-                controller = {
-                    war_with = THIS
-                    is_greater_power = yes
-                }
-            }
-            overlord = {
-                NOT = {
-                    relation = { who = THIS value = 0 }
-                    truce_with = THIS
-                }
-            }
-        }
-        effect = {
-            capital_scope = {
-                controller = {
-                    country_event = 9988800
-                }
-            }
-        }
-        ai_will_do = {
-            factor = 0.3
-            modifier = {
-                factor = 0
-                capital_scope = {
-                    controller = {
-                        OR = {
-                            NOT = {
-                                relation = { who = THIS value = -25 }
-                                ai = yes
-                            }
-                            NOT = {
-                                neighbour = THIS
-                                ai = no
-                            }
-                        }
-                    }
-                }
-            }
-            modifier = {
-                factor = 0
-                OR = {
-                    tag = ILD
-                    tag = IRO
-                }
-                overlord = { tag = CLT }
-            }
-        }
-    }
-	
 	force_vassal_freedom = {
 		picture = force_vassal_freedom
         potential = {
@@ -114,7 +56,7 @@ political_decisions = {
                     tag = IRO
                     tag = ILD
                 }
-                overlord = { tag = CLT }
+                overlord = { tag = GAE }
                 NOT = { revolt_percentage = 0.25 }
                 NOT = { average_militancy = 4 }
                 NOT = { capital_scope = { controlled_by_rebels = yes } }

@@ -1,9 +1,10 @@
-capital = 1313
+capital = 3703
 primary_culture = kannada
 religion = hindu
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
+prestige = 2
 literacy = 0.01
 non_state_culture_literacy = 0.01
 
@@ -71,5 +72,10 @@ oob = "MYS_oob.txt"
 
 govt_flag = {
 	government = absolute_monarchy
+	flag = theocracy
+}
+
+govt_flag = {
+	government = colonial_company
 	flag = theocracy
 }

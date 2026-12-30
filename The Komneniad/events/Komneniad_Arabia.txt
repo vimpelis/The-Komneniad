@@ -1,14 +1,49 @@
-#Starting event
+#Death
 country_event = {
     id = 168000
-    title = "Arabia under Wahhabism"
+    title = "Collapse of the Emirate of Diriyah"
     desc = "168000DESC"
     picture = "arab_revolt"
 
-    is_triggered_only = yes
+    trigger = {
+		tag = NEJ
+		government = absolute_empire
+		has_recently_lost_war = yes
+    }
+
+    fire_only_once = yes
+
+    mean_time_to_happen = {
+        days = 1
+    }
 
     option = {
-        name = "text"
+        name = "The House of Saud takes over."
+		neutrality = yes
+		government = absolute_monarchy
+		all_core = { remove_core = NEJ }
+		1159 = { add_core = NEJ }
+		1157 = { add_core = NEJ }
+		1164 = { add_core = NEJ }
+		1163 = { add_core = NEJ }
+		2586 = { add_core = NEJ }
+		3384 = { add_core = NEJ }
+		release = HAL
+		release = HDJ
+		release = NAJ
+		release = YEM
+		release = QAT
+		release = HAJ
+		release = MUS
+		release = IRQ
+		release = JOR
+		release = SYR
+		release = EGY
+		end_war = YEM
+		end_war = HDJ
+		end_war = NAJ
+		ruling_party_ideology = conservative
+		set_global_flag = NEJ_dead
     }
 }
 
@@ -19,7 +54,7 @@ country_event = {
     picture = "arab_revolt"
 
     trigger = {
-		tag = ARA
+		tag = NEJ
 		owns = 1178
 		war = no
 		NOT = { year = 1845 }
@@ -34,10 +69,10 @@ country_event = {
 
     option = {
         name = "They will calm down in time."
-		2538 = { add_province_modifier = { name = ARA_yemen_resistance duration = 3650 } add_core = ARA }
-		1110 = { add_province_modifier = { name = ARA_yemen_resistance duration = 3650 } add_core = ARA }
-		1178 = { add_province_modifier = { name = ARA_yemen_resistance duration = 3650 } add_core = ARA }
-		1179 = { add_core = ARA }
+		2538 = { add_province_modifier = { name = NEJ_yemen_resistance duration = 3650 } add_core = NEJ }
+		1110 = { add_province_modifier = { name = NEJ_yemen_resistance duration = 3650 } add_core = NEJ }
+		1178 = { add_province_modifier = { name = NEJ_yemen_resistance duration = 3650 } add_core = NEJ }
+		1179 = { add_core = NEJ }
     }
 }
 
@@ -49,8 +84,8 @@ country_event = {
 
     trigger = {
 		tag = HDJ
-		vassal_of = ARA
-		ARA = { war = no }
+		vassal_of = NEJ
+		NEJ = { war = no }
 		NOT = { year = 1845 }
     }
 
@@ -61,9 +96,9 @@ country_event = {
     }
 
     option = {
-        name = "text"
+        name = "The Wahhabis must go."
 		any_pop = { militancy = 1 consciousness = 1 }
-		EGY = { country_event = 168003 }
+		EGY = { country_event = { id = 168003 days = 3 } }
     }
 }
 
@@ -79,7 +114,7 @@ country_event = {
         name = "Wahhabism must be fought at any opportunity!"
 		treasury = -10000
 		set_global_flag = EGY_supported_HDJ
-		FROM = { country_event = 168004 }
+		FROM = { country_event = { id = 168004 days = 3 } }
 		ai_chance = {
             factor = 90
 			modifier = {
@@ -91,7 +126,7 @@ country_event = {
 	
 	option = {
         name = "We can't spare the funds."
-		FROM = { country_event = 168005 }
+		FROM = { country_event = { id = 168005 days = 3 } }
 		ai_chance = {
             factor = 10
         }
@@ -100,14 +135,14 @@ country_event = {
 
 country_event = {
     id = 168004
-    title = "Egypt supports al-Muttalib"
+    title = "Egypt supports Abd al-Muttalib"
     desc = "168004DESC"
     picture = "arab_revolt"
 
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "We shall be ready in a month."
 		country_event = { id = 168006 days = 30 }
     }
 }
@@ -121,39 +156,30 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Nonetheless, we shall be ready in a month."
 		country_event = { id = 168006 days = 30 }
     }
 }
 
 country_event = {
     id = 168006
-    title = "Coup in Mecca"
+    title = "Explusion of the Wahhabis"
     desc = "168006DESC"
     picture = "arab_revolt"
 
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Serves them right."
 		random_owned = {
 			limit = { owner = { has_global_flag = EGY_supported_HDJ } }
 			owner = { treasury = 5000 small_arms = 60 canned_food = 60 regular_clothes = 60 ammunition = 60 }
-		}
-		ARA = { release_vassal = HDJ }
-		war = {
-			target = ARA
-			attacker_goal = {
-				casus_belli = acquire_all_cores
-				country = HDJ
-			}
-			defender_goal = { casus_belli = annex_core_country }
 		}
 		add_country_modifier = {
 			name = HDJ_mob_modifier
 			duration = 1825
 		}
-		ARA = { country_event = 168007 }
+		NEJ = { country_event = { id = 168007 days = 3 } }
     }
 }
 
@@ -167,9 +193,20 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "We will put the Emir's head on a spike!"
+		release_vassal = HDJ
+		war = {
+			target = HDJ
+			attacker_goal = {
+				casus_belli = annex_core_country
+			}
+			defender_goal = { 
+				casus_belli = acquire_all_cores
+				country = HDJ
+			}
+		}
 		add_country_modifier = {
-			name = ARA_mob_modifier
+			name = NEJ_mob_modifier
 			duration = 1825
 		}
     }
@@ -186,7 +223,7 @@ country_event = {
     option = {
         name = "We do not want it, but we have to."
 		add_country_modifier = {
-			name = ARA_mob_modifier
+			name = NEJ_mob_modifier
 			duration = 1825
 		}
 		HDJ = {
@@ -197,12 +234,12 @@ country_event = {
                 call_ally = yes
             }
         }
-		FROM = { country_event = { id = 168009 days = 1 } }
+		FROM = { country_event = { id = 168009 days = 3 } }
     }
 	
 	option = {
         name = "Not our problem. If they come, they come."
-		FROM = { country_event = 168010 }
+		FROM = { country_event = { id = 168010 days = 3 } }
 		ai_chance = { factor = 0 }
     }
 }
@@ -216,7 +253,7 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Any help is good."
 		release_vassal = NAJ
     }
 }
@@ -230,7 +267,7 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Whatever."
     }
 }
 
@@ -242,11 +279,11 @@ country_event = {
     picture = "arab_revolt"
 
     trigger = {
-		tag = ARA
+		tag = NEJ
 		war_with = HDJ
 		owns = 1110
 		NOT = { year = 1850 }
-		NOT = { has_global_flag = ARA_dead }
+		NOT = { has_global_flag = NEJ_dead }
     }
 	
 	fire_only_once = yes
@@ -256,7 +293,7 @@ country_event = {
     }
 
     option = {
-        name = "text"
+        name = "Yemen will be pacified."
 		1110 = { secede_province = YEM }
 		YEM = {
 			government = absolute_empire
@@ -287,32 +324,6 @@ country_event = {
 }
 
 country_event = {
-    id = 168012
-    title = "Yemeni Call for Uprising"
-    desc = "168012DESC"
-    picture = "arab_revolt"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "text"
-    }
-}
-
-country_event = {
-    id = 168013
-    title = "al-Hudaydah joins the rebels"
-    desc = "168013DESC"
-    picture = "arab_revolt"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "No worries, we still control Sana'a."
-    }
-}
-
-country_event = {
     id = 168014
     title = "Victory of the Faithful"
     desc = "168014DESC"
@@ -321,8 +332,8 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
-		ARA = { country_event = 168150 }
+        name = "We knew it was possible."
+		NEJ = { country_event = 168000 }
 		remove_country_modifier = HDJ_mob_modifier
     }
 }
@@ -334,11 +345,11 @@ country_event = {
     picture = "arab_revolt"
 
     trigger = {
-		tag = ARA
+		tag = NEJ
 		war = no
 		NOT = { exists = HDJ }
-		NOT = { has_global_flag = ARA_dead }
-		NOT = { has_country_flag = ARA_unification_call }
+		NOT = { has_global_flag = NEJ_dead }
+		NOT = { has_country_flag = NEJ_unification_call }
     }
 
     fire_only_once = yes
@@ -348,11 +359,21 @@ country_event = {
     }
 
     option = {
-        name = "text"
+        name = "Our armies will reach them too."
 		prestige = 5
 		any_pop = { militancy = -1 }
-		remove_country_modifier = ARA_mob_modifier
-		set_country_flag = ARA_conquered_arabia
+		random_country = {
+			limit = {
+				tag = NAJ
+				vassal_of = THIS
+			}
+			annex_to = NEJ
+		}
+		1161 = { add_core = NEJ }
+		1180 = { add_core = NEJ }
+		1145 = { add_core = NEJ }
+		remove_country_modifier = NEJ_mob_modifier
+		set_country_flag = NEJ_conquered_arabia
     }
 }
 
@@ -367,7 +388,7 @@ country_event = {
 			tag = YEM
 			tag = NAJ
 		}
-		has_global_flag = ARA_dead
+		has_global_flag = NEJ_dead
 		war = no
 		OR = {
 			ai = no
@@ -385,18 +406,18 @@ country_event = {
     }
 
     option = {
-        name = "text"
+        name = "There can only be one Yemen!"
 		YEM = {
-			set_country_flag = YEM_eat_najran
-			YEM_1178 = { add_core = YEM }
-			1161 = { add_core = YEM }
-			1145 = { add_core = YEM }
 			war = {
 				target = NAJ
 				attacker_goal = { casus_belli = conquest_any }
 				defender_goal = { casus_belli = conquest_any }
 				call_ally = yes
 			}
+			set_country_flag = YEM_eat_najran
+			YEM_1178 = { add_core = YEM }
+			1161 = { add_core = YEM }
+			1145 = { add_core = YEM }
 		}
 		NAJ = {
 			set_country_flag = NAJ_yemen_available
@@ -416,7 +437,7 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Let's do it!"
 		YEM_1412 = { add_core = THIS }
 		MUS = {
 			any_owned = {
@@ -437,7 +458,7 @@ country_event = {
 	}
 	
 	option = {
-        name = "text"
+        name = "We don't care about Hadramaut."
 		prestige = -5
 		any_pop = { militancy = 1 consciousness = 1 }
 		ai_chance = { factor = 5 }
@@ -453,7 +474,7 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "text"
+        name = "Treason!"
 		war = {
 			target = FROM
 			attacker_goal = {
@@ -465,7 +486,7 @@ country_event = {
 	}
 	
 	option = {
-        name = "text"
+        name = "We can't fight them now. Let's save what we have."
 		prestige = -10
 		any_pop = { militancy = 2 consciousness = 2 }
 		ai_chance = { factor = 0 }
@@ -485,7 +506,7 @@ country_event = {
 		}
 		war = no
 		is_vassal = no
-		has_country_flag = ARA_bedouin_leadership
+		has_country_flag = NEJ_bedouin_leadership
     }
 
     fire_only_once = yes
@@ -605,62 +626,157 @@ country_event = {
 
     option = {
         name = "Oh well."
-		910 = { remove_core = NEJ remove_core = HAL remove_core = ARA }
-		907 = { remove_core = NEJ remove_core = HAL remove_core = ARA }
-		2321 = { remove_core = NEJ remove_core = HAL remove_core = ARA }
-		931 = { remove_core = NEJ remove_core = HAL remove_core = ARA }
-		3404 = { remove_core = NEJ remove_core = HAL remove_core = ARA }
+		910 = { remove_core = NEJ remove_core = HAL remove_core = NEJ }
+		907 = { remove_core = NEJ remove_core = HAL remove_core = NEJ }
+		2321 = { remove_core = NEJ remove_core = HAL remove_core = NEJ }
+		931 = { remove_core = NEJ remove_core = HAL remove_core = NEJ }
+		3404 = { remove_core = NEJ remove_core = HAL remove_core = NEJ }
 	}
 }
 
-#Death
 country_event = {
-    id = 168150
-    title = "Collapse of the Emirate of Diriyah"
-    desc = "168000DESC"
-    picture = "arab_revolt"
+    id = 168025
+    title = "Integration of the Andalusi"
+    desc = "We have conquered the center of Al-Andalus, Qurtuba. Thankfully, their bureaucracy will easily integrate with ours thanks to our shared customs, language and religion."
+    picture = "al_andalus"
 
     trigger = {
 		tag = ARA
-		government = absolute_empire
-		has_recently_lost_war = yes
-		NOT = { has_country_flag = ARA_unification_call }
+		has_country_flag = ARA_eternal_jihad
+		owns = 510
     }
 
     fire_only_once = yes
 
     mean_time_to_happen = {
-        days = 1
+        days = 10
     }
 
     option = {
-        name = "The House of Saud takes over."
-		all_core = { remove_core = ARA }
-		1159 = { add_core = NEJ }
-		1157 = { add_core = NEJ }
-		1164 = { add_core = NEJ }
-		1163 = { add_core = NEJ }
-		2586 = { add_core = NEJ }
-		3384 = { add_core = NEJ }
-		release = HAL
-		release = HDJ
-		release = NAJ
-		release = YEM
-		release = QAT
-		release = HAJ
-		release = MUS
-		release = IRQ
-		release = JOR
-		release = SYR
-		release = EGY
-		end_war = YEM
-		end_war = HDJ
-		end_war = NAJ
-		change_tag = NEJ
-		ruling_party_ideology = conservative
-		1157 = { change_province_name = "Riyadh" }
-		set_global_flag = ARA_dead
+        name = "This will help greatly."
+		add_accepted_culture = andalusian
+		ADU = { all_core = { add_core = THIS } }
+	}
+}
+
+country_event = {
+    id = 168026
+    title = "Defeat of Muscat"
+    desc = "Military defeat of Muscat is now fully complete, their mainland holdings are occupied and all they have left is their overseas colonies. We will offer them to end this war on the condition that we leave them be in Africa."
+    picture = "muscat"
+
+    trigger = {
+		tag = NEJ
+		government = absolute_empire
+		war_with = MUS
+		MUS = {
+			all_core = {
+				OR = {
+					NOT = { continent = oceania }
+					province_id = 1177
+					province_id = 1162
+					empty = yes
+					AND = {
+						province_control_days = 1
+						controlled_by = NEJ
+					}
+				}
+			}
+			has_country_flag = MUS_boutta_be_killed_by_ARA
+			owns = 2048
+		}
     }
+
+    fire_only_once = yes
+
+    mean_time_to_happen = {
+        days = 10
+    }
+
+    option = {
+        name = "They will surely agree."
+		MUS = { country_event = { id = 168027 days = 3 } }
+	}
+}
+
+country_event = {
+    id = 168027
+    title = "The Saudis offer peace"
+    desc = "Military defeat of Muscat is now fully complete, our mainland holdings are occupied and all we have left is our overseas colonies. The Saudis have offered us to end this war on the condition that they leave us be in Africa."
+    picture = "muscat"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "We will retreat to Zanzibar."
+		FROM = { country_event = { id = 168028 days = 3 } }
+	}
+	
+	option = {
+        name = "The fight will continue."
+		FROM = { country_event = { id = 168029 days = 3 } }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+    id = 168028
+    title = "Muscat folds"
+    desc = "Muscat - or, rather, Zanzibar now - has agreed to our deal. We are now in control of Southern Arabia."
+    picture = "muscat"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Hopefully we never see you again."
+		end_war = MUS
+		MUS = {
+			any_owned = {
+				limit = {
+					continent = oceania
+					NOT = { region = PER_1140 }
+				}
+				secede_province = NEJ
+			}
+			release_vassal = HAD
+			release_vassal = QAT
+			clr_country_flag = MUS_boutta_be_killed_by_ARA
+		}
+	}
+}
+
+country_event = {
+    id = 168029
+    title = "Collapse of the Muscati Empire"
+    desc = "With our retreat to Zanzibar, we no longer have the means to hold the lands in the Arabian peninsula or Persia. Local rulers have already declared independence from us."
+    picture = "muscat"
+
+    trigger = {
+		tag = ZAN
+		OR = {
+			owns = 1142
+			QAT = { vassal_of = THIS }
+			HAD = { vassal_of = THIS }
+		}
+    }
+
+    fire_only_once = yes
+
+    mean_time_to_happen = {
+        days = 10
+    }
+
+    option = {
+        name = "Sad."
+		release_vassal = QAT
+		release_vassal = HAD
+		any_owned = {
+			limit = {
+				region = PER_1140
+			}
+			secede_province = TUR
+		}
+	}
 }
 
 ########################################	MUSCAT	###################################################
@@ -705,7 +821,7 @@ country_event = {
     id = 168201
     title = "Looming Succession Crisis in Muscat"
     desc = "168201DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     trigger = {
 		tag = MUS
@@ -743,7 +859,7 @@ country_event = {
     id = 168202
     title = "Bilarab bribes the Nobility"
     desc = "168202DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -763,7 +879,7 @@ country_event = {
     id = 168203
     title = "Muscat in Trouble"
     desc = "168203DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -786,7 +902,7 @@ country_event = {
     id = 168204
     title = "Cordoba agrees"
     desc = "168204DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -800,7 +916,7 @@ country_event = {
     id = 168205
     title = "Cordoba refuses"
     desc = "168205DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -813,7 +929,7 @@ country_event = {
     id = 168206
     title = "The Muscati Palace Coup of 1855"
     desc = "168206DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 	
@@ -1031,7 +1147,7 @@ country_event = {
     id = 168210
     title = "Faisal fails in Muscat!"
     desc = "168210DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -1079,7 +1195,7 @@ country_event = {
     id = 168212
     title = "The Dhofar War"
     desc = "168212DESC"
-    picture = "zanzibar"
+    picture = "muscat"
 
     trigger = {
 		tag = MUS
@@ -1110,7 +1226,7 @@ country_event = {
     id = 168213
     title = "Victory in the Dhofar War"
     desc = "We have successfully repelled the Muscati and saved Dhofar. Now they will become a protectorate of ours."
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 
@@ -1127,7 +1243,7 @@ country_event = {
     id = 168214
     title = "The Yemeni Rebellion"
     desc = "The loss of Dhofar makes our holdings in Yemen almost inaccessible. Knowing that we can only get to Yemen by sea, the locals have revolted against us."
-    picture = "zanzibar"
+    picture = "muscat"
 
     trigger = {
 		tag = MUS
@@ -1183,7 +1299,7 @@ country_event = {
     id = 168215
     title = "The Dhofar War"
     desc = "A foreign power has supported the independence of Dhofar, which is ruled by a particularly selfish nobleman. We have to fight them now."
-    picture = "zanzibar"
+    picture = "muscat"
 
     is_triggered_only = yes
 	

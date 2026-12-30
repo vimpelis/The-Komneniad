@@ -390,6 +390,10 @@ country_event = {
 			}
 			clr_country_flag = ASY_iran_available
 		}
+		any_country = {
+			limit = { capital_scope = { continent = india } NOT = { has_country_modifier = caste_system_1 has_country_modifier = caste_system_2 } }
+			add_country_modifier = { name = caste_system_1 duration = -1 }
+		}
 		#Komneniad systems end
 		#KOMNENIAD: reused GFM colonial gov system
 		#Alaska
@@ -948,6 +952,19 @@ country_event = {
 			}
 			set_country_flag = modern_central_bank_system_invented
 		}
+		
+		#rann of kutch flood
+		any_country = {
+			limit = {
+				owns = 3788
+				month = 5
+				NOT = { month = 7 }
+				NOT = { 3788 = { has_province_modifier = flooded_desert } }
+			}
+			3788 = { add_province_modifier = { name = flooded_desert duration = 90 } }
+		}
+		
+		GWA = { end_war = GWA }
 
 		#ghost units monthly cleanup
 		any_country = {
@@ -8380,11 +8397,9 @@ country_event = {
 				year = 1890
 				NOT = { exists = MOZ }
 				owns = 2061
-				owns = 2581
 				owns = 2066
-				owns = 2018
 				owns = 2038
-				owns = 2040
+				owns = 2057
 			}
 			random_owned = {
 				limit = {
@@ -8407,8 +8422,10 @@ country_event = {
 					POR_2060 = { add_core = MOZ }
 					ENG_2039 = { add_core = MOZ }
 					ENG_2067 = { add_core = MOZ }
+					POR_2054 = { add_core = MOZ }
+					POR_2049 = { add_core = MOZ }
 					MOZ = {
-						all_core = { remove_core = SHO remove_core = KZB remove_core = ZAN }
+						all_core = { remove_core = SHO remove_core = KZB remove_core = ZAN remove_core = MLW }
 						set_country_flag = post_colonial_country
 						tech_school = unciv_tech_school
 						government = democracy
@@ -8507,143 +8524,6 @@ country_event = {
 					random_owned = { limit = { owner = { has_country_flag = jewish_country } } MOZ = { religion = jewish set_country_flag = jewish_country } }
 					random_owned = { limit = { owner = { has_country_flag = ibadi_country } } MOZ = { religion = ibadi set_country_flag = ibadi_country } }
 					random_owned = { limit = { owner = { has_country_flag = yazidi_country } } MOZ = { religion = yazidi set_country_flag = yazidi_country } }
-				}
-			}
-		}
-		
-		#sofala
-		any_country = {
-			limit = {
-				war = no
-				exists = yes
-				civilized = yes
-				year = 1890
-				NOT = { exists = SOF }
-				owns = 2057
-				owns = 2052
-				owns = 2051
-				owns = 2049
-			}
-			random_owned = {
-				limit = {
-					owner = {
-						machine_guns = 1
-						NOT = {
-							has_country_flag = sofala_master
-							has_global_flag = sofala_organized
-							capital_scope = { continent = africa }
-							capital_scope = { continent = west_africa }
-							capital_scope = { continent = central_africa }
-							capital_scope = { continent = east_africa }
-							capital_scope = { continent = south_africa }
-						}
-					}
-				}
-				owner = {
-					set_global_flag = sofala_organized
-					set_country_flag = sofala_master
-					POR_2054 = { add_core = SOF }
-					POR_2049 = { add_core = SOF }
-					SOF = {
-						all_core = { remove_core = GAZ remove_core = SHO }
-						set_country_flag = post_colonial_country
-						tech_school = unciv_tech_school
-						government = democracy
-						political_reform = landed_voting
-						clr_country_flag = sunni_country
-						clr_country_flag = shiite_country
-						clr_country_flag = ibadi_country
-						clr_country_flag = catholic_country
-						clr_country_flag = protestant_country
-						clr_country_flag = mormon_country
-						clr_country_flag = orthodox_country
-						clr_country_flag = coptic_country
-						clr_country_flag = jewish_country
-						clr_country_flag = yazidi_country
-						clr_country_flag = mahayana_country
-						clr_country_flag = gelugpa_country
-						clr_country_flag = theravada_country
-						clr_country_flag = hindu_country
-						clr_country_flag = shinto_country
-						clr_country_flag = sikh_country
-						clr_country_flag = animist_country
-					}
-					random_owned = { limit = { owner = { has_country_flag = catholic_country } } SOF = { religion = catholic set_country_flag = catholic_country } }
-					random_owned = { limit = { owner = { has_country_flag = protestant_country } } SOF = { religion = protestant set_country_flag = protestant_country } }
-					random_owned = { limit = { owner = { has_country_flag = orthodox_country } } SOF = { religion = orthodox set_country_flag = orthodox_country } }
-					random_owned = { limit = { owner = { has_country_flag = mormon_country } } SOF = { religion = mormon set_country_flag = mormon_country } }
-					random_owned = { limit = { owner = { has_country_flag = coptic_country } } SOF = { religion = coptic set_country_flag = coptic_country } }
-					random_owned = { limit = { owner = { has_country_flag = sunni_country } } SOF = { religion = sunni set_country_flag = sunni_country } }
-					random_owned = { limit = { owner = { has_country_flag = shiite_country } } SOF = { religion = shiite set_country_flag = shiite_country } }
-					random_owned = { limit = { owner = { has_country_flag = shinto_country } } SOF = { religion = shinto set_country_flag = shinto_country } }
-					random_owned = { limit = { owner = { has_country_flag = mahayana_country } } SOF = { religion = mahayana set_country_flag = mahayana_country } }
-					random_owned = { limit = { owner = { has_country_flag = gelugpa_country } } SOF = { religion = gelugpa set_country_flag = gelugpa_country } }
-					random_owned = { limit = { owner = { has_country_flag = theravada_country } } SOF = { religion = theravada set_country_flag = theravada_country } }
-					random_owned = { limit = { owner = { has_country_flag = hindu_country } } SOF = { religion = hindu set_country_flag = hindu_country } }
-					random_owned = { limit = { owner = { has_country_flag = sikh_country } } SOF = { religion = sikh set_country_flag = sikh_country } }
-					random_owned = { limit = { owner = { has_country_flag = jewish_country } } SOF = { religion = jewish set_country_flag = jewish_country } }
-					random_owned = { limit = { owner = { has_country_flag = ibadi_country } } SOF = { religion = ibadi set_country_flag = ibadi_country } }
-					random_owned = { limit = { owner = { has_country_flag = yazidi_country } } SOF = { religion = yazidi set_country_flag = yazidi_country } }
-				}
-			}
-			random_owned = {
-				limit = {
-					owner = {
-						machine_guns = 1
-						has_global_flag = sofala_organized
-						NOT = {
-							has_country_flag = sofala_master
-							capital_scope = { continent = africa }
-							capital_scope = { continent = west_africa }
-							capital_scope = { continent = central_africa }
-							capital_scope = { continent = east_africa }
-							capital_scope = { continent = south_africa }
-						}
-					}
-				}
-				owner = {
-					any_country = {
-						limit = {
-							has_country_flag = sofala_master
-						}
-						clr_country_flag = sofala_master
-					}
-					set_country_flag = sofala_master
-					SOF = {
-						clr_country_flag = sunni_country
-						clr_country_flag = shiite_country
-						clr_country_flag = ibadi_country
-						clr_country_flag = catholic_country
-						clr_country_flag = protestant_country
-						clr_country_flag = mormon_country
-						clr_country_flag = orthodox_country
-						clr_country_flag = coptic_country
-						clr_country_flag = jewish_country
-						clr_country_flag = yazidi_country
-						clr_country_flag = mahayana_country
-						clr_country_flag = gelugpa_country
-						clr_country_flag = theravada_country
-						clr_country_flag = hindu_country
-						clr_country_flag = shinto_country
-						clr_country_flag = sikh_country
-						clr_country_flag = animist_country
-					}
-					random_owned = { limit = { owner = { has_country_flag = catholic_country } } SOF = { religion = catholic set_country_flag = catholic_country } }
-					random_owned = { limit = { owner = { has_country_flag = protestant_country } } SOF = { religion = protestant set_country_flag = protestant_country } }
-					random_owned = { limit = { owner = { has_country_flag = orthodox_country } } SOF = { religion = orthodox set_country_flag = orthodox_country } }
-					random_owned = { limit = { owner = { has_country_flag = mormon_country } } SOF = { religion = mormon set_country_flag = mormon_country } }
-					random_owned = { limit = { owner = { has_country_flag = coptic_country } } SOF = { religion = coptic set_country_flag = coptic_country } }
-					random_owned = { limit = { owner = { has_country_flag = sunni_country } } SOF = { religion = sunni set_country_flag = sunni_country } }
-					random_owned = { limit = { owner = { has_country_flag = shiite_country } } SOF = { religion = shiite set_country_flag = shiite_country } }
-					random_owned = { limit = { owner = { has_country_flag = shinto_country } } SOF = { religion = shinto set_country_flag = shinto_country } }
-					random_owned = { limit = { owner = { has_country_flag = mahayana_country } } SOF = { religion = mahayana set_country_flag = mahayana_country } }
-					random_owned = { limit = { owner = { has_country_flag = gelugpa_country } } SOF = { religion = gelugpa set_country_flag = gelugpa_country } }
-					random_owned = { limit = { owner = { has_country_flag = theravada_country } } SOF = { religion = theravada set_country_flag = theravada_country } }
-					random_owned = { limit = { owner = { has_country_flag = hindu_country } } SOF = { religion = hindu set_country_flag = hindu_country } }
-					random_owned = { limit = { owner = { has_country_flag = sikh_country } } SOF = { religion = sikh set_country_flag = sikh_country } }
-					random_owned = { limit = { owner = { has_country_flag = jewish_country } } SOF = { religion = jewish set_country_flag = jewish_country } }
-					random_owned = { limit = { owner = { has_country_flag = ibadi_country } } SOF = { religion = ibadi set_country_flag = ibadi_country } }
-					random_owned = { limit = { owner = { has_country_flag = yazidi_country } } SOF = { religion = yazidi set_country_flag = yazidi_country } }
 				}
 			}
 		}
@@ -9016,9 +8896,8 @@ country_event = {
 					}
 					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = malay } } INO = { add_accepted_culture = malay } }
 					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = moluccan } } INO = { add_accepted_culture = moluccan } }
-					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = asian_minor } } INO = { add_accepted_culture = asian_minor } }
 					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = yue } } INO = { add_accepted_culture = yue } }
-					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = melanesian } } INO = { add_accepted_culture = melanesian } }
+					random_owned = { limit = { is_core = INO any_pop = { has_pop_culture = polynesian } } INO = { add_accepted_culture = polynesian } }
 				}
 			}
 			random_owned = {
@@ -9074,7 +8953,7 @@ country_event = {
 				civilized = yes
 				NOT = {
 					exists = IDC
-                    exists = DAI
+                    exists = ANN
                     exists = CAM
 					exists = LUA
 					exists = XAN
@@ -9093,7 +8972,7 @@ country_event = {
 				owner = {
 					set_global_flag = indochina_organized
 					set_country_flag = indochina_master
-					3415 = { remove_core = DAI }
+					3415 = { remove_core = ANN }
 					LUA_1356 = { add_core = IDC }
 					SIA_1366 = { add_core = IDC }
 					DAI_1369 = { add_core = IDC }

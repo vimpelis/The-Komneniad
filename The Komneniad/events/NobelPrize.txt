@@ -115,14 +115,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -217,14 +209,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -331,14 +315,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -433,14 +409,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -545,14 +513,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -647,14 +607,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -755,15 +707,7 @@ country_event = {
 			total_pops = 7000000
 			capital_scope = { continent = europe }
 		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
+		
 		modifier = {
 			factor = 1.5
 			OR = {
@@ -861,14 +805,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -973,14 +909,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -1075,14 +1003,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -1187,14 +1107,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -1289,14 +1201,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -1401,14 +1305,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -1508,14 +1404,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -1610,14 +1498,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -1768,15 +1648,7 @@ country_event = {
 			total_pops = 7000000
 			capital_scope = { continent = europe }
 		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
+		
 		modifier = {
 			factor = 1.5
 			OR = {
@@ -1876,15 +1748,6 @@ country_event = {
 			total_pops = 7000000
 			capital_scope = { continent = europe }
 		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
 		modifier = {
 			factor = 1.5
 			OR = {
@@ -1987,14 +1850,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -2089,14 +1944,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -2202,14 +2049,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -2309,14 +2148,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -2411,14 +2242,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -2524,14 +2347,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -2626,14 +2441,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -2738,14 +2545,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -2840,14 +2639,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -2952,14 +2743,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -3054,14 +2837,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -3166,14 +2941,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -3268,14 +3035,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -3378,14 +3137,6 @@ country_event = {
 		modifier = {
 			factor = 1.5
 			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
 				press_rights = state_press
 				press_rights = censored_press
 			}
@@ -3480,14 +3231,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {
@@ -3633,14 +3376,6 @@ country_event = {
 			literacy = 0.97
 			total_pops = 7000000
 			capital_scope = { continent = europe }
-		}
-
-		modifier = {
-			factor = 1.5
-			OR = {
-				public_meetings = no_meeting
-				NOT = { plurality = 75 }
-			}
 		}
 
 		modifier = {

@@ -1,318 +1,397 @@
 DAN = {
-    value = 175
-    level = 5
-    influence_value = 25
+	value = 175
+	level = 5
+	influence_value = 25
 }
 SWE = {
-    value = -200
-    level = 0
-    influence_value = 0
+	value = -200
+	level = 0
+	influence_value = 0
 }
 FIN = {
-    value = 25
-    level = 3
-    influence_value = 25
+	value = 25
+	level = 3
+	influence_value = 25
 }
 UBD = {
-    value = 50
-    level = 3
-    influence_value = 25
+	value = 50
+	level = 3
+	influence_value = 25
 }
 NSB = {
-    value = 75
-    level = 3
-    influence_value = 25
+	value = 75
+	level = 3
+	influence_value = 25
 }
 WLG = {
-    value = 50
-    level = 3
-    influence_value = 10
+	value = 50
+	level = 3
+	influence_value = 10
 }
 STT = {
-    value = 50
-    level = 3
-    influence_value = 10
+	value = 50
+	level = 3
+	influence_value = 10
 }
 MEC = {
-    value = 50
-    level = 3
-    influence_value = 10
+	value = 50
+	level = 3
+	influence_value = 10
 }
 MST = {
-    value = 50
-    level = 3
-    influence_value = 10
+	value = 50
+	level = 3
+	influence_value = 10
 }
-RUS = {
-    value = 10
+RUS = { value = 10 }
+#India
+TNJ = {
+	value = 200
+	level = 5
+	influence_value = 100
+}
+TAM = { value = -200 }
+VND = { value = 25 }
+COC = { value = 25 }
+MYS = { value = -100 }
+GOL = { value = -100 }
+
+army = {
+	name = "Royal Danish Army"
+	location = 334
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 334
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 335
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 372
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 372
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 373
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 366
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 2557
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 367
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 313
+	}
+	regiment = {
+		name = "1st Engineer Regiment"
+		type = engineer
+		home = 313
+	}
 }
 
 army = {
-    name = "1st Army"
-    location = 334
+	name = "Army of Norway"
+	location = 305
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 334
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 335
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3490
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 372
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 372
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 373
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 366
-    }
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 310
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 2557
-    }
+		name = "1st Cavalry Regiment"
+		type = dragoon
+		home = 305
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 367
-    }
-	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 313
-    }
-	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 313
-    }
+		name = "2nd Cavalry Regiment"
+		type = dragoon
+		home = 312
+	}
 }
 
 army = {
-    name = "Army of Norway"
-    location = 305
+	name = "Army of Karnatic"
+	location = 3263
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 3490
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3263
+	}
 	regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 310
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = dragoon
-        home = 305
-    }
-    regiment = {
-        name = "2nd Cavalry Regiment"
-        type = dragoon
-        home = 312
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1312
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1304
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 1311
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 3823
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 1310
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 3700
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 1309
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 1321
+	}
+}
+
+army = {
+	name = "Army of Orissa"
+	location = 1261
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1261
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 3722
+	}
 }
 
 navy = {
-    name = "1st Fleet"
-    location = 372
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+	name = "1st Fleet"
+	location = 372
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
 	ship = {
 		name = "Man'o'war"
-        type = manowar
-    }
+		type = manowar
+	}
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
+		type = commerce_raider
+	}
 	ship = {
 		name = "Commerce Raider"
-        type = commerce_raider
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		type = commerce_raider
+	}
 }
 
 navy = {
-    name = "2nd Fleet"
-    location = 313
+	name = "2nd Fleet"
+	location = 313
 	ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = steam_transport
-    }
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = steam_transport
+	}
+}
+
+navy = {
+	name = "3rd Fleet"
+	location = 3263
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
 }

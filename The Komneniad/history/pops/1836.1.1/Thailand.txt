@@ -259,37 +259,43 @@
     aristocrats = {
         culture = thai
         religion = theravada
-        size = 1000
+        size = 2000
     }
 	
 	bureaucrats = {
         culture = thai
         religion = theravada
-        size = 250
+        size = 300
+    }
+	
+	officers = {
+        culture = thai
+        religion = theravada
+        size = 200
     }
 
     clergymen = {
         culture = thai
         religion = theravada
-        size = 600
+        size = 1300
     }
 
     artisans = {
         culture = thai
         religion = theravada
-        size = 3000
+        size = 5000
     }
 
     soldiers = {
         culture = thai
         religion = theravada
-        size = 3200
+        size = 6500
     }
 
     farmers = {
         culture = thai
         religion = theravada
-        size = 46775
+        size = 79000
     }
 }
 #Prachin Buri (164000/41000 POPS)

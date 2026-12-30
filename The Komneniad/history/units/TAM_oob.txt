@@ -1,0 +1,28 @@
+DEN = { value = -200 }
+MYS = { value = -200 }
+TNJ = { value = -100 }
+ARE = { value = 25 }
+
+leader = {
+	name = "Vasantha Chinnamalai"
+	picture = indian_general_2
+	type = land
+	date = 1836.1.1
+	background = attack_4.1
+	personality = defence_1.1
+}
+
+army = {
+    name = "Chinnamalai Army"
+    location = 3702
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3702
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 3702
+    }
+}

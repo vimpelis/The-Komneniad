@@ -1,11 +1,11 @@
-capital = 806
+capital = 805
 primary_culture = greek
-culture = bulgarian
+culture = epirote
 religion = orthodox
-government = democracy
-plurality = 0.08
+government = colonial_company
+plurality = 0
 nationalvalue = nv_order
-literacy = 0.4
+literacy = 0.15
 civilized = yes
 
 #Political Reforms
@@ -71,4 +71,9 @@ upper_house = {
     radical = 5
     socialist = 0
     communist = 0
+}
+
+govt_flag = {
+	government = provisional_government
+	flag = colonial_company_2
 }

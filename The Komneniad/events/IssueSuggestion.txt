@@ -1160,6 +1160,7 @@ country_event = {
         NOT = { trade_unions = no_trade_unions }
         poor_strata_militancy = 5
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1233,6 +1234,7 @@ country_event = {
         unemployment_subsidies = acceptable_subsidies
         NOT = { trade_unions = no_trade_unions }
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1286,6 +1288,7 @@ country_event = {
         safety_regulations = no_safety
         industrial_score = 1
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1341,6 +1344,7 @@ country_event = {
         safety_regulations = trinket_safety
         industrial_score = 1
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1396,6 +1400,7 @@ country_event = {
         social_reform_want = 0.2
         industrial_score = 1
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1468,6 +1473,7 @@ country_event = {
         safety_regulations = acceptable_safety
         industrial_score = 1
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1528,6 +1534,7 @@ country_event = {
         civilized = yes
         NOT = { trade_unions = all_trade_unions }
         NOT = { safety_regulations = good_safety }
+        NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {
@@ -1578,6 +1585,7 @@ country_event = {
         safety_regulations = low_safety
         health_care = low_health_care
         is_ideology_enabled = socialist
+		NOT = { has_country_flag = spectator }
     }
 
     mean_time_to_happen = {

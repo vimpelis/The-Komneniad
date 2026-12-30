@@ -158,16 +158,16 @@ political_decisions = {
         }
 	}
 	
-	CLT_ildathach_autonomy = {
+	GAE_ildathach_autonomy = {
 		picture = canada
 		potential = {
 			OR = {
-				tag = CLT
+				tag = GAE
 				tag = IRE
 			}
 			is_possible_vassal = ILD
 			year = 1850
-			NOT = { exists = ILD has_country_flag = CLT_ildathach_autonomy }
+			NOT = { exists = ILD has_country_flag = GAE_ildathach_autonomy }
 		}
 		allow = {
 			war = no
@@ -177,7 +177,7 @@ political_decisions = {
 			badboy = -5
 			remove_accepted_culture = ildathach
 			release_vassal = ILD
-			set_country_flag = CLT_ildathach_autonomy
+			set_country_flag = GAE_ildathach_autonomy
 		}
 		ai_will_do = {
             factor = 1

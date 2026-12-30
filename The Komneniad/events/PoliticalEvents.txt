@@ -889,16 +889,6 @@ country_event = {
 
 	mean_time_to_happen = {
 		months = 500
-
-		modifier = {
-			factor = 0.9
-			plurality = 4
-		}
-
-		modifier = {
-			factor = 0.9
-			plurality = 5
-		}
 	}
 
 	option = {
@@ -944,7 +934,6 @@ country_event = {
 		NOT = { has_global_flag = turned_off_clutter }
 		civilized = yes
 		public_meetings = no_meeting
-		plurality = 40
 		NOT = {
 			average_militancy = 6
 		}
@@ -994,7 +983,6 @@ country_event = {
 		ai = no
 		NOT = { has_global_flag = turned_off_clutter }
 		public_meetings = yes_meeting
-		plurality = 20
 		civilized = yes
 		has_pop_type = capitalists
 		NOT = { has_country_flag = spectator }
@@ -1155,10 +1143,6 @@ country_event = {
 			}
 		}
 		modifier = {
-			factor = 0.9
-			plurality = 6
-		}
-		modifier = {
 			factor = 0.8
 			NOT = {
 				middle_strata_everyday_needs = 0.5
@@ -1172,7 +1156,6 @@ country_event = {
 			ideology = liberal
 			value = 0.1
 		}
-		plurality = 3
 	}
 
 	option = {
@@ -1181,7 +1164,6 @@ country_event = {
 			ideology = conservative
 			value = 0.1
 		}
-		plurality = -3
 	}
 }
 
@@ -1238,7 +1220,6 @@ country_event = {
 				}
 			}
 		}
-		plurality = 3
 	}
 
 	option = {
@@ -1256,7 +1237,6 @@ country_event = {
 				}
 			}
 		}
-		plurality = -3
 	}
 }
 
@@ -1415,7 +1395,6 @@ country_event = {
 		upper_house_composition = appointed
 		political_reform_want = 0.2
 		average_militancy = 4
-		plurality = 6
 		NOT = { has_country_flag = spectator }
 	}
 
@@ -1536,7 +1515,6 @@ country_event = {
 			}
 		}
 		prestige = -20
-		plurality = 2
 	}
 }
 
@@ -1640,16 +1618,6 @@ country_event = {
 
 	mean_time_to_happen = {
 		months = 1200
-		modifier = {
-			factor = 0.9
-			plurality = 4
-		}
-		modifier = {
-			factor = 1.1
-			NOT = {
-				plurality = 20
-			}
-		}
 	}
 
 	option = {
@@ -1660,7 +1628,6 @@ country_event = {
 				factor = 0.1
 			}
 		}
-		plurality = 3
 	}
 
 	option = {
@@ -1686,10 +1653,6 @@ country_event = {
 
 	mean_time_to_happen = {
 		months = 800
-		modifier = {
-			factor = 0.9
-			plurality = 4
-		}
 		modifier = {
 			factor = 0.9
 			upper_house = {
@@ -1752,12 +1715,6 @@ country_event = {
 		modifier = {
 			factor = 0.25
 			tag = ENG
-		}
-		modifier = {
-			factor = 0.9
-			NOT = {
-				plurality = 20
-			}
 		}
 		modifier = {
 			factor = 1.1
@@ -1960,10 +1917,6 @@ country_event = {
 
 	mean_time_to_happen = {
 		months = 800
-		modifier = {
-			factor = 0.9
-			plurality = 30
-		}
 		modifier = {
 			factor = 1.1
 			NOT = {
@@ -2780,12 +2733,6 @@ country_event = {
 		modifier = {
 			factor = 0.9
 			average_militancy = 5
-		}
-		modifier = {
-			factor = 1.5
-			NOT = {
-				plurality = 15
-			}
 		}
 	}
 

@@ -23,12 +23,9 @@ nonstate_consciousness = 0
 
 oob = "LAD_oob.txt"
 
-foreign_training = yes_foreign_training
 foreign_weapons = yes_foreign_weapons
-foreign_officers = yes_foreign_officers
 
 flintlock_rifles = 1
-military_staff_system = 1
 
 slavery = yes_slavery
 upper_house_composition = appointed
@@ -62,3 +59,8 @@ set_country_flag = gelugpa_country
 # Inventions
 #bottling_process = yes
 modern_winemaking = yes
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}

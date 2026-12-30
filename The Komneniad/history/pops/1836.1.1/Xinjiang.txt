@@ -249,10 +249,60 @@
 }
 #Kumul (188000/47000 POPS)
 1599 = {
+	aristocrats = {
+        culture = oirat
+        religion = sunni
+        size = 550
+    }
+    clergymen = {
+        culture = oirat
+        religion = sunni
+        size = 300
+    }
+    artisans = {
+        culture = oirat
+        religion = sunni
+        size = 750
+    }
+    farmers = {
+        culture = oirat
+        religion = sunni
+        size = 14000
+    }
+    soldiers = {
+        culture = oirat
+        religion = sunni
+        size = 1300
+    }
+	aristocrats = {
+        culture = hanhui
+        religion = sunni
+        size = 350
+    }
+	bureaucrats = {
+        culture = hanhui
+        religion = sunni
+        size = 450
+    }
+    clergymen = {
+        culture = hanhui
+        religion = sunni
+        size = 300
+    }
+    artisans = {
+        culture = hanhui
+        religion = sunni
+        size = 800
+    }
     farmers = {
         culture = hanhui
         religion = sunni
-        size = 2500
+        size = 7000
+    }
+    soldiers = {
+        culture = hanhui
+        religion = sunni
+        size = 500
     }
     aristocrats = {
         culture = uighur
@@ -278,31 +328,6 @@
         culture = uighur
         religion = sunni
         size = 700
-    }
-	aristocrats = {
-        culture = oirat
-        religion = sunni
-        size = 550
-    }
-    clergymen = {
-        culture = oirat
-        religion = sunni
-        size = 300
-    }
-    artisans = {
-        culture = oirat
-        religion = sunni
-        size = 750
-    }
-    farmers = {
-        culture = oirat
-        religion = sunni
-        size = 14000
-    }
-    soldiers = {
-        culture = oirat
-        religion = sunni
-        size = 1300
     }
 }
 #Urumtsi (332000/83000 POPS)
@@ -365,6 +390,36 @@
 }
 #Lopnur (32000/8000 POPS)
 2607 = {
+	aristocrats = {
+        culture = uighur
+        religion = sunni
+        size = 700
+    }
+    clergymen = {
+        culture = uighur
+        religion = sunni
+        size = 400
+    }
+    artisans = {
+        culture = uighur
+        religion = sunni
+        size = 700
+    }
+    farmers = {
+        culture = uighur
+        religion = sunni
+        size = 12300
+    }
+    soldiers = {
+        culture = uighur
+        religion = sunni
+        size = 1100
+    }
+	aristocrats = {
+        culture = oirat
+        religion = sunni
+        size = 450
+    }
     aristocrats = {
         culture = turki
         religion = sunni
@@ -404,36 +459,6 @@
         culture = hanhui
         religion = sunni
         size = 100
-    }
-    aristocrats = {
-        culture = uighur
-        religion = sunni
-        size = 700
-    }
-    clergymen = {
-        culture = uighur
-        religion = sunni
-        size = 400
-    }
-    artisans = {
-        culture = uighur
-        religion = sunni
-        size = 700
-    }
-    farmers = {
-        culture = uighur
-        religion = sunni
-        size = 12300
-    }
-    soldiers = {
-        culture = uighur
-        religion = sunni
-        size = 1100
-    }
-	aristocrats = {
-        culture = oirat
-        religion = sunni
-        size = 450
     }
     clergymen = {
         culture = oirat

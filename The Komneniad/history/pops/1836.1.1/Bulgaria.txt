@@ -4,1408 +4,573 @@
 ######Jews
 ########
 809 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 1450
-    }
-
-    bureaucrats = {
-        culture = greek
-        religion = orthodox
-        size = 400
-    }
-
-    officers = {
-        culture = greek
-        religion = orthodox
-        size = 300
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 125
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 2500
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1100
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 6000
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1358
-    }
-
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 80
-    }
-
-    officers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 80
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 480
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 4274
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 125
-    }
-
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    officers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 100
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 2100
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 1600
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 44740
-    }
-
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 110
-    }
-
-    officers = {
-        culture = greek
-        religion = orthodox
-        size = 110
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 150
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 200
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 500
-    }
-
-    aristocrats = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    officers = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    soldiers = {
-        culture = sephardic
-        religion = jewish
-        size = 200
-    }
-
-    clergymen = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    artisans = {
-        culture = sephardic
-        religion = jewish
-        size = 1000
-    }
-
-    farmers = {
-        culture = sephardic
-        religion = jewish
-        size = 500
-    }
-
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 20
-    }
-
-    officers = {
-        culture = greek
-        religion = orthodox
-        size = 20
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 120
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1068
-    }
-
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 30
-    }
-
-    officers = {
-        culture = greek
-        religion = orthodox
-        size = 22
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 75
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 480
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 9685
-    }
+	aristocrats = {
+		culture = bulgarian
+		religion = orthodox
+		size = 580
+	}
+	officers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 180
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 980
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 2500
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 49014
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 2000
+	}
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 1610
+	}
+	bureaucrats = {
+		culture = greek
+		religion = orthodox
+		size = 400
+	}
+	officers = {
+		culture = greek
+		religion = orthodox
+		size = 452
+	}
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 470
+	}
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 3280
+	}
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 18611
+	}
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1100
+	}
 }
 #Vidin (124000/31000 POPS)
 ######Jews
 ########
 810 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 650
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 110
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 800
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1125
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 800
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 10125
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 150
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 33975
-    }
-
-    farmers = {
-        culture = serb
-        religion = orthodox
-        size = 2175
-    }
-
-    soldiers = {
-        culture = romanian
-        religion = orthodox
-        size = 110
-    }
-
-    clergymen = {
-        culture = romanian
-        religion = orthodox
-        size = 110
-    }
-
-    artisans = {
-        culture = romanian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = romanian
-        religion = orthodox
-        size = 1280
-    }
-
-    soldiers = {
-        culture = sephardic
-        religion = jewish
-        size = 200
-    }
-
-    clergymen = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    artisans = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    farmers = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1000
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1300
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 28100
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 650
+	}
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 650
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 110
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 800
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 1125
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 1200
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 610
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1500
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 7280
+	}
 }
 #Ruse (188000/47000 POPS)
 ######Jews
 ########
 811 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 1050
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 850
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1100
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 3250
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 250
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 250
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 1500
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 200
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 750
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 46050
-    }
-
-    clergymen = {
-        culture = sephardic
-        religion = jewish
-        size = 100
-    }
-
-    artisans = {
-        culture = sephardic
-        religion = jewish
-        size = 300
-    }
-
-    farmers = {
-        culture = sephardic
-        religion = jewish
-        size = 250
-    }
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 1050
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 300
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1000
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 30550
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 1750
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 350
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 950
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 18900
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1100
+	}
 }
 #Pleven (196000/49000 POPS)
 812 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 875
-    }
-	
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 875
+	}
 	bureaucrats = {
-        culture = greek
-        religion = orthodox
-        size = 500
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 1350
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1100
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 3910
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 160
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 240
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1700
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 65
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 880
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 37908
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 265
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 40
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 220
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 9477
-    }
+		culture = romanian
+		religion = orthodox
+		size = 500
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 240
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1670
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 20087
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 1100
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 560
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1280
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 32908
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 640
+	}
 }
 #Shumen (144000/36000 POPS)
 813 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 650
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 125
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 950
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1100
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 4500
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 775
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 250
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 250
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 1000
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 750
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 44700
-    }
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 650
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 750
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1250
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 27700
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 1500
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 625
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1950
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 18275
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1100
+	}
 }
 #Varna (220000/55000 POPS)
 814 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 700
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 175
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 2100
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 2000
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 20425
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 6000
-    }
-
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 700
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 300
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 1900
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 39875
-    }
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 700
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 700
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1900
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 39800
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 2500
+	}
+	aristocrats = {
+		culture = bulgarian
+		religion = orthodox
+		size = 700
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 300
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 2100
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 26425
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1200
+	}
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 150
+	}
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 750
+	}
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 3870
+	}
 }
 #Rumelia Region (396000)
 #under the rule of Ottoman Empire in 1836
 #Stara Zagora (80000/20000 POPS)
 816 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 487
-    }
-	
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 487
+	}
 	bureaucrats = {
-        culture = greek
-        religion = orthodox
-        size = 500
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 165
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 825
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1200
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 4390
-    }
-	
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 78
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 202
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 315
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 22254
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 2190
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 135
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 225
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 2160
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 225
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 840
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 105
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 270
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 10673
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 180
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 300
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 2880
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 79
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 202
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 13255
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 135
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 225
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 2160
-    }
+		culture = greek
+		religion = orthodox
+		size = 1000
+	}
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 664
+	}
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 1822
+	}
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 35548
+	}
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1200
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 213
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 427
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 24414
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 315
+	}
 }
 3373 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 487
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 165
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 825
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 262
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 4350
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 144
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 126
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 324
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 162
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 13202
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1075
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 216
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 216
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 360
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 5652
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 120
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 105
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 270
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 135
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 11835
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 180
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 180
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 300
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 4710
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 36
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 31
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 81
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 40
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 3550
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 54
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 54
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 90
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 1413
-    }
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 487
+	}
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 535
+	}
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 1566
+	}
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 26933
+	}
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1300
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 342
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 684
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 18854
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 522
+	}
 }
 #Burgas (196000/49000 POPS)
 817 = {
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 1650
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 187
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 1350
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1200
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 12637
-    }
-
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 66
-    }
-
-    officers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 66
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 301
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 331
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 331
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 20050
-    }
-	
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 300
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 1350
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 7425
-    }
-
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 66
-    }
-
-    officers = {
-        culture = greek
-        religion = orthodox
-        size = 66
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 300
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 330
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 6965
-    }
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 1716
+	}
+	officers = {
+		culture = greek
+		religion = orthodox
+		size = 66
+	}
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 787
+	}
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 3030
+	}
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 27027
+	}
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1200
+	}
+	aristocrats = {
+		culture = bulgarian
+		religion = orthodox
+		size = 250
+	}
+	officers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 100
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 300
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 331
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 20050
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 331
+	}
 }
 #Dobruja Region (84000) #see Romania.txt for balance of Region
 #under the rule of the Ottoman Empire in 1836
 #Silistre (84000/21000 POPS) #now part of Bulgaria
 818 = {
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 200
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 450
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 500
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 24250
-    }
-
-    soldiers = {
-        culture = romanian
-        religion = orthodox
-        size = 750
-    }
-
-    clergymen = {
-        culture = romanian
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = romanian
-        religion = orthodox
-        size = 200
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 19200
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 425
-    }
-
-    aristocrats = {
-        culture = greek
-        religion = orthodox
-        size = 400
-    }
-
-    clergymen = {
-        culture = greek
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = greek
-        religion = orthodox
-        size = 450
-    }
-
-    soldiers = {
-        culture = greek
-        religion = orthodox
-        size = 1090
-    }
-
-    farmers = {
-        culture = greek
-        religion = orthodox
-        size = 4000
-    }
-
-    aristocrats = {
-        culture = bulgarian
-        religion = orthodox
-        size = 400
-    }
-
-    clergymen = {
-        culture = bulgarian
-        religion = orthodox
-        size = 100
-    }
-
-    artisans = {
-        culture = bulgarian
-        religion = orthodox
-        size = 450
-    }
-
-    soldiers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 1100
-    }
-
-    farmers = {
-        culture = bulgarian
-        religion = orthodox
-        size = 4000
-    }
-
-    farmers = {
-        culture = gypsy
-        religion = orthodox
-        size = 210
-    }
+	aristocrats = {
+		culture = romanian
+		religion = orthodox
+		size = 900
+	}
+	clergymen = {
+		culture = romanian
+		religion = orthodox
+		size = 600
+	}
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 1200
+	}
+	farmers = {
+		culture = romanian
+		religion = orthodox
+		size = 30450
+	}
+	soldiers = {
+		culture = romanian
+		religion = orthodox
+		size = 1600
+	}
+	aristocrats = {
+		culture = bulgarian
+		religion = orthodox
+		size = 400
+	}
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 500
+	}
+	artisans = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1050
+	}
+	farmers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 20000
+	}
+	soldiers = {
+		culture = bulgarian
+		religion = orthodox
+		size = 1190
+	}
 }

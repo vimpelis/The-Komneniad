@@ -1,0 +1,40 @@
+BHO = { value = -200 }
+MEW = { value = -200 }
+AWA = { value = -50 }
+SAU = { value = -100 }
+GWA = { value = -200 }
+
+army = {
+	name = "Army of Marwar"
+	location = 3793
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3790
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 3791
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 3791
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 1267
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1266
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1266
+	}
+}

@@ -124,17 +124,17 @@ political_decisions = {
 		}
 	}
 	
-	BYZ_offensive_in_syria = {
+	RHO_offensive_in_syria = {
 		picture = map_syria
 		potential = {
 			OR = {
-				tag = BYZ
+				tag = RHO
 				tag = GRE
 			}
-			has_country_flag = BYZ_refused_to_release_SYR_3
+			has_country_flag = RHO_refused_to_release_SYR_3
 			NOT = { exists = LBN }
 			owns = 897
-			NOT = { has_country_flag = BYZ_syria_menu_open }
+			NOT = { has_country_flag = RHO_syria_menu_open }
 		}
 		allow = {
 			war = no
@@ -146,33 +146,33 @@ political_decisions = {
 				}
 				owner = {
 					country_event = 178049
-					set_country_flag = BYZ_syria_menu_open
+					set_country_flag = RHO_syria_menu_open
 				}
 			}
 			random_owned = {
 				limit = {
-					owner = { ai = yes has_country_flag = AISTRATEGY_BYZGRE_assasinatesyria invention = secret_police money = 50000 }
+					owner = { ai = yes has_country_flag = AISTRATEGY_RHOGRE_assasinatesyria invention = secret_police money = 50000 }
 				}
 				owner = {
 					treasury = -50000
-					clr_country_flag = BYZ_refused_to_release_SYR_3
+					clr_country_flag = RHO_refused_to_release_SYR_3
 					any_owned = {
 						limit = { is_core = LBN }
-						remove_province_modifier = BYZ_syriac_revolt
-						add_province_modifier = { name = BYZ_syriac_revolt duration = 1825 }
+						remove_province_modifier = RHO_syriac_revolt
+						add_province_modifier = { name = RHO_syriac_revolt duration = 1825 }
 						any_pop = { limit = { has_pop_culture = syriac } militancy = 4 consciousness = 4 }
 					}
 				}
 			}
 			random_owned = {
 				limit = {
-					owner = { ai = yes has_country_flag = AISTRATEGY_BYZGRE_revoltsyria war = no }
+					owner = { ai = yes has_country_flag = AISTRATEGY_RHOGRE_revoltsyria war = no }
 				}
 				owner = {
-					clr_country_flag = BYZ_refused_to_release_SYR_3
+					clr_country_flag = RHO_refused_to_release_SYR_3
 					any_owned = {
 						limit = { is_core = LBN }
-						remove_province_modifier = BYZ_syriac_revolt
+						remove_province_modifier = RHO_syriac_revolt
 						secede_province = LBN
 					}
 					LBN = {
@@ -216,12 +216,12 @@ political_decisions = {
 			factor = 1
 			modifier = {
                 factor = 0
-                has_country_flag = AISTRATEGY_BYZGRE_assasinatesyria
+                has_country_flag = AISTRATEGY_RHOGRE_assasinatesyria
 				NOT = { invention = secret_police money = 50000 }
             }
 			modifier = {
                 factor = 0
-                has_country_flag = AISTRATEGY_BYZGRE_revoltsyria
+                has_country_flag = AISTRATEGY_RHOGRE_revoltsyria
 				war = yes
             }
 		}
@@ -248,15 +248,15 @@ political_decisions = {
 		}
 	}
 	
-	BYZ_organize_iraq = {
+	RHO_organize_iraq = {
 		picture = iraq_map
 		potential = {
 			OR = {
-				tag = BYZ
+				tag = RHO
 				tag = GRE
 			}
 			owns = 926
-			NOT = { has_country_flag = BYZ_organize_iraq }
+			NOT = { has_country_flag = RHO_organize_iraq }
 			NOT = { exists = IRQ }
 		}
 		allow = {
@@ -288,30 +288,29 @@ political_decisions = {
 			}
 			random_owned = {
 				limit = {
-					owner = { tag = BYZ }
+					owner = { tag = RHO }
 				}
 				IRQ = { government = colonial_company }
 			}
-			set_country_flag = BYZ_organize_iraq
+			set_country_flag = RHO_organize_iraq
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
-	BYZ_union_of_bethlehem = {
+	RHO_union_of_bethlehem = {
 		picture = map_syria
 		potential = {
 			OR = {
-				tag = BYZ
+				tag = RHO
 				tag = GRE
 			}
-			has_country_flag = BYZ_union_of_bethlehem_available
-			NOT = { has_country_flag = BYZ_union_of_bethlehem }
+			has_country_flag = RHO_union_of_bethlehem_available
+			NOT = { has_country_flag = RHO_union_of_bethlehem }
 		}
 		allow = {
 			war = no
-			plurality = 75
 			citizens_rights = all_voting_pops
 			great_wars_enabled = yes
 			ASY = { OR = { government = colonial_company government = colonial_company_2 } vassal_of = THIS }
@@ -345,21 +344,21 @@ political_decisions = {
 				all_core = { add_core = THIS }
 				government = democracy
 			}
-			set_country_flag = BYZ_union_of_bethlehem
+			set_country_flag = RHO_union_of_bethlehem
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
-	BYZ_institutionalize_melkites = {
+	RHO_institutionalize_melkites = {
 		picture = map_syria
 		potential = {
 			OR = {
-				tag = BYZ
+				tag = RHO
 				tag = GRE
 			}
-			has_country_flag = BYZ_melkites
+			has_country_flag = RHO_melkites
 			LBN = { all_core = { owned_by = THIS } }
 		}
 		allow = {
@@ -381,7 +380,7 @@ political_decisions = {
 				all_core = { add_core = THIS }
 				government = democracy
 			}
-			clr_country_flag = BYZ_melkites
+			clr_country_flag = RHO_melkites
 		}
 		ai_will_do = {
 			factor = 1
@@ -462,163 +461,6 @@ political_decisions = {
 				factor = 0
 				badboy = 0.6
 			}
-		}
-	}
-	
-	form_ARU = {
-		picture = form_arab_union
-		potential = {
-			OR = {
-				primary_culture = misri
-				primary_culture = bedouin
-				primary_culture = mashriqi
-			}
-			NOT = { exists = ARU }
-			NOT = { tag = LEV }
-		}
-		allow = {
-			war = no
-			nationalism_n_imperialism = 1
-			1151 = {
-				OR = {
-					owned_by = THIS
-					owner = { in_sphere = THIS }
-					owner = { vassal_of = THIS }
-				}
-			}
-			917 = {
-				OR = {
-					owned_by = THIS
-					owner = { in_sphere = THIS }
-					owner = { vassal_of = THIS }
-				}
-			}
-			1751 = {
-				OR = {
-					owned_by = THIS
-					owner = { in_sphere = THIS }
-					owner = { vassal_of = THIS }
-				}
-			}
-			926 = {
-				OR = {
-					owned_by = THIS
-					owner = { in_sphere = THIS }
-					owner = { vassal_of = THIS }
-				}
-			}
-		}
-		effect = {
-			prestige = 25
-			change_tag = ARU
-			add_accepted_culture = misri
-			add_accepted_culture = mashriqi
-			add_accepted_culture = bedouin
-			add_accepted_culture = maghrebi
-			EGY = { all_core = { add_core = ARU } }
-			IRQ = { all_core = { add_core = ARU } }
-			SYR = { all_core = { add_core = ARU } }
-			HDJ = { all_core = { add_core = ARU } }
-			NEJ = { all_core = { add_core = ARU } }
-			HAL = { all_core = { add_core = ARU } }
-			ARA = { all_core = { add_core = ARU } }
-			YEM = { all_core = { add_core = ARU } }
-			MUS = { all_core = { add_core = ARU } }
-			HAD = { all_core = { add_core = ARU } }
-			QAT = { all_core = { add_core = ARU } }
-			NAJ = { all_core = { add_core = ARU } }
-			any_country = {
-				limit = {
-					OR = {
-						primary_culture = misri
-						primary_culture = bedouin
-						primary_culture = mashriqi
-					}
-					OR = {
-						in_sphere = THIS
-						vassal_of = THIS
-					}
-				}
-				annex_to = THIS
-			}
-		}
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	
-	ARU_annex_maghreb = {
-		picture = form_maghreb
-		potential = {
-			tag = ARU
-			NOT = { has_country_flag = ARU_annex_maghreb }
-		}
-		allow = {
-			war = no
-			all_core = { owned_by = THIS }
-		}
-		effect = {
-			prestige = 15
-			badboy = 20
-			add_accepted_culture = berber
-			FRA_1700 = { add_core = ARU }
-			ALD_1713 = { add_core = ARU }
-			ALD_1718 = { add_core = ARU }
-			TUN_1726 = { add_core = ARU }
-			TRI_1731 = { add_core = ARU }
-			any_country = {
-				limit = {
-					OR = {
-						primary_culture = maghrebi
-						primary_culture = berber
-					}
-					OR = {
-						in_sphere = THIS
-						vassal_of = THIS
-					}
-				}
-				annex_to = THIS
-			}
-			set_country_flag = ARU_annex_maghreb
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.2
-            }
-		}
-	}
-	
-	TRI_return_to_tripoli = {
-		picture = map_tripoli
-		potential = {
-			tag = TRI
-			government = absolute_monarchy
-			NOT = { has_country_flag = TRI_return_to_tripoli }
-		}
-		allow = {
-			war = no
-			owns = 1731
-			is_vassal = no
-		}
-		effect = {
-			prestige = 10
-			capital = 1731
-			research_points = 10000
-			economic_reform = yes_admin_reform
-			set_country_flag = hidden_tooltip
-				random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
-					owner = {
-						government = absolute_empire
-					}
-				}
-			clr_country_flag = hidden_tooltip
-			rename_muradid_tt = {}
-			set_country_flag = TRI_return_to_tripoli
-		}
-		ai_will_do = {
-			factor = 1
 		}
 	}
 	

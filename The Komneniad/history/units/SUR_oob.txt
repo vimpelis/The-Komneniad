@@ -1,0 +1,17 @@
+NAG = { value = 200 }
+GAE = { value = -50 }
+
+army = {
+	name = "Army of Surguja"
+	location = 3728
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3728
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 3727
+	}
+}

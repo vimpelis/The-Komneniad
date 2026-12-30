@@ -1,1 +1,3221 @@
 #164xxx
+#00-26 Rajasthana
+#27-39 Pashtuns
+#40-61 Bengal
+#62-66 Indigo Affair
+#67 Golconda
+#68-73 Pashtuns cont.
+#74-79 Tamils
+#80-81 Pashtuns cont. 2
+#82-83 Bengal cont.
+
+#####################################################
+#													#
+#				RAJASTHANA STORY ARC				#
+#													#
+#####################################################
+
+#SAU loses the Sahyadri War
+country_event = {
+	id = 164000
+	title = "Brabant enforces demands"
+	desc = "164000DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+	
+	immediate = {
+		1291 = { secede_province = BRB }
+		1296 = { secede_province = BRB }
+		clr_global_flag = sahyadri_war
+		clr_global_flag = sahyadri_peace_ready
+		set_global_flag = SAU_lost_sahyadri_war
+	}
+
+	option = {
+		name = "Treason will be punished!"
+		any_pop = { limit = { OR = { has_pop_culture = marathi has_pop_culture = sindi } } militancy = 2 }
+	}
+}
+
+country_event = {
+	id = 164001
+	title = "Trouble in India"
+	desc = "164001DESC"
+	picture = "india_treaty"
+
+	trigger = {
+		tag = BRB
+		has_global_flag = sahyadri_war
+		NOT = { any_owned_province = { continent = india controlled_by = THIS } }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Let's see if we can get out of this one."
+		SAU = { country_event = 164002 }
+		ai_chance = {
+			factor = 1
+			modifier = {
+				controls = 1291
+				factor = 0
+			}
+			modifier = {
+				controls = 3471
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Over my dead body!"
+		war_exhaustion = 10
+		set_global_flag = sahyadri_peace_ready
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164002
+	title = "Brabant offers limited surrender"
+	desc = "164002DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "What a joke. We have them on the backfoot, let's kick them out once and for all!"
+		FROM = { country_event = 164003 }
+		set_global_flag = sahyadri_peace_ready
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = "We are exhausted, continuing onwards is dangerous. Let's take the offer."
+		FROM = { country_event = 164004 }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = 164003
+	title = "The Indians refuse"
+	desc = "164003DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We keep going then."
+		war_exhaustion = -5
+	}
+}
+
+country_event = {
+	id = 164004
+	title = "The Treaty of Bombay"
+	desc = "164004DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+	
+	immediate = {
+		end_war = SAU
+		1297 = { secede_province = FROM }
+		1303 = { secede_province = FROM }
+		clr_global_flag = sahyadri_war
+		clr_global_flag = sahyadri_peace_ready
+	}
+
+	option = {
+		name = "Could have been worse."
+		prestige = -10
+	}
+}
+
+country_event = {
+	id = 164005
+	title = "Indians force negotiations"
+	desc = "164005DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Perhaps a colonial empire isn't a priority right now."
+		prestige = -20
+		war_exhaustion = 20
+	}
+}
+
+country_event = {
+	id = 164006
+	title = "Victory in the Sahyadri War"
+	desc = "164006DESC"
+	picture = "india_treaty"
+
+	trigger = {
+		tag = SAU
+		has_global_flag = sahyadri_war
+		owns = 3475
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Kolhapur will be overjoyed."
+		prestige = 10
+		war_exhaustion = -25
+		clr_global_flag = sahyadri_war
+		clr_global_flag = sahyadri_peace_ready
+	}
+}
+
+country_event = {
+	id = 164007
+	title = "Sahyadri War ends inconclusively"
+	desc = "164007DESC"
+	picture = "india_map"
+
+	trigger = {
+		tag = SAU
+		has_global_flag = sahyadri_war
+		war = no
+		NOT = { owns = 3475 }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Treason will be punished!"
+		clr_global_flag = sahyadri_war
+		clr_global_flag = sahyadri_peace_ready
+		any_pop = { limit = { OR = { has_pop_culture = marathi has_pop_culture = sindi } } militancy = 1 }
+		set_global_flag = SAU_lost_sahyadri_war
+	}
+}
+
+country_event = {
+	id = 164008
+	title = "The Babis lose the Sahyadri War"
+	desc = "164008DESC"
+	picture = "marathas"
+
+	trigger = {
+		tag = KOL
+		vassal_of = SAU
+		has_global_flag = SAU_lost_sahyadri_war
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Send the envoys, we are going to WAR!"
+		1301 = {
+			sub_unit = { 
+				type = infantry
+				value = current 
+			}
+			sub_unit = { 
+				type = infantry
+				value = current 
+			}
+			sub_unit = { 
+				type = cavalry
+				value = current 
+			}
+			sub_unit = { 
+				type = cavalry
+				value = current 
+			}
+		}
+		SAU = { release_vassal = KOL country_event = 164009 }
+		government = absolute_monarchy
+		MAH = { all_core = { add_core = THIS } }
+		war = {
+			target = SAU
+			attacker_goal = {
+				casus_belli = acquire_all_cores
+				country = KOL
+			}
+			defender_goal = {
+				casus_belli = conquest_any
+			}
+		}
+		NAG = { country_event = { id = 164010 days = 3 } }
+		GWA = { country_event = { id = 164010 days = 3 } }
+	}
+}
+
+country_event = {
+	id = 164009
+	title = "Kolhapur declares Maratha self-rule"
+	desc = "164009DESC"
+	picture = "marathas"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The final reckoning in the Desh."
+	}
+}
+
+country_event = {
+	id = 164010
+	title = "Kolhapur calls for an all-Maratha coalition"
+	desc = "164010DESC"
+	picture = "maratha_prince"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Tell the envoy that we are coming!"
+		create_alliance = FROM
+		FROM = { country_event = { id = 164011 days = 3 } }
+	}
+	
+	option = {
+		name = "This is doomed, there is no point helping."
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 164011
+	title = "$FROMCOUNTRY$ answers the call"
+	desc = "164011DESC"
+	picture = "maratha_prince"
+
+	is_triggered_only = yes
+	
+	allow_multiple_instances = yes
+
+	option = {
+		name = "Magnificent!"
+		war = { attacker_goal = { casus_belli = call_allies_cb } call_ally = yes }
+	}
+}
+
+country_event = {
+	id = 164012
+	title = "Babis are weak"
+	desc = "164012DESC"
+	picture = "maratha_prince"
+
+	trigger = {
+		tag = SIN
+		vassal_of = SAU
+		has_global_flag = SAU_lost_sahyadri_war
+	}
+
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Down with the Babis!"
+		1288 = {
+			sub_unit = { 
+				type = irregular
+				value = current 
+			}
+		}
+		SAU = { release_vassal = SIN }
+		government = absolute_monarchy
+		THIS = { end_war = THIS }
+		war = {
+			target = SAU
+			attacker_goal = {
+				casus_belli = acquire_all_cores
+				country = SIN
+			}
+			defender_goal = {
+				casus_belli = conquest_any
+			}
+		}
+		any_country = { limit = { tag = KUT vassal_of = SAU } country_event = { id = 164013 days = 1 } }
+		SAU = { country_event = 164015 }
+		
+	}
+}
+
+country_event = {
+	id = 164013
+	title = "Sindh calls for revolt"
+	desc = "164013DESC"
+	picture = "maratha_prince"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Down with the Babis!"
+		1293 = {
+			sub_unit = { 
+				type = irregular
+				value = current 
+			}
+		}
+		SAU = { release_vassal = KUT }
+		leave_alliance = SAU
+		government = absolute_monarchy
+		THIS = { end_war = THIS }
+		create_alliance = FROM
+		FROM = { country_event = { id = 164014 days = 1 } }
+	}
+}
+
+country_event = {
+	id = 164014
+	title = "Kutch joins the uprising"
+	desc = "164014DESC"
+	picture = "maratha_prince"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Wonderful."
+		war = { attacker_goal = { casus_belli = call_allies_cb } call_ally = yes }
+	}
+}
+
+country_event = {
+	id = 164015
+	title = "Sindh revolts, Kutch is unhappy"
+	desc = "164015DESC"
+	picture = "maratha_prince"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Do not fret, things will improve!"
+	}
+}
+
+country_event = {
+	id = 164016
+	title = "Collapse of the Babi Empire"
+	desc = "164016DESC"
+	picture = "india_map"
+
+	trigger = {
+		tag = SAU
+		has_global_flag = SAU_lost_sahyadri_war
+		war = no
+		OR = {
+			KOL = { NOT = { vassal_of = THIS } exists = yes }
+			SIN = { NOT = { vassal_of = THIS } exists = yes }
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Disgusting."
+		prestige = -50
+		any_pop = { militancy = 3 }
+		neutrality = yes
+		IND_1288 = { remove_core = THIS }
+		IND_1284 = { remove_core = THIS }
+		IND_1296 = { remove_core = THIS }
+		release = BER
+		1291 = { add_core = BER }
+		1294 = { add_core = BER }
+		3786 = { add_core = BER }
+		3787 = { add_core = BER }
+	}
+}
+
+#####################################################
+#													#
+#				MARATHA CONFEDERATION				#
+#													#
+#####################################################
+
+country_event = {
+	id = 164017
+	title = "The Edict of Restoration"
+	desc = "164017DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We await their response."
+		any_country = {
+			limit = {
+				primary_culture = marathi
+				exists = yes
+				NOT = { tag = THIS }
+				NOT = { tag = GOL }
+				NOT = { tag = TNJ }
+				is_vassal = no
+			}
+			set_country_flag = MAH_maratha_participant
+			set_country_flag = MAH_decides_on_conf
+			country_event = { id = 164018 days = 2 }
+		}
+	}
+}
+
+country_event = {
+	id = 164018
+	title = "$FROMCOUNTRY$ issues the Edict of Restoration"
+	desc = "164018DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Unity of the Marathas is worth more than our sovereignty."
+		clr_country_flag = MAH_decides_on_conf
+		random_owned = {
+			limit = {
+				owner = {
+					NOT = {
+						any_neighbor_country = {
+							any_neighbor_country = {
+								has_country_flag = MAH_decides_on_conf
+							}
+						}
+					}
+				}
+			}
+			owner = { FROM = { country_event = { id = 164019 days = 2 } } }
+		}
+		ai_chance = {
+			factor = 2
+			modifier = {
+				alliance_with = FROM
+				factor = 10
+			}
+			modifier = {
+				war_with = FROM
+				factor = 0
+			}
+			modifier = {
+				NOT = {
+					relation = {
+						who = FROM
+						value = 1
+					}
+				}
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "It is us who should be at the helm of the Confederation!"
+		leave_alliance = FROM
+		end_military_access = FROM
+		relation = {
+			who = FROM
+			value = -400
+		}
+		FROM = { country_event = { id = 164023 days = 2 } }
+		ai_chance = {
+			factor = 1
+			modifier = {
+				NOT = { alliance_with = FROM }
+				factor = 4
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164019
+	title = "Restoration of the Maratha Confederation"
+	desc = "164019DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = "Tremble, the enemies of the Marathas!"
+		prestige = 25
+		change_tag = MAH
+		government = absolute_empire
+		IND_1278 = { add_core = MAH }
+		IND_1277 = { add_core = MAH }
+		IND_1272 = { add_core = MAH }
+		IND_1270 = { add_core = MAH }
+		IND_1264 = { add_core = MAH }
+		IND_3726 = { add_core = MAH }
+		3777 = { add_core = MAH }
+		3793 = { add_core = MAH }
+		3792 = { add_core = MAH }
+		1295 = { add_core = MAH }
+		3789 = { add_core = MAH }
+		3785 = { add_core = MAH }
+		3772 = { add_core = MAH }
+		1268 = { add_core = MAH }
+		NAG = { all_core = { add_core = MAH } }
+		GWA = { all_core = { add_core = MAH } }
+		set_country_flag = MAH_needs_centralization
+		any_country = {
+			limit = {
+				has_country_flag = MAH_maratha_participant
+			}
+			country_event = 164020
+			clr_country_flag = MAH_maratha_participant
+		}
+		add_country_modifier = {
+			name = conquest_rp_disabled
+			duration = 30
+		}
+		country_event = { id = 164026 days = 10 }
+	}
+}
+
+country_event = {
+	id = 164020
+	title = "Signing the Confederal Treaty"
+	desc = "164020DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The confederation shall be eternal."
+		FROM = {
+			create_alliance = THIS
+			relation = {
+				who = THIS
+				value = 400
+			}
+			country_event = 164021
+		}
+	}
+}
+
+country_event = {
+	id = 164021
+	title = "$FROMCOUNTRY$ accedes to the Confederation"
+	desc = "164021DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+	allow_multiple_instances = yes
+
+	option = {
+		name = "Their bloodline shall be rewarded well."
+		any_country = {
+			limit = {
+				vassal_of = FROM
+			}
+			country_event = 164022
+		}
+		create_vassal = FROM
+	}
+}
+
+country_event = {
+	id = 164022
+	title = "Overlord accedes to the Maratha Confederation"
+	desc = "164022DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "And we will follow them!"
+		FROM = { create_vassal = THIS }
+		create_alliance = FROM
+		relation = {
+			who = FROM
+			value = 400
+		}
+	}
+}
+
+country_event = {
+	id = 164023
+	title = "$FROMCOUNTRY$ denounces the Confederation"
+	desc = "164023DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The Desh once again descends into civil war."
+		set_global_flag = MAH_civil_war
+		any_country = {
+			limit = {
+				has_country_flag = MAH_maratha_participant
+			}
+			leave_alliance = FROM
+			war = {
+				target = FROM
+				attacker_goal = {
+					casus_belli = civil_war
+				}
+				defender_goal = {
+					casus_belli = civil_war
+				}
+				call_ally = yes
+			}
+			clr_country_flag = MAH_decides_on_conf
+			clr_country_flag = MAH_maratha_participant
+		}
+		THIS = { end_war = THIS }
+	}
+}
+
+country_event = {
+	id = 164024
+	title = "$FROMCOUNTRY$ demands submission"
+	desc = "164024DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+	
+	option = {
+		name = "If you want to take our rights, come and do it."
+		FROM = { country_event = { id = 164025 days = 2 } }
+	}
+	
+	option = {
+		name = "There is. We bow."
+		annex_to = FROM
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 164025
+	title = "$FROMCOUNTRY$ refuses sumbission"
+	desc = "164025DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+	allow_multiple_instances = yes
+
+	option = {
+		name = "You will bow."
+		war = {
+			target = FROM
+			attacker_goal = {
+				casus_belli = civil_war
+			}
+			defender_goal = {
+				casus_belli = civil_war
+			}
+			call_ally = yes
+		}
+		THIS = { end_war = THIS }
+	}
+}
+
+country_event = {
+	id = 164026
+	title = "Territorial organization of the Confederation"
+	desc = "164026DESC"
+	picture = "maratha_court"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Now it's more efficient."
+		any_owned = {
+			limit = {
+				is_core = NAG
+			}
+			secede_province = NAG
+		}
+		any_owned = {
+			limit = {
+				is_core = GWA
+			}
+			secede_province = GWA
+		}
+		any_owned = {
+			limit = {
+				is_core = BHO
+			}
+			secede_province = BHO
+		}
+		any_owned = {
+			limit = {
+				is_core = MEW
+			}
+			secede_province = MEW
+		}
+		any_owned = {
+			limit = {
+				is_core = SUR
+			}
+			secede_province = SUR
+		}
+	}
+}
+
+#####################################################
+#													#
+#					PASHTUNS						#
+#													#
+#####################################################
+
+country_event = {
+	id = 164027
+	title = "1836 Sikh Unrest"
+	desc = "164027DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		month = 2
+	}
+
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "We are not afraid to act."
+		any_pop = {
+			limit = { has_pop_religion = sikh }
+			militancy = 3
+			consciousness = 3
+		}
+		any_pop = {
+			limit = { has_pop_religion = hindu }
+			militancy = 1
+			consciousness = 1
+		}
+		country_event = { id = 164028 days = 30 }
+	}
+}
+
+country_event = {
+	id = 164028
+	title = "The Disarmament of the Sikhs"
+	desc = "164028DESC"
+	picture = "alizai"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Long due!"
+		any_pop = {
+			limit = {
+				has_pop_religion = sikh
+				type = soldiers
+				location = { NOT = { has_province_modifier = PNJ_autonomous_misls } }
+			}
+			pop_type = farmers
+		}
+		any_pop = {
+			limit = { has_pop_religion = sikh }
+			militancy = 5
+			consciousness = 5
+		}
+		any_pop = {
+			limit = { has_pop_religion = hindu }
+			militancy = 1
+			consciousness = 1
+		}
+		country_event = { id = 164029 days = 30 }
+	}
+}
+
+country_event = {
+	id = 164029
+	title = "The Sutlej Confederation"
+	desc = "164029DESC"
+	picture = "alizai"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Getting the jirgas to act will one hell of a slog."
+		3806 = { add_core = SIK secede_province = SIK }
+		create_vassal = SIK
+		3806 = { add_core = SIK secede_province = SIK }
+		1231 = { add_core = SIK secede_province = SIK }
+		1233 = { add_core = SIK secede_province = SIK }
+		3804 = { add_core = SIK secede_province = SIK }
+		3807 = { add_core = SIK secede_province = SIK }
+		IND_1234 = { add_core = SIK secede_province = SIK }
+		SIK = {
+			capital = 3806
+			government = provisional_government
+			religion = sikh
+			3806 = {
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+			}
+		}
+		country_event = { id = 164030 days = 60 }
+	}
+	
+	option = {
+		name = "§BPlay as Sutlej Confederation§!"
+		3806 = { add_core = SIK secede_province = SIK }
+		create_vassal = SIK
+		3806 = { add_core = SIK secede_province = SIK }
+		1231 = { add_core = SIK secede_province = SIK }
+		1233 = { add_core = SIK secede_province = SIK }
+		3804 = { add_core = SIK secede_province = SIK }
+		3807 = { add_core = SIK secede_province = SIK }
+		IND_1234 = { add_core = SIK secede_province = SIK }
+		SIK = {
+			capital = 3806
+			government = provisional_government
+			religion = sikh
+			3806 = {
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+			}
+		}
+		country_event = { id = 164030 days = 60 }
+		change_tag_no_core_switch = SIK
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 164030
+	title = "Siege of Multan"
+	desc = "164030DESC"
+	picture = "alizai"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Kill their men, burn their homes and take their women!"
+		3807 = { change_controller = THIS add_province_modifier = { name = war_torn duration = 180 } }
+		release_vassal = SIK
+		war = {
+			target = SIK
+			attacker_goal = {
+				casus_belli = civil_war
+			}
+			defender_goal = {
+				casus_belli = civil_war
+			}
+		}
+		set_country_flag = PNJ_ready_to_reform
+	}
+}
+
+country_event = {
+	id = 164031
+	title = "Sikh Leaders offer Surrender"
+	desc = "164031DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_modifier = PNJ_sectarian_discrimination
+		OR = {
+			AND = {
+				war_with = SIK
+				SIK = { national_provinces_occupied = 0.3 }
+			}
+			AND = {
+				has_country_flag = PNJ_ready_to_reform
+				NOT = { exists = SIK }
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Oh how easy you are to convince when offered wealth."
+		remove_country_modifier = PNJ_sectarian_discrimination
+		add_country_modifier = { name = PNJ_exploitation_1 duration = -1 }
+		end_war = SIK
+		inherit = SIK
+		SIK = { all_core = { remove_core = SIK } }
+		IND_1234 = { add_core = SIK }
+		any_pop = {
+			limit = {
+				has_pop_religion = hindu
+			}
+			militancy = 2
+			consciousness = 2
+		}
+		any_pop = {
+			limit = {
+				has_pop_religion = sikh
+			}
+			militancy = -5
+			consciousness = -5
+		}
+	}
+}
+
+country_event = {
+	id = 164032
+	title = "Ahmad Shahzaman Alizai dissolves the Confederation"
+	desc = "164032DESC"
+	picture = "alizai"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "There will be land for everyone, and more!"
+		prestige = 10
+		government = absolute_empire
+		LAR = { all_core = { add_core = THIS } }
+		PES = { all_core = { add_core = THIS } }
+		new_decisions_tt = {}
+		set_country_flag = PNJ_alizai
+	}
+}
+
+country_event = {
+	id = 164033
+	title = "Expedition to the Himalayan Hills"
+	desc = "164033DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_flag = PNJ_alizai
+		war = no
+	}
+
+	mean_time_to_happen = {
+		days = 180
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "No more Rajput troubles."
+		3805 = { add_core = THIS secede_province = THIS }
+		1235 = { add_core = THIS secede_province = THIS }
+		3525 = { add_core = THIS secede_province = THIS }
+		1223 = { add_core = THIS }
+		PAN_1224 = { add_core = THIS }
+	}
+}
+
+#condition: dominion over pashtuns. pashtuns swear fealty
+country_event = {
+	id = 164034
+	title = "Chief of Chiefs"
+	desc = "164034DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_flag = PNJ_dominion_over_the_pashtuns
+		all_core = { OR = { owned_by = THIS empty = yes } }
+		NOT = { OR = { exists = KND exists = PES exists = AFG } }
+	}
+
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "All of that enthusiasm will be put to good use."
+		IND_1288 = { add_core = THIS }
+		KAL_1221 = { add_core = THIS }
+		AFG_1215 = { add_core = THIS }
+		set_country_flag = PNJ_pashtuns_done
+	}
+}
+
+country_event = {
+	id = 164035
+	title = "Eyes on the Doab"
+	desc = "164035DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_flag = PNJ_pashtuns_done
+		war = no
+	}
+
+	mean_time_to_happen = {
+		days = 90
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Greener pastures ahead!"
+		new_decisions_tt = {}
+		set_country_flag = PNJ_ready_for_doab
+	}
+}
+
+#the emperor dies after conquering a lot. his son succeeds.
+country_event = {
+	id = 164036
+	title = "The One Man's Empire"
+	desc = "164036DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		owns = 1244
+		has_country_flag = PNJ_descend_upon_the_ganges
+		NOT = { year = 1862 }
+	}
+
+	mean_time_to_happen = {
+		days = 60
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "The Dynasty is confirmed. May it be eternal!"
+		prestige = 25
+		set_country_flag = PNJ_ganges_next
+		clr_country_flag = PNJ_descend_upon_the_ganges
+	}
+}
+
+country_event = {
+	id = 164037
+	title = "The Empire of Many"
+	desc = "164037DESC"
+	picture = "alizai"
+	
+	trigger = {
+		tag = PNJ
+		owns = 1244
+		has_country_flag = PNJ_descend_upon_the_ganges
+		year = 1862
+	}
+
+	mean_time_to_happen = {
+		days = 60
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Res publica."
+		prestige = 25
+		set_country_flag = PNJ_ganges_next
+		clr_country_flag = PNJ_descend_upon_the_ganges
+	}
+}
+
+country_event = {
+	id = 164038
+	title = "The Lord of Hindustan"
+	desc = "164038DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_flag = PNJ_from_indus_to_ganges
+		all_core = { OR = { owned_by = THIS empty = yes } }
+	}
+
+	mean_time_to_happen = {
+		days = 60
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "May it last for eternity."
+		prestige = 25
+		add_accepted_culture = avadhi
+		add_accepted_culture = bihari
+		add_accepted_culture = bengali
+		add_accepted_culture = rajwari
+		add_accepted_culture = gujarati
+		IND_3726 = { add_core = THIS }
+		IND_1272 = { add_core = THIS }
+		IND_1264 = { add_core = THIS }
+		clr_country_flag = PNJ_from_indus_to_ganges
+	}
+}
+
+country_event = {
+	id = 164039
+	title = "AI Alizai Wars"
+	desc = "164039DESC"
+	picture = "alizai"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ladakh"
+		random_owned = {
+			limit = {
+				owner = {
+					LAD = { exists = yes }
+					NOT = { truce_with = LAD }
+				}
+			}
+			owner = {
+				war = {
+					target = LAD
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				LAD = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				LAD = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = LAD
+				factor = 0
+			}
+			modifier = {
+				LAD = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Larkana"
+		random_owned = {
+			limit = {
+				owner = {
+					LAR = { exists = yes }
+					NOT = { truce_with = LAR }
+				}
+			}
+			owner = {
+				war = {
+					target = LAR
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				LAR = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				LAR = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = LAR
+				factor = 0
+			}
+			modifier = {
+				LAR = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Peshawar"
+		random_owned = {
+			limit = {
+				owner = {
+					PES = { exists = yes }
+					NOT = { truce_with = PES }
+				}
+			}
+			owner = {
+				war = {
+					target = PES
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				PES = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				PES = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = PES
+				factor = 0
+			}
+			modifier = {
+				PES = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Kandahar"
+		random_owned = {
+			limit = {
+				owner = {
+					KND = { exists = yes }
+					NOT = { truce_with = KND }
+				}
+			}
+			owner = {
+				war = {
+					target = KND
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				KND = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				KND = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = KND
+				factor = 0
+			}
+			modifier = {
+				KND = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Marwar"
+		random_owned = {
+			limit = {
+				owner = {
+					MAR = { exists = yes }
+					NOT = { truce_with = MAR }
+				}
+			}
+			owner = {
+				war = {
+					target = MAR
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				MAR = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				MAR = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = MAR
+				factor = 0
+			}
+			modifier = {
+				MAR = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Sindh"
+		random_owned = {
+			limit = {
+				owner = {
+					SIN = { exists = yes }
+					NOT = { truce_with = SIN }
+				}
+			}
+			owner = {
+				war = {
+					target = SIN
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				SIN = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				SIN = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = SIN
+				factor = 0
+			}
+			modifier = {
+				SIN = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "Baluchistan"
+		random_owned = {
+			limit = {
+				owner = {
+					BLC = {
+						exists = yes
+						all_core = {
+							OR = {
+								is_core = PNJ
+								NOT = { owned_by = BLC } 
+							}
+						}
+					}
+					NOT = { truce_with = BLC }
+				}
+			}
+			owner = {
+				war = {
+					target = BLC
+					attacker_goal = {
+						casus_belli = annex_core_country
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				BLC = { exists = no }
+				factor = 0
+			}
+			modifier = {
+				BLC = { is_vassal = yes }
+				factor = 0
+			}
+			modifier = {
+				truce_with = BLC
+				factor = 0
+			}
+			modifier = {
+				BLC = { NOT = { any_owned_province = { is_core = PNJ } } }
+				factor = 0
+			}
+		}
+	}
+}
+
+#####################################################
+#													#
+#						BENGAL						#
+#													#
+#####################################################
+
+country_event = {
+	id = 164040
+	title = "The Bengali Indigo Craze"
+	desc = "164040DESC"
+	picture = "indigo_factory"
+
+	trigger = {
+		tag = BNG
+		year = 1842
+		owns = 3739
+	}
+
+	mean_time_to_happen = {
+		days = 180
+		modifier = {
+            factor = 0.1
+            year = 1843
+        }
+		modifier = {
+            factor = 0.1
+            year = 1844
+        }
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Plant more of it! More!"
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+				}
+			}
+			owner = {
+				treasury = 50000
+				3739 = { trade_goods = dye }
+				3738 = { trade_goods = dye }
+				BNG = {
+					country_event = { id = 164041 days = 2322 }
+					any_owned = {
+						limit = {
+							trade_goods = dye
+						}
+						add_province_modifier = { name = indigo_craze duration = 7300 }
+					}
+					overlord = { country_event = 164040 }
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = GAE
+				}
+			}
+			owner = {
+				prestige = 5
+				dye = 50
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164041
+	title = "Bengali Indigo Plantations expand further"
+	desc = "164041DESC"
+	picture = "indigo_factory"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "But what about food security?"
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+				}
+			}
+			owner = {
+				treasury = 75000
+				1250 = { trade_goods = dye }
+				3747 = { trade_goods = dye }
+				BNG = {
+					country_event = { id = 164042 days = 980 }
+					any_owned = {
+						limit = {
+							trade_goods = dye
+							NOT = { has_province_modifier = indigo_craze }
+						}
+						add_province_modifier = { name = indigo_craze duration = 7300 }
+					}
+					overlord = { country_event = 164041 }
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = GAE
+				}
+			}
+			owner = {
+				dye = 50
+				any_pop = {
+					scaled_consciousness = {
+						ideology = socialist
+						factor = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164042
+	title = "The Great Bengali Famine"
+	desc = "164042DESC"
+	picture = "indian_famine"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Let them eat indigo."
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+				}
+			}
+			owner = {
+				any_pop = {
+					militancy = 3
+					consciousness = 3
+				}
+				1250 = { trade_goods = grain }
+				3747 = { trade_goods = grain }
+				3739 = { trade_goods = grain }
+				3738 = { trade_goods = grain }
+				BNG = {
+					country_event = { id = 164043 days = 60 }
+					any_owned = {
+						remove_province_modifier = indigo_craze
+						add_province_modifier = { name = famine duration = 720 }
+					}
+					overlord = { country_event = 164042 }
+					KOC = { country_event = 164045 }
+					BIH = { country_event = 164045 }
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = GAE
+				}
+			}
+			owner = {
+				prestige = -10
+				any_pop = {
+					scaled_militancy = {
+						ideology = liberal
+						factor = 0.5
+					}
+				}
+				any_pop = {
+					scaled_militancy = {
+						ideology = socialist
+						factor = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164043
+	title = "Rekindling of Rebel Sentiment in Bengal"
+	desc = "164043DESC"
+	picture = "indian_famine"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Prepare for the worst."
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+				}
+			}
+			owner = {
+				any_pop = {
+					militancy = 3
+					consciousness = 3
+				}
+				BNG = {
+					country_event = { id = 164044 days = 30 }
+					any_owned = {
+						limit = { trade_goods = dye }
+						add_province_modifier = { name = colonial_chaos duration = 720 }
+					}
+					3737 = { add_province_modifier = { name = peasant_revolt duration = 720 } }
+					3742 = { add_province_modifier = { name = peasant_revolt duration = 720 } }
+					overlord = { country_event = 164043 }
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = GAE
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						location = { is_colonial = no }
+					}
+					consciousness = 0.5
+					dominant_issue = {
+						factor = 0.1
+						value = pro_military
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164044
+	title = "The Faraizi Revolt"
+	desc = "164044DESC"
+	picture = "indian_revolt"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Kill those bandits!"
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+				}
+			}
+			owner = {
+				all_core = { add_core = KOC }
+				3742 = { secede_province = KOC }
+				1255 = { secede_province = KOC }
+				3746 = { secede_province = KOC }
+				BNG = {
+					KOC = { country_event = 164046 }
+					overlord = { country_event = 164044 }
+				}
+				set_global_flag = great_bengali_rising
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BNG
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				3733 = { secede_province = BIH }
+				3737 = { secede_province = BIH }
+				1250 = { secede_province = BIH }
+				BIH = {
+					all_core = {
+						remove_core = KOC
+					}
+				}
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = GAE
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						location = { is_colonial = no }
+					}
+					militancy = 0.25
+					dominant_issue = {
+						factor = 0.1
+						value = pro_military
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164045
+	title = "Famine in Bengal"
+	desc = "164045DESC"
+	picture = "indian_famine"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The Zamindars will fall."
+		any_pop = {
+			dominant_issue = {
+				factor = 0.1
+				value = jingoism
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164046
+	title = "Faraizi Agitators launch the Uprising"
+	desc = "164046DESC"
+	picture = "indian_revolt"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "In the Name of Allah, rise!"
+		add_country_modifier = { name = uprising_10percent_mob_modf duration = 1825 }
+		any_pop = {
+			dominant_issue = {
+				factor = 0.1
+				value = jingoism
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				BIH = { country_event = 164056 }
+			}
+		}
+		war = {
+			target = BNG
+			attacker_goal = {
+				casus_belli = conquest_any
+			}
+			defender_goal = {
+				casus_belli = conquest_any
+			}
+			call_ally = yes
+		}
+	}
+}
+
+country_event = {
+	id = 164047
+	title = "The Faraizi offer to lead the Country"
+	desc = "164047DESC"
+	picture = "indian_revolt"
+
+	trigger = {
+		tag = KOC
+		has_global_flag = great_bengali_rising
+		war_with = BNG
+	}
+
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Under the flag of Jihad we fight!"
+		government = theocracy
+		add_country_modifier = { name = jihad_small duration = 1825 }
+		any_pop = {
+			scaled_militancy = {
+				issue = moralism
+				factor = -4
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = "The Faraizi can serve an advisory role."
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = moralism
+				factor = 2
+			}
+		}
+		ai_chance = {
+			factor = 2
+		}
+	}
+}
+
+country_event = {
+	id = 164048
+	title = "The Treaty of Cuttack"
+	desc = "164048DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = "Bengal is free!"
+		prestige = 25
+		end_war = GAE
+		end_war = BNG
+		inherit = BNG
+		remove_country_modifier = uprising_10percent_mob_modf
+		GAE = { any_owned = { limit = { is_core = KOC } secede_province = KOC } }
+		random_owned = {
+			limit = {
+				owner = {
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				KOC = { any_owned = { limit = { is_core = BIH } secede_province = BIH } }
+				GAE = { any_owned = { limit = { is_core = BIH } secede_province = BIH } }
+				BIH = { country_event = 164058 }
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					owns = 1252
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				1252 = { add_core = BIH secede_province = BIH }
+			}
+		}
+		set_country_flag = BNG_defeated_GAE
+	}
+}
+
+country_event = {
+	id = 164049
+	title = "The Treaty of Cuttack"
+	desc = "164049DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "How can we even process this?"
+		prestige = -50
+		any_pop = {
+			militancy = 3
+			consciousness = 3
+		}
+	}
+}
+
+country_event = {
+	id = 164050
+	title = "A Deal with the Devil?"
+	desc = "164050DESC"
+	picture = "india_treaty"
+
+	trigger = {
+		tag = BNG
+		has_country_flag = BNG_defeated_GAE
+		NOT = { government = theocracy }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "We will swallow our pride, if they swallow theirs."
+		prestige = -10
+		any_pop = { militancy = 1 }
+		GAE = { country_event = { id = 164082 days = 5 } }
+		ai_chance = {
+			factor = 3
+		}
+	}
+	
+	option = {
+		name = "No deals with the Gael."
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Bihar-Nusratabad dealings
+
+country_event = {
+	id = 164051
+	title = "An Alliance with the Suri?"
+	desc = "164051DESC"
+	picture = "indian_elephantgun"
+
+	trigger = {
+		tag = KOC
+		any_neighbor_country = { tag = BIH }
+		NOT = { has_global_flag = great_bengali_rising }
+		BNG = { exists = yes vassal_of = GAE }
+		war = no
+	}
+
+	mean_time_to_happen = {
+		days = 3
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "We need their help."
+		BIH = { country_event = { id = 164052 days = 2 } }
+		ai_chance = {
+			factor = 10
+		}
+	}
+	
+	option = {
+		name = "They fell once, they will fall again."
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164052
+	title = "An Opportunity in Bengal"
+	desc = "164052DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Together against the Gael!"
+		FROM = { country_event = { id = 164053 days = 2 } }
+		ai_chance = {
+			factor = 5
+		}
+	}
+	
+	option = {
+		name = "Dealings in Bengal are none of our concern."
+		FROM = { country_event = { id = 164054 days = 2 } }
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164053
+	title = "Bihar Accepts"
+	desc = "164053DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We will throw the Gael into the sea."
+		set_global_flag = BIH_involved_in_bengal
+		create_alliance = BIH
+		relation = {
+			who = BIH
+			value = 400
+		}
+		1252 = { remove_core = BIH }
+		any_owned = {
+			limit = { is_core = BIH }
+			secede_province = BIH
+		}
+		BIH = {
+			any_owned = {
+				limit = { is_core = KOC }
+				secede_province = KOC
+			}
+			relation = {
+				who = KOC
+				value = 400
+			}
+		}		
+	}
+}
+
+country_event = {
+	id = 164054
+	title = "Bihar Declines"
+	desc = "164054DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The Pashtuns just never learn."
+		relation = {
+			who = BIH
+			value = -50
+		}
+	}
+}
+
+country_event = {
+	id = 164055
+	title = "Bihari-Nusratabadi Alliance broken"
+	desc = "164055DESC"
+	picture = "indian_elephantgun"
+
+	trigger = {
+		OR = {
+			AND = {
+				tag = BIH
+				has_global_flag = BIH_involved_in_bengal
+				OR = {
+					NOT = { exists = KOC }
+					war_with = KOC
+					NOT = { relation = { who = KOC value = 1 } }
+				}
+			}
+			AND = {
+				tag = KOC
+				has_global_flag = BIH_involved_in_bengal
+				OR = {
+					NOT = { exists = BIH }
+					war_with = BIH
+					NOT = { relation = { who = BIH value = 1 } }
+				}
+			}
+		}
+		NOT = { has_global_flag = great_bengali_rising }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "We will fight alone."
+		1252 = { add_core = BIH }
+		random_owned = {
+			limit = {
+				owner = {
+					tag = BIH
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				KOC = { country_event = 164055 }
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					tag = KOC
+					has_global_flag = BIH_involved_in_bengal
+				}
+			}
+			owner = {
+				BIH = { country_event = 164055 }
+			}
+		}
+		clr_global_flag = BIH_involved_in_bengal
+	}
+}
+
+country_event = {
+	id = 164056
+	title = "Bengal rises up"
+	desc = "164056DESC"
+	picture = "indian_revolt"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Strike the Gael!"
+		relation = {
+			who = KOC
+			value = 400
+		}
+		create_alliance = KOC
+		KOC = {
+			war = { attacker_goal = { casus_belli = call_allies_cb } call_ally = yes }
+		}
+	}
+}
+
+country_event = {
+	id = 164057
+	title = "Failure of the Bengali Uprising"
+	desc = "164057DESC"
+	picture = "indian_revolt_failure"
+
+	trigger = {
+		tag = BIH
+		has_global_flag = BIH_involved_in_bengal
+		has_global_flag = great_bengali_rising
+		NOT = { war_with = BNG }
+		NOT = { exists = KOC }
+		BNG = { OR = { vassal_of = GAE exists = no } }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Very bad."
+		prestige = -15
+		any_pop = {
+			militancy = 2
+			consciousness = 2
+		}
+		clr_global_flag = BIH_involved_in_bengal
+	}
+}
+
+country_event = {
+	id = 164058
+	title = "The Treaty of Cuttack"
+	desc = "164058DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Restoration inches ever closer."
+		prestige = 10
+		clr_global_flag = BIH_involved_in_bengal
+		random_owned = {
+			limit = {
+				3743 = {
+					OR = {
+						owned_by = KOC
+						AND = {
+							owned_by = BNG
+							owner = { has_country_flag = BNG_defeated_GAE }
+						}
+					}
+				}
+			}
+			owner = {
+				country_event = { id = 164059 days = 10 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164059
+	title = "Back into the Fold?"
+	desc = "164059DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "These terms are generous, considering they owe us their success."
+		badboy = 15
+		3743 = { owner = { country_event = { id = 164060 days = 2 } } }
+		ai_chance = {
+			factor = 3
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+			modifier = {
+				war_exhaustion = 20
+				factor = 0.5
+			}
+			modifier = {
+				war_exhaustion = 40
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "The last war cost us a lot, do we really wish to start another one?"
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164060
+	title = "Bihar demands Submission"
+	desc = "164060DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "In the name of peace in India, we accept."
+		FROM = {
+			create_vassal = THIS
+			add_accepted_culture = bengali
+			IND_1251 = { add_core = FROM }
+			IND_1255 = { add_core = FROM }
+			3750 = { add_core = FROM }
+			1254 = { add_core = FROM }
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				government = theocracy
+				factor = 0
+			}
+		}
+	}
+	
+	option = {
+		name = "These crazed tyrants have really gone insane."
+		FROM = { country_event = { id = 164061 days = 2 } }
+		ai_chance = {
+			factor = 5
+			modifier = {
+				FROM = { brigades_compare = 2 }
+				factor = 1.5
+			}
+			modifier = {
+				NOT = { FROM = { brigades_compare = 1 } }
+				factor = 0.2
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164061
+	title = "$FROMCOUNTRY$ refuses"
+	desc = "164061DESC"
+	picture = "indian_elephantgun"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "DEATH!"
+		leave_alliance = FROM
+		relation = {
+			who = FROM
+			value = -400
+		}
+		add_accepted_culture = bengali
+		IND_1251 = { add_core = FROM }
+		IND_1255 = { add_core = FROM }
+		3750 = { add_core = FROM }
+		1254 = { add_core = FROM }
+		war = {
+			target = FROM
+			attacker_goal = {
+				casus_belli = annex_core_country
+			}
+		}
+		ai_chance = { factor = 2 }
+	}
+	
+	option = {
+		name = "...and it will come in due time."
+		prestige = -15
+		badboy = -15
+		ai_chance = {
+			factor = 1
+			modifier = {
+				NOT = { FROM = { brigades_compare = 1 } }
+				factor = 5
+			}
+		}
+	}
+}
+
+#Indigo Affair (Inquiry into the Zamindars)
+
+country_event = {
+	id = 164062
+	title = "Bengali Uprising ends, Zamindars blamed"
+	desc = "164062DESC"
+	picture = "indian_revolt_failure"
+
+	trigger = {
+		tag = GAE
+		has_global_flag = great_bengali_rising
+		war = no
+		NOT = { exists = KOC }
+		BNG = { vassal_of = THIS }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "The Protectorate has failed us."
+		war_exhaustion = 10
+		BNG = { country_event = { id = 164063 days = 5 } }
+	}
+}
+
+country_event = {
+	id = 164063
+	title = "Gaelic Eireachd imposes Direct Rule"
+	desc = "164062DESC"
+	picture = "indian_revolt_failure"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "One must answer for their own mistakes."
+		GAE = { country_event = { id = 164064 days = 10 } }
+		annex_to = FROM
+	}
+}
+
+country_event = {
+	id = 164064
+	title = "The Indigo Affair"
+	desc = "164064DESC"
+	picture = "euros_defeat_indians"
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = "India needs to be subject to international law."
+		random_owned = {
+			limit = {
+				owner = { NOT = { badboy = 0.8 } }
+			}
+			owner = { badboy = 4 }
+		}
+		set_country_flag = GAE_indigo_affair
+		country_event = { id = 164066 days = 28 }
+		any_country = {
+			limit = {
+				any_owned_province = { continent = india }
+				NOT = { war_with = THIS }
+				NOT = { tag = THIS }
+			}
+			country_event = { id = 164065 days = 14 }
+		}
+	}
+}
+
+country_event = {
+	id = 164065
+	title = "$FROMCOUNTRY$ calls for a conference on India"
+	desc = "164065DESC"
+	picture = "euros_defeat_indians"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "It is imperative that we take a piece of the Indian pie."
+		prestige = 5
+		random_owned = {
+			limit = {
+				owner = { NOT = { badboy = 0.9 } }
+			}
+			owner = { badboy = 2 }
+		}
+	}
+}
+
+country_event = {
+	id = 164066
+	title = "The Caerdydd Protocols"
+	desc = "164066DESC"
+	picture = "euros_defeat_indians"
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = "For a fair division of India!"
+		prestige = 25
+		set_global_flag = cardiff_protocols
+	}
+}
+
+#OTHER
+
+country_event = {
+	id = 164067
+	title = "The Guardian of Deccan"
+	desc = "164067DESC"
+	picture = "golconda"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We are Marathi, unquestionably."
+		any_pop = {
+			limit = { has_pop_culture = marathi }
+			militancy = -2
+		}
+		set_country_flag = GOL_maratha
+	}
+	
+	option = {
+		name = "Our past might have been Marathi, but our future lies among the Dravidians."
+		primary_culture = telegu
+		add_accepted_culture = marathi
+		any_pop = {
+			limit = { has_pop_culture = telegu }
+			militancy = -2
+		}
+	}
+}
+
+country_event = {
+	id = 164068
+	title = "Victory over the Pashtuns"
+	desc = "164068DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = SIK
+		exists = yes
+		government = provisional_government
+		war = no
+		NOT = { is_vassal = yes }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Punjab is finally Sikh."
+		prestige = 10
+		government = absolute_monarchy
+		IND_1227 = { add_core = SIK }
+		IND_1228 = { add_core = SIK }
+		IND_1234 = { add_core = SIK }
+		3808 = { add_core = SIK }
+		3820 = { add_core = SIK }
+		3811 = { add_core = SIK }
+		1224 = { add_core = SIK }
+	}
+}
+
+country_event = {
+	id = 164069
+	title = "Thurgar Ordnance Works"
+	desc = "164069DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		owns = 3819
+		owns = 1227
+		year = 1850
+	}
+
+	mean_time_to_happen = {
+		days = 100
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "What are those heathens doing?"
+		capital = 3819
+		build_factory_in_capital_state = artillery_factory
+		2789 = { any_pop = { move_pop = 3819 } }
+		capital = 1227
+	}
+}
+
+country_event = {
+	id = 164070
+	title = "In Punjab Fields"
+	desc = "164070DESC"
+	picture = "indian_peasants"
+
+	is_triggered_only = yes
+	allow_multiple_instances = yes
+
+	option = {
+		name = "Toil, for my enrichment! Toil!"
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_3
+				}
+			}
+			owner = {
+				PNJ_exploitation_cantincrease_tt = {}
+				set_country_flag = hidden_tooltip
+				random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+					owner = {
+						country_event = 164070
+					}
+				}
+				clr_country_flag = hidden_tooltip
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_2
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						OR = {
+							type = farmers
+							type = serfs
+						}
+					}
+					militancy = 4
+					consciousness = 4
+				}
+				badboy = 7.5
+				remove_country_modifier = PNJ_exploitation_2
+				add_country_modifier = { name = PNJ_exploitation_3 duration = -1 }
+				clr_country_flag = PNJ_exploitation_menu_open
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_1
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						OR = {
+							type = farmers
+							type = serfs
+						}
+					}
+					militancy = 2
+					consciousness = 2
+				}
+				badboy = 5
+				remove_country_modifier = PNJ_exploitation_1
+				add_country_modifier = { name = PNJ_exploitation_2 duration = -1 }
+				clr_country_flag = PNJ_exploitation_menu_open
+			}
+		}
+	}
+	
+	option = {
+		name = "We must take a step back to take two steps forward."
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_1
+				}
+			}
+			owner = {
+				PNJ_exploitation_cantdecrease_tt = {}
+				set_country_flag = hidden_tooltip
+				random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+					owner = {
+						country_event = 164070
+					}
+				}
+				clr_country_flag = hidden_tooltip
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_2
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						OR = {
+							type = farmers
+							type = serfs
+						}
+					}
+					militancy = -2
+					consciousness = -2
+				}
+				prestige = -10
+				treasury = -25000
+				remove_country_modifier = PNJ_exploitation_2
+				add_country_modifier = { name = PNJ_exploitation_1 duration = -1 }
+				clr_country_flag = PNJ_exploitation_menu_open
+			}
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_modifier = PNJ_exploitation_3
+				}
+			}
+			owner = {
+				any_pop = {
+					limit = {
+						OR = {
+							type = farmers
+							type = serfs
+						}
+					}
+					militancy = -1
+					consciousness = -1
+				}
+				prestige = -20
+				treasury = -50000
+				remove_country_modifier = PNJ_exploitation_3
+				add_country_modifier = { name = PNJ_exploitation_2 duration = -1 }
+				clr_country_flag = PNJ_exploitation_menu_open
+			}
+		}
+	}
+	
+	option = {
+		name = "Let's discuss this later."
+		clr_country_flag = PNJ_exploitation_menu_open
+	}
+}
+
+country_event = {
+	id = 164071
+	title = "The Concert Stutters"
+	desc = "164071DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		OR = {
+			has_country_flag = PNJ_descend_upon_the_ganges
+			has_country_flag = PNJ_ganges_next
+			has_country_flag = PNJ_from_indus_to_ganges
+		}
+		national_provinces_occupied = 0.15
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "We will recover."
+		any_pop = { militancy = 1 }
+	}
+}
+
+country_event = {
+	id = 164072
+	title = "Dissonance Cascade"
+	desc = "164072DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		OR = {
+			has_country_flag = PNJ_descend_upon_the_ganges
+			has_country_flag = PNJ_ganges_next
+			has_country_flag = PNJ_from_indus_to_ganges
+		}
+		national_provinces_occupied = 0.3
+		NOT = { exists = AFG }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Creation is over, destruction begins."
+		AFG_1209 = { add_core = AFG }
+		AFG_1215 = { add_core = AFG }
+		AFG_1218 = { add_core = AFG }
+		release = AFG
+		AFG = {
+			add_country_modifier = { name = uprising_10percent_mob_modf duration = 1825 }
+			capital_scope = {
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = infantry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+				sub_unit = { 
+					type = cavalry
+					value = current 
+				}
+			}
+		}
+		war = {
+			target = AFG
+			attacker_goal = {
+				casus_belli = annex_core_country
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164073
+	title = "The Concert Ends"
+	desc = "164073DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		OR = {
+			has_country_flag = PNJ_descend_upon_the_ganges
+			has_country_flag = PNJ_ganges_next
+			has_country_flag = PNJ_from_indus_to_ganges
+		}
+		national_provinces_occupied = 0.5
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "The Alizai Empire returns to where it came from - abyss."
+		set_country_flag = PNJ_death
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = LAD controlled_by = THIS }
+				}
+			}
+			owner = { release = LAD }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = SIN controlled_by = THIS }
+				}
+			}
+			owner = { release = SIN }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = SHI controlled_by = THIS }
+				}
+			}
+			owner = { release = SHI }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = BLC controlled_by = THIS }
+				}
+			}
+			owner = { release = BLC }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = MAR controlled_by = THIS }
+				}
+			}
+			owner = { release = MAR }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = LAR controlled_by = THIS }
+				}
+			}
+			owner = { release = LAR }
+		}
+		random_owned = {
+			limit = {
+				owner = {
+					any_owned_province = { is_core = SIK controlled_by = THIS }
+				}
+			}
+			owner = {
+				release = SIK
+				SIK = {
+					capital = 1234
+					add_country_modifier = { name = uprising_10percent_mob_modf duration = 1825 }
+					capital_scope = {
+						sub_unit = { 
+							type = infantry
+							value = current 
+						}
+						sub_unit = { 
+							type = cavalry
+							value = current 
+						}
+					}
+				}
+				THIS = {
+					war = {
+						target = SIK
+						attacker_goal = {
+							casus_belli = annex_core_country
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+#Tamils
+
+country_event = {
+	id = 164074
+	title = "Vasantha Chinnamalai offers pact against the Danish"
+	desc = "164074DESC"
+	picture = "polygar_start"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The Danes have no place in Karnatic."
+		TAM = { country_event = { id = 164075 days = 2 } }
+		set_country_flag = TNJ_against_DEN
+	}
+	
+	option = {
+		name = "The first two wars failed, why should this one end any different?"
+		TAM = { country_event = { id = 164076 days = 2 } }
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	id = 164075
+	title = "The Marathas Accept"
+	desc = "164075DESC"
+	picture = "polygar_start"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "The stage is set."
+		country_event = { id = 164077 days = 2 }
+	}
+}
+
+country_event = {
+	id = 164076
+	title = "The Marathas Decline"
+	desc = "164076DESC"
+	picture = "polygar_start"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Well then, we won't have to share the spoils with anyone."
+		country_event = { id = 164077 days = 2 }
+	}
+}
+
+country_event = {
+	id = 164077
+	title = "The Raid on Fort Salem"
+	desc = "164077DESC"
+	picture = "polygar_end"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "You will never make us bow!"
+		prestige = 5
+		treasury = 10000
+		capital_scope = {
+			sub_unit = { 
+				type = infantry
+				value = current 
+			}
+		}
+		DEN = { country_event = 164078 }
+		random_owned = {
+			limit = {
+				TNJ = { has_country_flag = TNJ_against_DEN }
+			}
+			owner = {
+				create_vassal = TNJ
+				relation = {
+					who = TNJ
+					value = 400
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164078
+	title = "Vasantha Chinnamalai attacks Fort Salem"
+	desc = "164078DESC"
+	picture = "polygar_end"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "He thinks of himself as a hero, but he will be hanged as a bandit."
+		1311 = { add_province_modifier = { name = war_torn duration = 180 } }
+		war = {
+			target = TAM
+			attacker_goal = {
+				casus_belli = conquest_any
+			}
+			defender_goal = {
+				casus_belli = acquire_all_cores
+				country = TAM
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 164079
+	title = "Treaty of Colombo"
+	desc = "164079DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "What a travesty!"
+		prestige = -20
+		any_pop = {
+			militancy = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164080
+	title = "Woe to the Vanquished"
+	desc = "The Alizai Empire has lost all of its conquests as quickly as it gained them. Despite our hopes, the Alizai will join other Indian Empires in the dustbin of history."
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		has_country_flag = PNJ_death
+		war = no
+		NOT = { owns = 1209 }
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "An unfortunate ending."
+		prestige = -50
+		any_pop = {
+			militancy = 2
+		}
+		all_core = {
+			limit = {
+				NOT = {
+					OR = {
+						region = IND_1228
+						region = IND_1227
+						region = IND_1234
+						province_id = 1224
+						province_id = 3811
+						province_id = 3820
+						province_id = 3525
+					}
+				}
+			}
+			remove_core = THIS
+		}
+	}
+}
+
+country_event = {
+	id = 164081
+	title = "Collapse of the Golden Stewardship"
+	desc = "164081DESC"
+	picture = "alizai"
+
+	trigger = {
+		tag = PNJ
+		OR = {
+			has_country_modifier = PNJ_exploitation_1
+			has_country_modifier = PNJ_exploitation_2
+			has_country_modifier = PNJ_exploitation_3
+		}
+		NOT = {
+			OR = {
+				government = absolute_empire
+				government = semi_constitutional_empire
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = fascist_dictatorship
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = "Times are changing."
+		prestige = -20
+		any_pop = {
+			limit = {
+				OR = {
+					type = farmers
+					type = serfs
+				}
+			}
+			militancy = -2
+		}
+		any_pop = {
+			limit = {
+				type = aristocrats
+			}
+			militancy = 8
+		}
+		add_country_modifier = {
+			name = power_vacuum
+			duration = 1825
+		}
+		remove_country_modifier = PNJ_exploitation_1
+		remove_country_modifier = PNJ_exploitation_2
+		remove_country_modifier = PNJ_exploitation_3
+	}
+}
+
+country_event = {
+	id = 164082
+	title = "Bengali economic ties"
+	desc = "164082DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "It's this easy to find our way back in India?"
+		prestige = 5
+		diplomatic_influence = {
+			who = FROM
+			value = 400
+		}
+		relation = {
+			who = FROM
+			value = 250
+		}
+		ai_chance = {
+			factor = 5
+		}
+	}
+	
+	option = {
+		name = "We'll pass."
+		FROM = { country_event = 164083 }
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = 164083
+	title = "$FROMCOUNTRY$ refuses"
+	desc = "164083DESC"
+	picture = "india_treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Their loss!"
+		prestige = 5
+	}
+}

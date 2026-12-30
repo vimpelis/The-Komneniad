@@ -230,7 +230,7 @@ political_decisions = {
 			add_accepted_culture = south_italian
 			ITA = { all_core = { add_core = THIS } }
 			relation = {
-				who = BYZ
+				who = RHO
 				value = -100
 			}
 			any_country = {

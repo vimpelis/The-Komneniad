@@ -1,0 +1,32 @@
+BNG = { value = -100 }
+GAE = { value = -100 }
+
+army = {
+    name = "Army of the Twipra Kingdom"
+    location = 3749
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3749
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3749
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 2566
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1254
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1254
+    }
+}

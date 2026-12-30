@@ -89,7 +89,7 @@ political_decisions = {
 
         effect = {
             set_country_flag = annexed_hawaii
-            658 = { trade_goods = coffee }
+            3828 = { trade_goods = coffee }
             prestige = 2
             HAW = { civilized = no }
             inherit = HAW
@@ -105,7 +105,7 @@ political_decisions = {
 					}
 				}
                 owner = {
-				    HAW_658 = { add_core = THIS }
+				    HAW_3828 = { add_core = THIS }
 				}
             }
             HAW = { civilized = yes }

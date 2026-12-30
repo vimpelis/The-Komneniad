@@ -1,41 +1,4 @@
 political_decisions = {
-    become_zanzibar = {
-        picture = zanzibar_protectorate
-        potential = {
-            tag = MUS
-            NOT = {
-                exists = ZAN
-            }
-            owns = 2048
-        }
-
-        allow = {
-            war = no
-            NOT = {
-                owns = 1166
-            }
-        }
-
-        effect = {
-            prestige = -10
-            add_accepted_culture = swahili
-            any_pop = {
-                limit = { has_pop_culture = swahili }
-                militancy = -4
-            }
-            any_owned = {
-                limit = { is_core = MUS }
-                add_core = ZAN
-            }
-            change_tag = ZAN
-            capital = 2048
-            MUS = {
-                capital = 1166
-            }
-        }
-        ai_will_do = { factor = 1 }
-    }
-
     unite_with_mongolia = {
         picture = gtfo
         potential = {

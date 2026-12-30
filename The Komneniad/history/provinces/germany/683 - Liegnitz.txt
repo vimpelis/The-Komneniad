@@ -2,8 +2,8 @@ add_core = SLS
 trade_goods = iron
 life_rating = 40
 terrain = waldenburg
-owner = ZPD
-controller = ZPD
-add_core = ZPD
+owner = SLV
+controller = SLV
+add_core = SLV
 add_core = BOH
 state_building = { level = 1 building = steel_factory upgrade = yes } 

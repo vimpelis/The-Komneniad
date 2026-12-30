@@ -73,9 +73,9 @@ political_decisions = {
 			}
 			if = {
 				limit = {
-					NOT = { RUS = { alliance_with = BYZ } }
+					NOT = { RUS = { alliance_with = RHO } }
 				}
-				BYZ_1096 = { add_core = RUS }
+				RHO_1096 = { add_core = RUS }
 			}
 		}
 		ai_will_do = { factor = 1 }

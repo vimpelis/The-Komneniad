@@ -20,9 +20,9 @@ country_event = {
     picture = "bohemia_revolutionaries"
 
     trigger = {
-		tag = ZPD
+		tag = SLV
 		war = no
-		has_country_flag = ZPD_annex_prussia
+		has_country_flag = SLV_annex_prussia
 		owns = 690
 		NOT = { exists = PRU }
     }
@@ -48,7 +48,7 @@ country_event = {
     picture = "bohemia_revolutionaries"
 
     trigger = {
-		tag = ZPD
+		tag = SLV
 		ai = yes
 		war = no
 		OR = {
@@ -79,7 +79,7 @@ country_event = {
     picture = "bohemia_revolutionaries"
 
     trigger = {
-		tag = ZPD
+		tag = SLV
 		NOT = {
 			any_owned_province = {
 				is_core = BOH
@@ -109,8 +109,9 @@ country_event = {
     picture = "slavic_congress"
 
     trigger = {
-		year = 1848
 		owns = 702
+		year = 1848
+		month = 10
     }
 
     fire_only_once = yes
@@ -143,11 +144,11 @@ country_event = {
 			limit = {
 				owner = {
 					tag = RUT
-					vassal_of = ZPD
-					ZPD = { OR = { government = absolute_monarchy government = prussian_constitutionalism } }
+					vassal_of = SLV
+					SLV = { OR = { government = absolute_monarchy government = prussian_constitutionalism } }
 				}
 			}
-			ZPD = { country_event = { id = 154005 days = 14 } }
+			SLV = { country_event = { id = 154005 days = 14 } }
 		}
     }
 }

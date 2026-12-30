@@ -157,10 +157,17 @@ From;To;Type;Through;Data;Comment
 2636;251;impassable;0;0;scary mountain #Greenland Ice Shelf
 468;251;impassable;0;0;scary mountain #Greenland Ice Shelf
 ;;;;;
+1590;1341;impassable;0;0;scary mountain #Tibet-Burma
+1590;1132;impassable;0;0;scary mountain #Tibet-Yunnan
+1333;1338;impassable;0;0;scary mountain #Shan-Burma
+1335;1338;impassable;0;0;scary mountain #Shan-Burma
 1593;1341;impassable;0;0;scary mountain #Arunachal-Burma
 1593;3665;impassable;0;0;scary mountain #Arunachal-Burma
 1593;1590;impassable;0;0;scary mountain #Arunachal-Tibet
 1259;3665;impassable;0;0;scary mountain #Imphal-Burma
+2566;1339;impassable;0;0;scary mountain #Aizawl-Burma
+3750;1339;impassable;0;0;scary mountain #Chittagong-Burma
+1345;1339;impassable;0;0;scary mountain #Arawak-Burma
 3753;1587;impassable;0;0;scary mountain #Arunachal-Tibet
 3753;1590;impassable;0;0;scary mountain #Arunachal-Tibet
 1329;1589;impassable;0;0;scary mountain #Bhutan
@@ -179,31 +186,48 @@ From;To;Type;Through;Data;Comment
 3321;1591;impassable;0;0;scary mountain #Kunlun
 1225;3527;impassable;0;0;scary mountain #Skardu-Altishahr
 3314;1488;impassable;0;0;scary mountain #Xining-Kanchow
+1299;3475;impassable;0;0;scary mountain #Western Ghats
+1299;1297;impassable;0;0;scary mountain #Western Ghats
+1301;1297;impassable;0;0;scary mountain #Western Ghats
+1301;1303;impassable;0;0;scary mountain #Western Ghats
+3721;1305;impassable;0;0;scary mountain #Vizagapatam-Jeypore
+3701;3702;impassable;0;0;scary mountain #Travancore
+3701;1310;impassable;0;0;scary mountain #Travancore
+1318;1310;impassable;0;0;scary mountain #Travancore
+1318;3700;impassable;0;0;scary mountain #Travancore
+1318;1309;impassable;0;0;scary mountain #Travancore
+1316;3703;impassable;0;0;scary mountain #Travancore
 ;;;;;
 ;;;;;
 #Suleyman/Hindu Kush Range;;;;;
-3524;3523;impassable;0;0;Hindu Kush   #Kohistan-Kafirestan
-3524;1216;impassable;0;0;Hindu Kush   #Kohistan-Jalalabad
-1209;1219;impassable;0;0;Hindu Kush   #Kabul-Zhob
-1217;1219;impassable;0;0;Suleyman   #Ghazni-Zhob
-1217;3538;impassable;0;0;Suleyman   #Ghazni-Quetta
-1221;1289;impassable;0;0;Suleyman   #Kalat-Sukkur
+1216;3813;impassable;0;0;Hindu Kush   #Jalalabad-Kohat
+1209;3813;impassable;0;0;Hindu Kush   #Kabul-Kohat
+3814;3813;impassable;0;0;Hindu Kush   #Waziristan-Kohat
+3814;1218;impassable;0;0;Hindu Kush   #Waziristan-Dera Ismail Khan
+3814;1219;impassable;0;0;Hindu Kush   #Waziristan-Zhob
+1217;1219;impassable;0;0;Hindu Kush   #Ghazni-Zhob
+1215;1219;impassable;0;0;Hindu Kush   #Qandahar-Zhob
+1218;1219;impassable;0;0;Hindu Kush   #Dera Ismail Khan-Zhob
 ;;;;;
 ;;;;;
 #Pamir;;;;;
 3517;1223;impassable;0;0;Pamir   #Wakhan-Chitral
 3323;3527;impassable;0;0;Pamir   #Yarkand-Karimabad
+3323;3517;impassable;0;0;Pamir   #Wakhan-Karimabad
 3517;3518;impassable;0;0;Pamir   #Wakhan-Qala-ye Wamar
 3517;1208;impassable;0;0;Pamir   #Wakhan-Khorug
 1210;1223;impassable;0;0;Pamir   #Faizabad-Chitral
 1210;3523;impassable;0;0;Pamir   #Faizabad-Kafirestan
 1210;1216;impassable;0;0;Pamir   #Faizabad-Jalalabad
-1208;3527;impassable;0;0;Pamir   #Khorug-Tashkurgan
+1208;3527;impassable;0;0;Pamir   #Khorug-Yarkand
+3521;3527;impassable;0;0;Pamir   #Jerge-Tal-Yarkand
 ;;;;;
 #Vietnam;;;;;
 ;;;;;
-1362;1377;impassable;0;0;scary mountain #Satavan
-1362;1378;impassable;0;0;scary mountain #Satavan
+1362;1375;impassable;0;0;scary mountain #Annamite Range
+1362;1377;impassable;0;0;scary mountain #Annamite Range
+1357;1374;impassable;0;0;scary mountain #Annamite Range
+1357;1376;impassable;0;0;scary mountain #Annamite Range
 ;;;;;
 #Alay Mountains;;;;;
 ;;;;;
@@ -347,16 +371,18 @@ From;To;Type;Through;Data;Comment
 ;;;;;
 ;;;;;
 #Tienshan Mountains;;;;;
-1190;1594;;impassable;0;0;Tienshan Range  #Qaraqol-Kashgar
-1203;1594;;impassable;0;0;Tienshan Range  #Osh-Kashgar
-1597;1190;impassable;0;0;Tienshan Range  #Aksu-Naryn
-1597;1595;impassable;0;0;Tienshan Range #Aksu-Ili
-1597;3605;impassable;0;0;Tienshan Range #Aksu-Jarkent
+1190;1594;impassable;0;0;Tienshan Range  #Qaraqol-Kashgar
+1203;1594;impassable;0;0;Tienshan Range  #Osh-Kashgar
+1597;1190;impassable;0;0;Tienshan Range  #Aqsu-Naryn
+1597;1595;impassable;0;0;Tienshan Range #Aqsu-Ghulja
+1597;3605;impassable;0;0;Tienshan Range #Aqsu-Jarkent
+3322;1595;impassable;0;0;Tienshan Range #Karashar-Ghulja
 3322;1600;impassable;0;0;Tienshan Range #Karashar-Urumqi
 #Altai;;;;;
-1068;2679;;impassable;0;0;Altai
-1068;2608;;impassable;0;0;Altai
-1068;1469;;impassable;0;0;Altai
+1596;2679;impassable;0;0;Altai
+1068;2679;impassable;0;0;Altai
+1068;2608;impassable;0;0;Altai
+1068;1469;impassable;0;0;Altai
 ;;;;;
 ;;;;;
 #Skands;;;;;

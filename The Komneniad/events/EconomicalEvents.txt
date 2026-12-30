@@ -500,7 +500,7 @@ country_event = {
                 NOT = { money = 50000 }
                 OR = {
                     tag = GER
-                    tag = BYZ
+                    tag = RHO
                     tag = RUS
                 }
             }
@@ -674,7 +674,7 @@ country_event = {
                 NOT = { money = 200000 }
                 OR = {
                     tag = GER
-                    tag = BYZ
+                    tag = RHO
                     tag = RUS
                 }
             }
@@ -943,7 +943,7 @@ country_event = {
                 NOT = { money = 50000 }
                 OR = {
                     tag = GER
-                    tag = BYZ
+                    tag = RHO
                     tag = RUS
                 }
             }
@@ -1129,7 +1129,7 @@ country_event = {
                 NOT = { money = 100000 }
                 OR = {
                     tag = GER
-                    tag = BYZ
+                    tag = RHO
                     tag = RUS
                 }
             }

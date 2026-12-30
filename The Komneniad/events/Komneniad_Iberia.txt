@@ -30,20 +30,6 @@ country_event = {
     }
 }
 
-#unused
-country_event = {
-    id = 150002
-    title = "text"
-    desc = "150002DESC"
-	picture = "iberia_map"
-
-    is_triggered_only = yes
-
-    option = {
-        name = "text"
-    }
-}
-
 #CAT starting event
 country_event = {
     id = 150003

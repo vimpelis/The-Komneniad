@@ -1,5 +1,5 @@
 capital = 1279
-primary_culture = telegu
+primary_culture = dravidian_minor
 religion = hindu
 government = absolute_monarchy
 plurality = 0.0
@@ -62,3 +62,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "BAS_oob.txt"
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}

@@ -3,8 +3,9 @@ primary_culture = avadhi
 religion = shiite
 government = absolute_monarchy
 plurality = 0.0
-nationalvalue = nv_order
-literacy = 0.1
+nationalvalue = nv_tradition
+prestige = 5
+literacy = 0.016
 non_state_culture_literacy = 0.01
 
 ruling_party = AWA_conservative
@@ -48,9 +49,12 @@ colonial_policy = no_colonies
 set_country_flag = shiite_country
 
 foreign_weapons = yes_foreign_weapons
+foreign_artillery = yes_foreign_artillery
+monetary_reform = yes_monetary_reform
 
 #Technologies
 flintlock_rifles = 1
+bronze_muzzle_loaded_artillery = 1
 
 #Inventions
 modern_winemaking = yes
@@ -60,3 +64,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "AWA_oob.txt"
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}

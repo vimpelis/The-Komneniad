@@ -1,0 +1,111 @@
+JEY = { value = -50 }
+BAS = { value = -50 }
+BRB = { value = -25 }
+GWA = { value = 200 truce_until = 1841.1.1 }
+BHO = { value = 50 }
+MEW = { value = 50 }
+SUR = { value = 200 }
+BUN = { value = -50 }
+AWA = { value = -100 }
+GAE = { value = -75 }
+KOL = { value = 100 }
+TNJ = { value = 100 }
+GOL = { value = 50 }
+SAU = { value = -200 }
+FRA = { value = -100 }
+MYS = { value = -50 }
+
+army = {
+    name = "Army of the Bhonsle Marathas"
+    location = 3723
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3723
+    }
+	regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 3723
+    }
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
+        home = 1276
+    }
+	regiment = {
+        name = "4th Infantry Regiment"
+        type = infantry
+        home = 1276
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 3715
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 3715
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 3714
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 1278
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1278
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 3716
+    }
+}
+
+army = {
+    name = "Gondwana Army"
+    location = 1280
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3724
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3724
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1277
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1281
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 3729
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 1263
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 3730
+    }
+}

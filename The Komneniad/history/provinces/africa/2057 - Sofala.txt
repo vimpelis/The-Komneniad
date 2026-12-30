@@ -1,7 +1,6 @@
-owner = SOF
-controller = SOF
-add_core = SOF
-add_core = SHO
+owner = ADU
+controller = ADU
+add_core = MOZ
 trade_goods = tobacco
-terrain = savanna
+terrain = jungle
 life_rating = 35

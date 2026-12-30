@@ -7,7 +7,7 @@ country_event = {
 
     trigger = {
 		ai = no
-		NOT = { tag = BYZ }
+		NOT = { tag = RHO }
 		NOT = { tag = ETH }
         OR = {
             government = absolute_monarchy

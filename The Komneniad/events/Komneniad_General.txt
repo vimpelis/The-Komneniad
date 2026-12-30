@@ -100,7 +100,7 @@ country_event = {
 			limit = {
 				owner = {
 					NOT = { tag = ASY }
-					NOT = { tag = BYZ }
+					NOT = { tag = RHO }
 					NOT = { tag = EGY }
 					NOT = { tag = ARE }
 					NOT = { tag = BTL }
@@ -123,7 +123,7 @@ country_event = {
 			owner = { country_event = 169050 }
 		}
 		random_owned = {
-			limit = { owner = { tag = BYZ } }
+			limit = { owner = { tag = RHO } }
 			owner = { country_event = 169051 }
 		}
 		random_owned = {
@@ -610,11 +610,11 @@ country_event = {
 	allow_multiple_instances = yes
 	
 	option = {
-        name = "Give BYZ Cilicia"
-		894 = { secede_province = THIS secede_province = BYZ }
-		898 = { secede_province = THIS secede_province = BYZ }
-		900 = { secede_province = THIS secede_province = BYZ }
-		3362 = { secede_province = THIS secede_province = BYZ }
+        name = "Give RHO Cilicia"
+		894 = { secede_province = THIS secede_province = RHO }
+		898 = { secede_province = THIS secede_province = RHO }
+		900 = { secede_province = THIS secede_province = RHO }
+		3362 = { secede_province = THIS secede_province = RHO }
 		country_event = 169012
     }
 	
@@ -720,9 +720,9 @@ country_event = {
 	
 	option = {
         name = "Smol turk"
-		BYZ_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_893 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_890 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_923 = { add_core = RUM secede_province = THIS secede_province = RUM }
@@ -736,9 +736,9 @@ country_event = {
 	
 	option = {
         name = "Anatolian turk"
-		BYZ_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_893 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_890 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_923 = { add_core = RUM secede_province = THIS secede_province = RUM }
@@ -747,8 +747,8 @@ country_event = {
 		3428 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		3362 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_882 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_883 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_873 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_883 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_873 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		875 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		895 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		country_event = 169013
@@ -756,9 +756,9 @@ country_event = {
 	
 	option = {
         name = "Giga panturk"
-		BYZ_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_921 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_894 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_879 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_893 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_890 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		TUR_923 = { add_core = RUM secede_province = THIS secede_province = RUM }
@@ -768,7 +768,7 @@ country_event = {
 		3293 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		3362 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		RUS_1098 = { add_core = RUM secede_province = THIS secede_province = RUM }
-		BYZ_1096 = { add_core = RUM secede_province = THIS secede_province = RUM }
+		RHO_1096 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		AZB_1105 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		RUS_1102 = { add_core = RUM secede_province = THIS secede_province = RUM }
 		PER_1112 = { add_core = RUM secede_province = THIS secede_province = RUM }
@@ -1168,25 +1168,5 @@ country_event = {
     option = {
         name = "Thanks!"
 		clr_country_flag = komneniad_menu
-	}
-}
-
-country_event = {
-    id = 169067
-    title = "test"
-    desc = "test"
-	picture = "india_map"
-	
-	is_triggered_only = yes
-	
-    option = {
-        name = "Thanks!"
-		random_owned = {
-			limit = {
-				owner = { money = 30921 }
-			}
-			owner = { treasury = -30920 }
-			any_land_province = { random_pop = { money = 10 } }
-		}
 	}
 }

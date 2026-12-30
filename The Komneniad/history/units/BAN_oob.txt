@@ -1,0 +1,18 @@
+HUN = { value = -100 }
+MUN = { value = -100 }
+RHO = { value = 100 }
+
+army = {
+    name = "1st Army"
+    location = 792
+    regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 792
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = hussar
+        home = 653
+    }
+}

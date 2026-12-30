@@ -191,7 +191,7 @@ country_event = {
 
     trigger = {
 		tag = BRB
-		BAV = { war_with = ZPD }
+		BAV = { war_with = SLV }
 		NOT = { has_global_flag = const_accords_gone }
     }
 
@@ -228,7 +228,7 @@ country_event = {
 				NOT = {
 					OR = {
 						tag = FRA
-						tag = BYZ
+						tag = RHO
 						tag = GRE
 						tag = BAV
 						tag = ADU
@@ -242,7 +242,7 @@ country_event = {
 			limit = {
 				OR = {
 					tag = FRA
-					tag = BYZ
+					tag = RHO
 					tag = GRE
 					tag = BAV
 				}
@@ -266,8 +266,8 @@ country_event = {
 		relation = { who = BRB value = 25 }
 		relation = { who = FRA value = -25 }
 		random_owned = {
-			limit = { exists = BYZ }
-			owner = { relation = { who = BYZ value = -25 } }
+			limit = { exists = RHO }
+			owner = { relation = { who = RHO value = -25 } }
 		}
 		random_owned = {
 			limit = { exists = GRE }
@@ -275,10 +275,10 @@ country_event = {
 		}
 		ai_chance = {
             factor = 1
-			modifier = { tag = CLT factor = 4 }
+			modifier = { tag = GAE factor = 4 }
 			modifier = { tag = DAN factor = 4 }
 			modifier = { tag = DEN factor = 2 }
-			modifier = { tag = ZPD factor = 100 }
+			modifier = { tag = SLV factor = 100 }
 			modifier = { tag = RUS factor = 4 }
 			modifier = { tag = ARE factor = 0 }
 			modifier = { tag = NSB factor = 100 }
@@ -293,8 +293,8 @@ country_event = {
 		relation = { who = BRB value = -25 }
 		relation = { who = FRA value = 25 }
 		random_owned = {
-			limit = { exists = BYZ }
-			owner = { relation = { who = BYZ value = 25 } }
+			limit = { exists = RHO }
+			owner = { relation = { who = RHO value = 25 } }
 		}
 		random_owned = {
 			limit = { exists = GRE }

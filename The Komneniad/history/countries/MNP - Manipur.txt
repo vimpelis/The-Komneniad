@@ -3,7 +3,7 @@ primary_culture = eastern_himalayan
 religion = hindu
 government = absolute_monarchy
 plurality = 0.0
-nationalvalue = nv_order
+nationalvalue = nv_tradition
 literacy = 0.02
 
 #Political Reforms
@@ -52,3 +52,5 @@ upper_house = {
 
 #Inventions
 modern_winemaking = yes
+
+oob = "MNP_oob.txt"

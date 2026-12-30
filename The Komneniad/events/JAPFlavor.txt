@@ -2388,7 +2388,6 @@ country_event = {
 			anti_military = 10
 			pacifism = 10
 		}
-		plurality = 20
     }
 
     mean_time_to_happen = {
@@ -2442,7 +2441,6 @@ country_event = {
 			anti_military = 10
 			pacifism = 10
 		}
-		plurality = 20
 		OR = {
 			government = absolute_empire
 			government = semi_constitutional_empire
@@ -2483,7 +2481,6 @@ country_event = {
 
     option = {
         name = "This cannot be allowed! Topple the government."
-		plurality = -15
 		ruling_party_ideology = reactionary
 		add_country_modifier = { name = law_changed_by_force duration = 3650 }
 		add_country_modifier = { name = national_instability duration = 365 }
@@ -2561,7 +2558,6 @@ country_event = {
 			ruling_party_ideology = communist
 		}
 		jingoism = 10
-		plurality = 20
     }
 
     mean_time_to_happen = {

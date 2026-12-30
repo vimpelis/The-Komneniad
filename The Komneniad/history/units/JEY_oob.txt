@@ -1,0 +1,12 @@
+NAG = { value = -50 }
+BAS = { value = -50 }
+
+army = {
+    name = "Army of the Raja of Jeypore"
+    location = 1305
+    regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1305
+    }
+}

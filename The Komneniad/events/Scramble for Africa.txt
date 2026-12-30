@@ -155,7 +155,7 @@ country_event = {
                 neighbour = THIS
             }
 			OR = {
-                NOT = { tag = BYZ }
+                NOT = { tag = RHO }
                 neighbour = THIS
             }
 			OR = {

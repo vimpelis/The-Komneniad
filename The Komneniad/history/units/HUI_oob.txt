@@ -1,372 +1,658 @@
-KOR = {
-    value = -100
-}
-HUB = { value = -200 }
-HEB = { value = -200 }
-JIA = { value = -200 }
-HNN = { value = -200 }
-SZC = { value = -200 }
-SXI = { value = -200 }
-TAI = { value = -200 }
-IRY = { value = -200 }
-GNG = { value = -200 }
-FJN = { value = -200 }
-YNN = { value = -200 }
+XNN = { value = -50 }
+FUR = { value = -200 }
+LNG = { value = -50 }
+MNY = { value = -50 }
+YNZ = { value = -200 }
+ZNG = { value = -200 }
+MGL = { value = -200 }
+TIB = { value = 200 }
+RUS = { value = -50 }
+CHR = { value = -75 }
+URI = { value = -100 }
+FER = { value = -100 }
+ALT = { value = -200 }
+KOR = { value = -100 }
 
 army = {
     name = "1st Army"
-    location = 1543
+    location = 1511
 	regiment = {
         name = "1st Infantry Regiment"
         type = infantry
-        home = 1543
+        home = 1488
     }
     regiment = {
         name = "2nd Infantry Regiment"
         type = infantry
-        home = 1543
+        home = 1488
     }
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 1541
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1488
     }
     regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 1541
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1488
     }
 	regiment = {
-        name = "5th Infantry Regiment"
-        type = infantry
-        home = 1541
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1490
     }
     regiment = {
-        name = "6th Infantry Regiment"
-        type = infantry
-        home = 1541
-    }
-	regiment = {
-        name = "7th Infantry Regiment"
-        type = infantry
-        home = 1541
-    }
-    regiment = {
-        name = "8th Infantry Regiment"
-        type = infantry
-        home = 1541
-    }
-	regiment = {
-        name = "9th Infantry Regiment"
-        type = infantry
-        home = 1541
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1490
     }
     regiment = {
         name = "1st Cavalry Regiment"
         type = cavalry
-        home = 1541
+        home = 1490
     }
-    regiment = {
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1490
+    }
+	regiment = {
         name = "1st Artillery Regiment"
         type = artillery
-        home = 1541
+        home = 1490
     }
 }
 
 army = {
     name = "2nd Army"
-    location = 2221
+    location = 1515
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1490
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 3314
+    }
 	regiment = {
         name = "1st Irregular Infantry Regiment"
         type = irregular
-        home = 1541
+        home = 1491
     }
     regiment = {
         name = "2nd Irregular Infantry Regiment"
         type = irregular
-        home = 1541
+        home = 1491
     }
 	regiment = {
         name = "3rd Irregular Infantry Regiment"
         type = irregular
-        home = 1541
+        home = 1491
     }
     regiment = {
         name = "4th Irregular Infantry Regiment"
         type = irregular
-        home = 1540
-    }
-	regiment = {
-        name = "5th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-    regiment = {
-        name = "6th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-	regiment = {
-        name = "7th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-    regiment = {
-        name = "8th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-	regiment = {
-        name = "9th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-    regiment = {
-        name = "10th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
+        home = 1491
     }
     regiment = {
         name = "1st Cavalry Regiment"
         type = cavalry
-        home = 1540
+        home = 1491
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1491
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1492
     }
 }
 
 army = {
     name = "3rd Army"
-    location = 1475
+    location = 1563
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1492
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1492
+    }
 	regiment = {
         name = "1st Irregular Infantry Regiment"
         type = irregular
-        home = 1540
+        home = 1492
     }
     regiment = {
         name = "2nd Irregular Infantry Regiment"
         type = irregular
-        home = 1540
+        home = 1492
     }
 	regiment = {
         name = "3rd Irregular Infantry Regiment"
         type = irregular
-        home = 1540
+        home = 1489
     }
     regiment = {
         name = "4th Irregular Infantry Regiment"
         type = irregular
-        home = 1540
-    }
-	regiment = {
-        name = "5th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-    regiment = {
-        name = "6th Irregular Infantry Regiment"
-        type = irregular
-        home = 1540
-    }
-	regiment = {
-        name = "7th Irregular Infantry Regiment"
-        type = irregular
-        home = 2221
-    }
-    regiment = {
-        name = "8th Irregular Infantry Regiment"
-        type = irregular
-        home = 2221
-    }
-	regiment = {
-        name = "9th Irregular Infantry Regiment"
-        type = irregular
-        home = 1544
-    }
-    regiment = {
-        name = "10th Irregular Infantry Regiment"
-        type = irregular
-        home = 1544
+        home = 1489
     }
     regiment = {
         name = "1st Cavalry Regiment"
         type = cavalry
-        home = 1544
+        home = 1489
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1489
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1489
     }
 }
 
 army = {
     name = "4th Army"
-    location = 1471
+    location = 1570
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1489
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1559
+    }
 	regiment = {
         name = "1st Irregular Infantry Regiment"
         type = irregular
-        home = 1475
+        home = 1559
     }
     regiment = {
         name = "2nd Irregular Infantry Regiment"
         type = irregular
-        home = 1475
+        home = 1559
     }
 	regiment = {
         name = "3rd Irregular Infantry Regiment"
         type = irregular
-        home = 1475
+        home = 1559
     }
     regiment = {
         name = "4th Irregular Infantry Regiment"
         type = irregular
-        home = 1475
-    }
-	regiment = {
-        name = "5th Irregular Infantry Regiment"
-        type = irregular
-        home = 1471
-    }
-    regiment = {
-        name = "6th Irregular Infantry Regiment"
-        type = irregular
-        home = 1471
-    }
-	regiment = {
-        name = "7th Irregular Infantry Regiment"
-        type = irregular
-        home = 1471
-    }
-    regiment = {
-        name = "8th Irregular Infantry Regiment"
-        type = irregular
-        home = 1471
-    }
-	regiment = {
-        name = "9th Irregular Infantry Regiment"
-        type = irregular
-        home = 1473
-    }
-    regiment = {
-        name = "10th Irregular Infantry Regiment"
-        type = irregular
-        home = 1539
+        home = 1559
     }
     regiment = {
         name = "1st Cavalry Regiment"
         type = cavalry
-        home = 1604
+        home = 1559
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1562
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1562
     }
 }
 
 army = {
     name = "5th Army"
-    location = 1538
+    location = 1617
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1562
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1562
+    }
 	regiment = {
         name = "1st Irregular Infantry Regiment"
         type = irregular
-        home = 1537
+        home = 2062
     }
     regiment = {
         name = "2nd Irregular Infantry Regiment"
         type = irregular
-        home = 1537
+        home = 2062
     }
 	regiment = {
         name = "3rd Irregular Infantry Regiment"
         type = irregular
-        home = 1537
+        home = 2062
     }
     regiment = {
         name = "4th Irregular Infantry Regiment"
         type = irregular
-        home = 1537
-    }
-	regiment = {
-        name = "5th Irregular Infantry Regiment"
-        type = irregular
-        home = 1537
+        home = 2062
     }
     regiment = {
-        name = "6th Irregular Infantry Regiment"
-        type = irregular
-        home = 1537
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 2062
     }
 	regiment = {
-        name = "7th Irregular Infantry Regiment"
-        type = irregular
-        home = 1537
-    }
-    regiment = {
-        name = "8th Irregular Infantry Regiment"
-        type = irregular
-        home = 1537
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1561
     }
 	regiment = {
-        name = "9th Irregular Infantry Regiment"
-        type = irregular
-        home = 1537
-    }
-    regiment = {
-        name = "10th Irregular Infantry Regiment"
-        type = irregular
-        home = 1544
-    }
-	regiment = {
-        name = "11th Irregular Infantry Regiment"
-        type = irregular
-        home = 1544
-    }
-    regiment = {
-        name = "12th Irregular Infantry Regiment"
-        type = irregular
-        home = 1544
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1561
     }
 }
 
-navy = {
-    name = "1st Fleet"
-    location = 1540
-    ship = {
-		name = "Man'o'war"
-        type = manowar
+army = {
+    name = "6th Army"
+    location = 1615
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1561
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1575
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1575
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1575
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1573
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1573
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1573
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1572
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1572
     }
-	ship = {
-		name = "Frigate"
-        type = frigate
+}
+
+army = {
+    name = "7th Army"
+    location = 1614
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1572
     }
-	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1572
     }
-	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1574
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1574
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1511
+    }
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1510
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1508
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1515
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1614
+    }
+}
+
+army = {
+    name = "8th Army"
+    location = 1616
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1616
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 3664
+    }
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
+        home = 3663
+    }
+	regiment = {
+        name = "4th Infantry Regiment"
+        type = infantry
+        home = 1617
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1612
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1618
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 3569
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 3569
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1597
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 2607
+    }
+}
+army = {
+    name = "9th Army"
+    location = 1597
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1599
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1556
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1488
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1488
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 3343
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 1535
+    }
+	regiment = {
+        name = "5th Cavalry Regiment"
+        type = cavalry
+        home = 1490
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1492
+    }
+}
+
+army = {
+    name = "10th Army"
+    location = 3314
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1582
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1582
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1582
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1582
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1489
+    }
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1489
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1562
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1562
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1559
+    }
+}
+
+army = {
+    name = "11th Army"
+    location = 1559
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1559
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 2062
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 2062
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1561
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1561
+    }
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1575
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1573
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1572
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1572
+    }
+}
+
+army = {
+    name = "12th Army"
+    location = 1491
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1491
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 1492
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1490
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3314
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 3314
+    }
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1488
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1488
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1574
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 1511
+    }
+}
+
+army = {
+    name = "13th Army"
+    location = 1562
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1582
+    }
+    regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1515
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1614
+    }
+    regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1618
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1615
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1612
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 1563
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 1570
     }
 }

@@ -73,7 +73,7 @@ country_event = {
 			militancy = 2
 			consciousness = 2
 		}
-		KHI_1191 = { remove_core = THIS secede_province = KHI }
+		KHI_1191 = { remove_core = THIS secede_province = MGT }
 		KHI_1200 = { remove_core = THIS secede_province = MGT }
 		TAJ_1208 = { remove_core = THIS secede_province = TAJ }
 		29 = { remove_core = THIS }
@@ -102,13 +102,13 @@ country_event = {
 		}
 		random_owned = {
 			limit = {
-				IRY = {
+				HUI = {
 					neighbour = THIS
 					total_amount_of_divisions = 1
 					NOT = { war_with = THIS }
 				}
 			}
-			IRY = { country_event = { id = 183004 days = 30 } }
+			HUI = { country_event = { id = 183004 days = 30 } }
 		}
     }
 }
@@ -285,6 +285,7 @@ country_event = {
 	option = {
         name = "It's fine."
 		prestige = -5
+		ai_chance = { factor = 0 }
     }
 }
 

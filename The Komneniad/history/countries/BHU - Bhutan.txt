@@ -4,6 +4,7 @@ religion = gelugpa
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
+prestige = 2
 literacy = 0.01
 non_state_culture_literacy = 0.01
 
@@ -52,6 +53,11 @@ upper_house = {
 #Starting Consciousness
 consciousness = 0
 nonstate_consciousness = 0
+
+foreign_weapons = yes_foreign_weapons
+
+#Technologies
+flintlock_rifles = 1
 
 #Inventions
 modern_winemaking = yes

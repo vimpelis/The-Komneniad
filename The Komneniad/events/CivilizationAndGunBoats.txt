@@ -101,8 +101,8 @@ country_event = {
 					tag = MUS
 					tag = ARM
 					tag = GEO
-					tag = GNG
-					tag = FJN
+					tag = LNG
+					tag = MNY
 					tag = IRO
 					tag = ASY
 					tag = LBN
@@ -1937,11 +1937,6 @@ country_event = {
 
 	mean_time_to_happen = {
 		months = 200
-
-		modifier = {
-			factor = 0.9
-			plurality = 5
-		}
 		modifier = {
 			factor = 0.9
 			average_consciousness = 5
@@ -4160,6 +4155,14 @@ country_event = {
 
 	trigger = {
 		NOT = { tag = EGY }
+		NOT = {
+			tag = RUM
+			has_country_flag = RUM_had_exiles
+			OR = {
+				government = absolute_empire
+				government = absolute_monarchy
+			}
+		}
 	}
 
 	option = {
@@ -4441,7 +4444,7 @@ province_event = {
 
 		any_pop = {
 			limit = {
-				culture = hakka
+				culture = nanren
 			}
 			reduce_pop = 2.5
 		}

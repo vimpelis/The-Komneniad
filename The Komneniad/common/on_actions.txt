@@ -122,6 +122,7 @@ on_debtor_default_second =
     100 = 70003
 }
 
+#Special westernization events (currently for: EGY, RUM)
 on_civilize =
 {
     100 = 90910
@@ -129,6 +130,7 @@ on_civilize =
     100 = 178047
     100 = 178048
     100 = 178071
+    100 = 177049
 }
 
 on_my_factories_nationalized =

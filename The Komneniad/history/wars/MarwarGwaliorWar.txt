@@ -1,0 +1,26 @@
+name = "Shifting Puddle War"
+
+1835.3.1 = {
+	add_attacker = MAR
+	add_defender = GWA
+	add_defender = MEW
+	add_defender = BHO
+	war_goal = {
+		casus_belli = acquire_all_cores
+		country = MAR
+		actor = MAR
+		receiver = GWA
+	}
+	war_goal = {
+		casus_belli = humiliate
+		actor = GWA
+		receiver = MAR
+	}
+}
+
+1837.1.1 = {
+	rem_attacker = MAR
+	rem_defender = GWA
+	rem_defender = MEW
+	rem_defender = BHO
+}

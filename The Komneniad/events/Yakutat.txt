@@ -366,7 +366,6 @@ country_event = {
 
 	option = {
 		name = "Allow publishing to continue."
-		plurality = 1
         any_pop = {
 			scaled_consciousness = {
 				factor = 4

@@ -21,13 +21,13 @@ alliance = {
 
 alliance = {
     first = BRB
-    second = CLT
+    second = GAE
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 
 alliance = {
-    first = ZPD
+    first = SLV
     second = LIT
     start_date = 1836.1.1
     end_date = 1936.1.1
@@ -40,34 +40,27 @@ alliance = {
     end_date = 1936.1.1
 }
 
+#Balkans/Byz
 alliance = {
-    first = BYZ
+    first = RHO
     second = CIR
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
-
-alliance = {
-    first = SIE
-    second = MOL
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-
-alliance = {
-    first = SIE
-    second = MUN
-    start_date = 1836.1.1
-    end_date = 1936.1.1
-}
-
 alliance = {
     first = MUN
     second = MOL
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
+alliance = {
+    first = RHO
+    second = MUN
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
 
+#Laos
 alliance = {
     first = CHK
     second = XAN
@@ -75,9 +68,10 @@ alliance = {
     end_date = 1936.1.1
 }
 
+#China
 alliance = {
-    first = GNG
-    second = FJN
+    first = LNG
+    second = MNY
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
@@ -187,25 +181,25 @@ alliance = {
 }
 
 alliance = {
-    first = ZPD
+    first = SLV
     second = SAX
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 alliance = {
-    first = ZPD
+    first = SLV
     second = BRN
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 alliance = {
-    first = ZPD
+    first = SLV
     second = STT
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 alliance = {
-    first = ZPD
+    first = SLV
     second = WLG
     start_date = 1836.1.1
     end_date = 1936.1.1
@@ -228,6 +222,13 @@ alliance = {
 alliance = {
     first = ATA
     second = AST
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+
+alliance = {
+    first = NAG
+    second = GWA
     start_date = 1836.1.1
     end_date = 1936.1.1
 }

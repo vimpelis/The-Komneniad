@@ -622,3 +622,22 @@
         size = 500
     }
 }
+
+#Workers for the Thorgar Artillery Factory in Sindh
+2789 = { 
+	craftsmen = {
+        culture = sindi
+        religion = sunni
+        size = 1500
+    }
+	craftsmen = {
+        culture = danelander
+        religion = protestant
+        size = 200
+    }
+	clerks = {
+        culture = danelander
+        religion = protestant
+        size = 50
+    }
+}

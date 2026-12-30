@@ -1,32 +1,55 @@
-MUN = {
-    value = 200
-}
-SIE = {
-    value = 200
-}
-HUN = {
-    value = -75
-}
+MUN = { value = 200 }
+RHO = { value = 50 }
+SLV = { value = 50 }
+RUS = { value = 50 }
+HUN = { value = -50 }
 
 army = {
-    name = "Armata Principatul Moldovei"
+    name = "Army of the Principality of Moldavia"
     location = 670
     regiment = {
-        name = "1. Infanterie Moldovei"
+        name = "1st Infantry Regiment"
         type = infantry
         home = 670
     }
-
     regiment = {
-        name = "2. Infanterie Moldovei"
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 670
+    }
+    regiment = {
+        name = "3rd Infantry Regiment"
         type = infantry
         home = 672
     }
-
-    regiment = {
-        name = "3. Infanterie Moldovei"
+	regiment = {
+        name = "4th Infantry Regiment"
         type = infantry
         home = 671
     }
-
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 676
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 678
+    }
+	regiment = {
+        name = "3rd Artillery Regiment"
+        type = artillery
+        home = 673
+    }
+	regiment = {
+        name = "4th Artillery Regiment"
+        type = artillery
+        home = 969
+    }
+	regiment = {
+        name = "1st Cavalry Regiment"
+        type = hussar
+        home = 969
+    }
 }

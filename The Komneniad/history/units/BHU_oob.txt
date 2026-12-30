@@ -1,9 +1,38 @@
+KOC = { value = -200 }
+BNG = { value = -50 }
+GAE = { value = -50 }
+
 army = {
-    name = "Provincial Army of Bhutan"
+    name = "Army of Bhutan"
     location = 1329
-    regiment = {
-        name = "1. Tongsa Militia"
-        type = irregular
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
         home = 1329
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3745
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3751
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1328
+    }
+	regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1260
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 3751
     }
 }

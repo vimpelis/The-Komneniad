@@ -1,8 +1,8 @@
-owner = ZPD
-controller = ZPD
+owner = SLV
+controller = SLV
 add_core = SLS
 add_core = BOH
-add_core = ZPD
+add_core = SLV
 terrain = forest
 trade_goods = grain
 life_rating = 40

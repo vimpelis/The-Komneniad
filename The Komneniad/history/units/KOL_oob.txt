@@ -1,0 +1,46 @@
+BRB = { value = -200 }
+NAG = { value = 100 }
+GWA = { value = 100 }
+SAU = { value = 200 }
+GOL = { value = 50 }
+MEW = { value = -200 }
+
+army = {
+	name = "Army of Kolhapur Bhonsle"
+	location = 1301
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1301
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1301
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1301
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1299
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1299
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 1299
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 1300
+	}
+}

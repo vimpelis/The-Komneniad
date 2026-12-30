@@ -3,7 +3,7 @@ political_decisions = {
 		picture = gtfo
 		potential = {
 			OR = {
-				tag = CLT
+				tag = GAE
 				tag = DAN
 			}
 			has_country_flag = caerlleon_member
@@ -52,11 +52,11 @@ political_decisions = {
 		}
 	}
 	
-	CLT_invade_midlands = {
+	GAE_invade_midlands = {
 		picture = british_isles
 		potential = {
-			tag = CLT
-			NOT = { has_country_flag = CLT_invade_midlands }
+			tag = GAE
+			NOT = { has_country_flag = GAE_invade_midlands }
 		}
 		allow = {
 			state_n_government = 1
@@ -68,7 +68,7 @@ political_decisions = {
 			badboy = 12
 			ENG_284 = { add_core = THIS }
 			ENG_280 = { add_core = THIS }
-			set_country_flag = CLT_invade_midlands
+			set_country_flag = GAE_invade_midlands
 		}
 		ai_will_do = {
 			factor = 1
@@ -79,12 +79,12 @@ political_decisions = {
 		}
 	}
 	
-	CLT_unify_britain = {
+	GAE_unify_britain = {
 		picture = british_isles
 		potential = {
-			tag = CLT
-			has_country_flag = CLT_invade_midlands
-			NOT = { has_country_flag = CLT_unify_britain }
+			tag = GAE
+			has_country_flag = GAE_invade_midlands
+			NOT = { has_country_flag = GAE_unify_britain }
 		}
 		allow = {
 			nationalism_n_imperialism = 1
@@ -96,7 +96,7 @@ political_decisions = {
 			ENG_296 = { add_core = THIS }
 			ENG_300 = { add_core = THIS }
 			ENG_291 = { add_core = THIS }
-			set_country_flag = CLT_unify_britain
+			set_country_flag = GAE_unify_britain
 		}
 		ai_will_do = {
 			factor = 1
@@ -107,12 +107,12 @@ political_decisions = {
 		}
 	}
 	
-	CLT_peace_on_the_isles = {
+	GAE_peace_on_the_isles = {
 		picture = british_isles
 		potential = {
-			tag = CLT
-			has_country_flag = CLT_unify_britain
-			NOT = { has_country_flag = CLT_peace_on_the_isles }
+			tag = GAE
+			has_country_flag = GAE_unify_britain
+			NOT = { has_country_flag = GAE_peace_on_the_isles }
 		}
 		allow = {
 			revolution_n_counterrevolution = 1
@@ -123,7 +123,7 @@ political_decisions = {
 			prestige = 30
 			add_accepted_culture = danelander
 			add_accepted_culture = anglo_saxon
-			set_country_flag = CLT_peace_on_the_isles
+			set_country_flag = GAE_peace_on_the_isles
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -249,9 +249,9 @@ political_decisions = {
 		}
 		effect = {
 			badboy = 15
-			CLT_269 = { add_core = DAN }
-			CLT_271 = { add_core = DAN }
-			CLT_267 = { add_core = DAN }
+			GAE_269 = { add_core = DAN }
+			GAE_271 = { add_core = DAN }
+			GAE_267 = { add_core = DAN }
 			set_country_flag = DAN_unify_britain
 		}
 		ai_will_do = {

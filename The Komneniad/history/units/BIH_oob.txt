@@ -1,0 +1,64 @@
+PNJ = { value = -25 }
+DEL = { value = -150 }
+ROH = { value = -150 }
+AWA = { value = -150 truce_until = 1838.1.1 }
+TIR = { value = -200 }
+KOC = { value = 50 }
+BNG = { value = -100 }
+GAE = { value = -100 }
+BUN = { value = -50 }
+
+army = {
+    name = "Army of the Nawab of Bihar"
+    location = 3735
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3735
+    }
+	regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 3735
+    }
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
+        home = 3734
+    }
+	regiment = {
+        name = "4th Infantry Regiment"
+        type = infantry
+        home = 3734
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 3734
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 3734
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 1248
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 3754
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 3755
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 1245
+    }
+}

@@ -73,7 +73,6 @@ country_event = {
             produces = coal
             is_colonial = no
         }
-        plurality = 30
         civilized = yes
         OR = {
             government = hms_government
@@ -91,18 +90,6 @@ country_event = {
 
     mean_time_to_happen = {
         months = 600
-        modifier = {
-            factor = 0.8
-            plurality = 30
-        }
-        modifier = {
-            factor = 0.9
-            plurality = 35
-        }
-        modifier = {
-            factor = 1.5
-            NOT = { plurality = 30 }
-        }
     }
 
     option = {

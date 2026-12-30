@@ -1,6 +1,8 @@
-MUN = { value = -50 }
-SIE = { value = -100 }
+MUN = { value = -200 }
+SLV = { value = -200 }
+RHO = { value = -150 }
 MOL = { value = -50 }
+BAV = { value = -50 }
 
 army = {
     name = "1st Army"
@@ -8,7 +10,7 @@ army = {
 	regiment = {
         name = "1st Infantry Regiment"
         type = infantry
-        home = 642
+        home = 641
     }
     regiment = {
         name = "2nd Infantry Regiment"
@@ -18,41 +20,86 @@ army = {
 	regiment = {
         name = "3rd Infantry Regiment"
         type = infantry
-        home = 642
+        home = 641
     }
     regiment = {
         name = "4th Infantry Regiment"
         type = infantry
-        home = 643
+        home = 646
     }
     regiment = {
         name = "1st Cavalry Regiment"
         type = hussar
-        home = 3671
+        home = 643
     }
     regiment = {
         name = "1st Artillery Regiment"
         type = artillery
-        home = 639
+        home = 642
     }
 	regiment = {
         name = "2nd Artillery Regiment"
         type = artillery
-        home = 640
+        home = 642
     }
 	regiment = {
         name = "3rd Artillery Regiment"
         type = artillery
-        home = 3330
+        home = 3671
     }
 	regiment = {
         name = "4th Artillery Regiment"
         type = artillery
         home = 639
     }
+}
+
+army = {
+    name = "2nd Army"
+    location = 649
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 639
+    }
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
         home = 644
+    }
+    regiment = {
+        name = "4th Infantry Regiment"
+        type = infantry
+        home = 640
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = hussar
+        home = 649
+    }
+    regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 645
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 3330
+    }
+	regiment = {
+        name = "3rd Artillery Regiment"
+        type = artillery
+        home = 652
+    }
+	regiment = {
+        name = "4th Artillery Regiment"
+        type = artillery
+        home = 650
     }
 }

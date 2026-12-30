@@ -1,0 +1,144 @@
+PES = { value = -100 }
+KND = { value = -100 }
+MGT = { value = -50 }
+LAR = { value = -200 }
+BLC = { value = -100 }
+DEL = { value = -100 }
+AWA = { value = -100 }
+ROH = { value = 50 }
+TUR = { value = -100 }
+
+army = {
+	name = "Army of the Alizai Tribe"
+	location = 3809
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3810
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1230
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1232
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 1228
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 3808
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3811
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 1233
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3807
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 3807
+	}
+}
+
+army = {
+	name = "Army of the Ishakzai Tribe"
+	location = 3806
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3806
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1228
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1231
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = irregular
+		home = 1232
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1230
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1224
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 3820
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3797
+	}
+}
+
+army = {
+	name = "Army of the Nurzai Tribe"
+	location = 1234
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3804
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 3798
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = irregular
+		home = 3800
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1229
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1229
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 1229
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3809
+	}
+}

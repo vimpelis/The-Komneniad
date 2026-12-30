@@ -567,10 +567,6 @@ country_event = {
 				}
 				any_core = { owned_by = THIS }
 				exists = no
-				OR = {
-					is_cultural_union = no
-					tag = WAL
-				}
 				NOT = {
 					AND = {
 						is_primary_culture = THIS

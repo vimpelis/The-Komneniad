@@ -35,7 +35,7 @@ political_decisions = {
 		allow = {
 			money = 20000
 			OR = {
-				relation = { who = BYZ value = 75 }
+				relation = { who = RHO value = 75 }
 				AND = {
 					year = 1860
 					ai = yes

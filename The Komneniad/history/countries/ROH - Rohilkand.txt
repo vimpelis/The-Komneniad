@@ -2,7 +2,7 @@ capital = 1239
 primary_culture = pashtun
 culture = avadhi
 religion = sunni
-government = absolute_monarchy
+government = colonial_company
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.01
@@ -51,9 +51,11 @@ upper_house = {
 }
 
 foreign_weapons = yes_foreign_weapons
+foreign_artillery = yes_foreign_artillery
 
 #Technologies
 flintlock_rifles = 1
+bronze_muzzle_loaded_artillery = 1
 
 #Inventions
 modern_winemaking = yes
@@ -63,3 +65,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "ROH_oob.txt"
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}

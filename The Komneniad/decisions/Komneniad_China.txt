@@ -3,37 +3,33 @@ political_decisions = {
 		picture = yue_map
 		potential = {
 			OR = {
-				tag = GNG
-				tag = FJN
+				tag = LNG
+				tag = MNY
+				tag = ZHU
 			}
 			NOT = { exists = YUE }
 		}
 		allow = {
 			civilized = yes
-			OR = {
-				AND = {
-					tag = GNG
-					alliance_with = FJN
+			1493 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS }
 				}
-				AND = {
-					tag = FJN
-					alliance_with = GNG
+			}
+			1482 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS }
 				}
-				AND = {
-					tag = GNG
-					FJN = {
-						all_core = {
-							owned_by = THIS
-						}
-					}
-				}
-				AND = {
-					tag = FJN
-					GNG = {
-						all_core = {
-							owned_by = THIS
-						}
-					}
+			}
+			1502 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS }
 				}
 			}
 			war = no
@@ -41,43 +37,74 @@ political_decisions = {
 		effect = {
 			prestige = 20
 			change_tag = YUE
-			GNG = { 
-				annex_to = YUE
-				all_core = { add_core = YUE }
+			LNG = { all_core = { add_core = YUE } }
+			MNY = { all_core = { add_core = YUE } }
+			ZHU = { all_core = { add_core = YUE } }
+			random_country = {
+				limit = {
+					tag = LNG
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+				}
+				annex_to = THIS
 			}
-			FJN = {
-				annex_to = YUE
-				all_core = { add_core = YUE }
+			random_country = {
+				limit = {
+					tag = MNY
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+				}
+				annex_to = THIS
 			}
+			random_country = {
+				limit = {
+					tag = ZHU
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			add_accepted_culture = yue
+			add_accepted_culture = minyue
 			add_accepted_culture = wu
 			add_accepted_culture = zhuang
-			country_event = 165008
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	YUE_annex_taiwan = {
-		picture = taiwan_map
+	LNG_annex_zhuang = {
+		picture = yue_map
 		potential = {
-			OR = {
-				tag = YUE
-				tag = FJN
-			}
-			NOT = { has_country_flag = YUE_annex_taiwan }
+			tag = LNG
+			NOT = { 1502 = { is_core = THIS } }
 		}
 		allow = {
 			OR = {
-				state_n_government = 1
-				owns = 2681
+				owns = 1502
+				foreign_training = yes_foreign_training
+				foreign_officers = yes_foreign_officers
+				army_schools = yes_army_schools
 			}
 			war = no
 		}
 		effect = {
-			prestige = 10
-			CHI_1485 = { add_core = THIS }
-			set_country_flag = YUE_annex_taiwan
+			prestige = 5
+			badboy = 4
+			CHI_1504 = { add_core = THIS }
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+                factor = 0
+                badboy = 0.8
+            }
+		}
 	}
 	
 	YUE_annam_hegemony = {
@@ -85,7 +112,7 @@ political_decisions = {
 		potential = {
 			OR = {
 				tag = YUE
-				tag = GNG
+				tag = LNG
 			}
 			NOT = { has_country_flag = YUE_annam_hegemony }
 		}
@@ -93,16 +120,17 @@ political_decisions = {
 			OR = {
 				owns = 1374
 				owns = 1375
-				year = 1845
+				civilization_progress = 0.5
 			}
 			war = no
 		}
 		effect = {
 			prestige = 5
-			badboy = 5
-			years_of_research = 2
+			badboy = 8
 			DAI_1369 = { add_core = THIS }
 			DAI_1375 = { add_core = THIS }
+			3415 = { add_core = THIS }
+			3369 = { add_core = THIS }
 			set_country_flag = YUE_annam_hegemony
 		}
 		ai_will_do = {
@@ -114,94 +142,13 @@ political_decisions = {
 		}
 	}
 	
-	YUE_formalize_southern_borders = {
-		picture = vietnam_china
-		potential = {
-			has_country_flag = YUE_annam_hegemony
-			NOT = { has_country_flag = YUE_formalize_southern_borders }
-		}
-		allow = {
-			nationalism_n_imperialism = 1
-			DAI_1369 = { owned_by = THIS }
-			DAI_1375 = { owned_by = THIS }
-			war = no
-		}
-		effect = {
-			prestige = 10
-			badboy = 2
-			3415 = { add_core = THIS }
-			3369 = { add_core = THIS }
-			add_accepted_culture = vietnamese
-			set_country_flag = YUE_formalize_southern_borders
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.9
-            }
-		}
-	}
-	
-	YUE_northern_expedition = {
-		picture = south_china_map
-		potential = {
-			tag = YUE
-			NOT = { has_country_flag = YUE_northern_expedition }
-		}
-		allow = {
-			nationalism_n_imperialism = 1
-			rank = 12
-			war = no
-		}
-		effect = {
-			badboy = 15
-			CHI_1526 = { add_core = THIS }
-			CHI_1547 = { add_core = THIS }
-			CHI_1545 = { add_core = THIS }
-			set_country_flag = YUE_northern_expedition
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.4
-            }
-		}
-	}
-	
-	YUE_liberate_wu = {
-		picture = east_china_map
-		potential = {
-			tag = YUE
-			NOT = { has_country_flag = YUE_liberate_wu }
-		}
-		allow = {
-			nationalism_n_imperialism = 1
-			rank = 12
-			war = no
-		}
-		effect = {
-			badboy = 7
-			CHI_1470 = { add_core = THIS }
-			set_country_flag = YUE_liberate_wu
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.7
-            }
-		}
-	}
-	
 	YUE_reinforce_bo_ni = {
 		picture = historic_lanfang_map
 		potential = {
 			OR = {
-				primary_culture = min
+				primary_culture = minyue
 				primary_culture = yue
-				primary_culture = hakka
+				primary_culture = nanren
 			}
 			owns = 10
 			NOT = { has_global_flag = YUE_reinforce_bo_ni }
@@ -237,159 +184,160 @@ political_decisions = {
 		}
 	}
 	
-	YUE_proclaim_scs_hegemony = {
-		picture = south_china_sea
+	YUE_expand_the_south = {
+		picture = yue_map
 		potential = {
 			tag = YUE
-			NOT = { has_country_flag = YUE_proclaim_scs_hegemony }
+			OR = {
+				year = 1900
+				nationalism_n_imperialism = 1
+			}
+			NOT = { 1524 = { is_core = THIS } }
 		}
 		allow = {
-			revolution_n_counterrevolution = 1
-			rank = 5
-			total_amount_of_ships = 100
-			has_country_flag = YUE_liberate_wu
-			has_country_flag = YUE_northern_expedition
-			has_country_flag = YUE_formalize_southern_borders
-			has_country_flag = YUE_annex_taiwan
-			has_global_flag = YUE_reinforce_bo_ni
-			all_core = { owned_by = THIS }
+			OR = {
+				nationalism_n_imperialism = 1
+				AND = {
+					year = 1910
+					state_n_government = 1
+				}
+			}
 			war = no
 		}
 		effect = {
-			prestige = 25
-			badboy = 24.5
-			PHL = { all_core = { add_core = THIS } }
-			CMP = { all_core = { add_core = THIS } }
-			SUL = {
-				all_core = {
-					add_core = THIS
-					add_core = LAN
-				}
-			}
-			ENG_1384 = { add_core = THIS }
-			ENG_1391 = { add_core = THIS }
-			set_country_flag = YUE_proclaim_scs_hegemony
+			badboy = 15
+			CHI_1526 = { add_core = THIS }
+			CHI_1547 = { add_core = THIS }
+			CHI_1545 = { add_core = THIS }
+			1524 = { add_core = THIS }
+			1528 = { add_core = THIS }
+			1529 = { add_core = THIS }
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = {
                 factor = 0
-                badboy = 0.95
+                badboy = 0.4
             }
 		}
-	}
-	
-	YUE_accept_tawalisi = {
-		picture = peking_convention
-		potential = {
-			tag = YUE
-			has_country_flag = YUE_proclaim_scs_hegemony
-			NOT = { has_country_flag = YUE_accept_tawalisi }
-		}
-		allow = {
-			PHL = {
-				all_core = {
-					owned_by = THIS
-				}
-			}
-			war = no
-		}
-		effect = {
-			prestige = 5
-			add_accepted_culture = filipino
-			add_accepted_culture = moro
-			set_country_flag = YUE_accept_tawalisi
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	YUE_accept_minors = {
-		picture = peking_convention
-		potential = {
-			tag = YUE
-			has_country_flag = YUE_proclaim_scs_hegemony
-			NOT = { has_country_flag = YUE_accept_minors }
-		}
-		allow = {
-			CMP = {
-				all_core = {
-					owned_by = THIS
-				}
-			}
-			war = no
-		}
-		effect = {
-			prestige = 5
-			add_accepted_culture = asian_minor
-			set_country_flag = YUE_accept_minors
-		}
-		ai_will_do = { factor = 1 }
 	}
 	
 	unify_china = {
 		picture = china_map
 		potential = {
-			primary_culture = han_chinese
+			OR = {
+				primary_culture = han_chinese
+				primary_culture = hanhui
+			}
 			NOT = { exists = CHI }
+			NOT = { has_country_flag = is_china }
 		}
 		allow = {
-			CHI = {
-				all_core = {
-					OR = {
-						owned_by = THIS
-						region = CHI_1490
-					}
-				}
-			}
+			owns = 2221
+			owns = 1616
+			owns = 1524
 			war = no
 		}
 		effect = {
-			change_tag = CHI
-			country_event = 165018
+			prestige = 25
+			war_exhaustion = -25
+			any_country = { clr_country_flag = is_china }
+			remove_country_modifier = chinese_warfare
+			random_owned = {
+				limit = {
+					owner = {
+						OR = {
+							government = democracy
+							government = presidential_dictatorship
+							government = proletarian_dictatorship
+							government = radical_republic
+							government = fascist_dictatorship
+							government = league
+						}
+					}
+				}
+				owner = {
+					change_tag = CHI
+					CHI_1601 = { add_core = CHI }
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						NOT = {
+							OR = {
+								government = democracy
+								government = presidential_dictatorship
+								government = proletarian_dictatorship
+								government = radical_republic
+								government = fascist_dictatorship
+								government = league
+							}
+						}
+					}
+				}
+				owner = {
+					government = absolute_empire
+					set_country_flag = is_china
+					CHI_1601 = { add_core = CHI }
+					CHI = { all_core = { add_core = THIS } }
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						tag = HUI
+					}
+				}
+				owner = {
+					1586 = { add_core = HUI }
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	CHI_reclaim_south = {
+	CHI_integrate_south = {
 		picture = yue_map
 		potential = {
 			OR = {
 				tag = CHI
-				tag = XIE
-				AND = {
-					tag = TUT
-					has_country_flag = KOR_china_united
-				}
+				has_country_flag = is_china
 			}
-			NOT = { has_country_flag = CHI_reclaim_south }
+			NOT = { has_global_flag = CHI_integrate_south }
 		}
 		allow = {
-			year = 1850
-			all_core = {
-				owned_by = THIS
-			}
+			owns = 1493
+			owns = 1482
 			OR = {
-				civilized = yes
-				prestige = 100
+				state_n_government = 1
+				AND = {
+					admin_reform = yes_admin_reform
+					year = 1875
+				}
 			}
 			war = no
 		}
 		effect = {
 			badboy = 20
-			GNG = { all_core = { add_core = THIS } }
-			FJN = { all_core = { add_core = THIS } }
-			YUE = { all_core = { add_core = THIS } }
+			CHI_1504 = { add_core = THIS add_core = CHI }
+			CHI_1493 = { add_core = THIS add_core = CHI }
+			CHI_1499 = { add_core = THIS add_core = CHI }
+			CHI_1482 = { add_core = THIS add_core = CHI }
+			CHI_1485 = { add_core = THIS add_core = CHI }
+			CHI_1610 = { add_core = THIS add_core = CHI }
 			any_country = {
 				limit = {
 					OR = {
-						tag = GNG
-						tag = FJN
+						tag = LNG
+						tag = MNY
+						tag = ZHU
 					}
 					in_sphere = THIS
 				}
 				annex_to = THIS
 			}
-			set_country_flag = CHI_reclaim_south
+			set_global_flag = CHI_integrate_south
 		}
 		ai_will_do = {
 			factor = 1
@@ -400,47 +348,13 @@ political_decisions = {
 		}
 	}
 	
-	CHI_reclaim_yunnan = {
-		picture = yunnan_map
-		potential = {
-			OR = {
-				tag = CHI
-				tag = XIE
-			}
-			NOT = { has_country_flag = CHI_reclaim_yunnan }
-		}
-		allow = {
-			year = 1848
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			badboy = 10
-			YNN = { all_core = { add_core = THIS } }
-			any_country = {
-				limit = {
-					tag = YNN
-					in_sphere = THIS
-				}
-				annex_to = THIS
-			}
-			set_country_flag = CHI_reclaim_yunnan
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
-	}
-	
 	CHI_freedom_of_religion = {
 		picture = china_map
 		potential = {
-			tag = CHI
+			OR = {
+				tag = CHI
+				has_country_flag = is_china
+			}
 			year = 1880
 			NOT = { has_country_flag = CHI_freedom_of_religion }
 		}
@@ -460,101 +374,10 @@ political_decisions = {
 		effect = {
 			prestige = 10
 			add_accepted_culture = hanhui
+			add_accepted_culture = han_chinese
 			set_country_flag = CHI_freedom_of_religion
 		}
 		ai_will_do = { factor = 1 }
-	}
-	
-	CHI_integrate_the_south = {
-		picture = china_map
-		potential = {
-			OR = {
-				tag = CHI
-				tag = TUT
-				tag = XIE
-			}
-			has_country_flag = CHI_reclaim_south
-			NOT = { has_country_flag = CHI_integrate_the_southerners }
-		}
-		allow = {
-			revolution_n_counterrevolution = 1
-			all_core = { owned_by = THIS }
-			war = no
-		}
-		effect = {
-			prestige = 10
-			add_accepted_culture = yue
-			add_accepted_culture = min
-			add_accepted_culture = hakka
-			add_accepted_culture = wu
-			set_country_flag = CHI_integrate_the_southerners
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	CHI_reclaim_taiwan = {
-		picture = taiwan_map
-		potential = {
-			OR = {
-				tag = CHI
-				tag = TUT
-				tag = XIE
-			}
-			2681 = { NOT = { is_core = THIS } }
-			has_country_flag = CHI_reclaim_south
-			NOT = { has_country_flag = CHI_reclaim_taiwan }
-		}
-		allow = {
-			OR = {
-				civilized = yes
-				NOT = { exists = TAI }
-			}
-			1493 = { owned_by = THIS }
-			1482 = { owned_by = THIS }
-			war = no
-		}
-		effect = {
-			badboy = 5
-			TAI = { all_core = { add_core = THIS } }
-			set_country_flag = CHI_reclaim_taiwan
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.8
-            }
-		}
-	}
-	
-	CHI_northern_frontier = {
-		picture = manchuria_map
-		potential = {
-			tag = CHI
-			NOT = { has_country_flag = CHI_northern_frontier }
-		}
-		allow = {
-			nationalism_n_imperialism = 1
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			badboy = 10
-			CHI_1532 = { add_core = CHI }
-			1479 = { add_core = CHI }
-			1480 = { add_core = CHI }
-			1481 = { add_core = CHI }
-			set_country_flag = CHI_northern_frontier
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
 	}
 	
 	CHI_build_arsenal = {
@@ -571,355 +394,121 @@ political_decisions = {
 		}
 		effect = {
 			treasury = -25000
-			country_event = 165023
+			country_event = 165009
 			clr_country_flag = arsenal_available
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	KOR_form_tultaehan = {
+	CHI_self_strengthening_movement = {
 		picture = china_map
-		potential = {
-			tag = KOR
-			NOT = {	exists = TUT }
-			NOT = { has_country_flag = KOR_fail_china }
-		}
-		allow = {
-			all_core = {
-				OR = {
-					owned_by = THIS
-					NOT = { is_core = CHI }
-					has_province_modifier = treaty_port
-				}
-			}
-			owns = 1616
-			owns = 2221
-			NOT = { exists = HUI }
-			war = no
-		}
-		effect = {
-			change_tag = TUT
-			HEB = { all_core = { add_core = THIS } }
-			add_accepted_culture = han_chinese
-			country_event = 165026
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	KOR_eat_manchuria = {
-		picture = manchuria_map
 		potential = {
 			OR = {
-				tag = KOR
-				tag = TUT
+				tag = CHI
+				has_country_flag = is_china
 			}
-			NOT = { has_country_flag = KOR_eat_manchuria }
+			civilized = no
+			NOT = { has_country_flag = self_strengthening_movement_active }
 		}
 		allow = {
-			state_n_government = 1
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			badboy = 10
-			MCK = {
-				all_core = {
-					add_core = THIS
-				}
-			}
-			add_accepted_culture = manchu
-			set_country_flag = KOR_eat_manchuria
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
-	}
-	
-	KOR_colonize_sakhalin = {
-		picture = japanese_sakhalin
-		potential = {
+			year = 1860
 			OR = {
-				tag = KOR
-				tag = TUT
+				has_recently_lost_war = yes
+				average_militancy = 5
+				literacy = 0.15
 			}
-			1086 = { empty = yes }
-			1087 = { empty = yes }
-		}
-		allow = {
-			year = 1852
-			owns = 1083
+			money = 250000
 			war = no
 		}
 		effect = {
-			badboy = 2
-			relation = {
-				who = RUS
-				value = -50
-			}
-			1086 = {
-				secede_province = THIS
-				add_core = THIS
-			}
-			1087 = {
-				secede_province = THIS
-				add_core = THIS
-			}
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.9
-            }
-		}
-	}
-	
-	KOR_end_to_chaos = {
-		picture = china_map
-		potential = {
-			tag = TUT
-			NOT = { has_country_flag = KOR_end_to_chaos }
-		}
-		allow = {
-			HUB = { all_core = { owned_by = THIS } }
-			HNN = { all_core = { owned_by = THIS } }
-			SXI = { all_core = { owned_by = THIS } }
-			SZC = { all_core = { owned_by = THIS } }
-			JIA = { all_core = { owned_by = THIS } }
-			war = no
-		}
-		effect = {
-			badboy = 10
-			any_pop = {
-				militancy = -2
-				consciousness = -2
-			}
-			CHI = {
-				all_core = {
-					add_core = THIS
-				}
-			}
-			YNN = {
-				all_core = {
-					add_core = THIS
-				}
-			}
-			set_country_flag = KOR_end_to_chaos
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
-	}
-	
-	KOR_china_united = {
-		picture = china_map
-		potential = {
-			tag = TUT
-			has_country_flag = KOR_end_to_chaos
-			NOT = { has_country_flag = KOR_china_united }
-		}
-		allow = {
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			prestige = 20
-			add_accepted_culture = hanhui
-			any_pop = {
-				militancy = -2
-				consciousness = -2
-			}
-			set_country_flag = KOR_china_united
+			treasury = -250000
+			add_country_modifier = { name = self_strengthening_movement duration = 10950 }
+			set_country_flag = self_strengthening_movement_active
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	IRY_middle_kingdoms_intervention = {
-		picture = china_map
-		potential = {
-			tag = IRY
-			NOT = { has_country_flag = IRY_middle_kingdoms_intervention }
-		}
-		allow = {
-			all_core = {
-				owned_by = THIS
-			}
-			OR = {
-				NOT = {
-					1559 = {
-						owner = {
-							brigades_compare = 0.25
-						}
-					}
-				}
-				year = 1840
-			}
-			war = no
-		}
-		effect = {
-			badboy = 5
-			CHI_1559 = { add_core = IRY }
-			set_country_flag = IRY_middle_kingdoms_intervention
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.8
-            }
-		}
-	}
-	
-	IRY_into_the_chaos = {
-		picture = china_map
-		potential = {
-			tag = IRY
-			has_country_flag = IRY_middle_kingdoms_intervention
-			NOT = { has_country_flag = IRY_into_the_chaos }
-		}
-		allow = {
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			badboy = 10
-			SZC = { all_core = { add_core = IRY } }
-			HUB = { all_core = { add_core = IRY } }
-			set_country_flag = IRY_into_the_chaos
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
-	}
-	
-	IRY_the_open_plains = {
-		picture = china_map
-		potential = {
-			tag = IRY
-			has_country_flag = IRY_into_the_chaos
-			NOT = { has_country_flag = IRY_the_open_plains }
-		}
-		allow = {
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			badboy = 10
-			prestige = 10
-			set_country_flag = IRY_the_open_plains
-			set_country_flag = chinese_cb_allowed
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.6
-            }
-		}
-	}
-	
-	IRY_form_xie = {
-		picture = china_map
-		potential = {
-			tag = IRY
-			has_country_flag = IRY_the_open_plains
-			NOT = { exists = XIE }
-		}
-		allow = {
-			owns = 1616
-			owns = 2221
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			change_tag = XIE
-			add_accepted_culture = han_chinese
-			add_accepted_culture = hanhui
-			country_event = 165029
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	IRY_liberate_manchuria = {
-		picture = china_map
-		potential = {
-			tag = XIE
-			NOT = { has_country_flag = IRY_liberate_manchuria }
-		}
-		allow = {
-			state_n_government = 1
-			all_core = {
-				owned_by = THIS
-			}
-			war = no
-		}
-		effect = {
-			MCK = { all_core = { add_core = THIS } }
-			add_accepted_culture = manchu
-			set_country_flag = IRY_liberate_manchuria
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	HUI_southern_reclamation = {
-		picture = china_map
+	HUI_formalize_oirat_banners = {
+		picture = gulf_of_tonkin
 		potential = {
 			tag = HUI
-			has_country_flag = HUI_victory
-			NOT = { has_country_flag = HUI_southern_reclamation }
+			NOT = { has_country_flag = HUI_formalize_oirat_banners }
 		}
 		allow = {
-			all_core = {
-				owned_by = THIS
+			OR = {
+				admin_reform = yes_admin_reform
+				civilized = yes
 			}
 			war = no
 		}
 		effect = {
 			prestige = 10
-			set_country_flag = chinese_cb_allowed
-			set_country_flag = HUI_southern_reclamation
+			badboy = 8
+			add_accepted_culture = oirat
+			CHI_1600 = { add_core = THIS }
+			CHI_1594 = { add_core = THIS }
+			1186 = { add_core = THIS }
+			1188 = { add_core = THIS }
+			1190 = { add_core = THIS }
+			3604 = { add_core = THIS }
+			3605 = { add_core = THIS }
+			set_country_flag = HUI_formalize_oirat_banners
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+                factor = 0
+                badboy = 0.6
+            }
+		}
+	}
+	
+	HUI_subjugate_tibet = {
+		picture = gulf_of_tonkin
+		potential = {
+			tag = HUI
+			has_country_flag = is_china
+			NOT = { has_country_flag = HUI_subjugate_tibet }
+		}
+		allow = {
+			all_core = { OR = { owned_by = THIS empty = yes } }
+			OR = {
+				civilization_progress = 0.5
+				civilized = yes
+			}
+			war = no
+		}
+		effect = {
+			prestige = 10
+			badboy = 8
+			TIB = { all_core = { add_core = THIS } }
+			set_country_flag = HUI_subjugate_tibet
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+                factor = 0
+                badboy = 0.6
+            }
+		}
 	}
 	
 	YUE_kapok_war = {
 		picture = kapok_war
 		potential = {
 			OR = {
-				tag = GNG
-				tag = FJN
+				tag = LNG
+				tag = MNY
 			}
 			OR = {
 				civilized = yes
 				has_country_flag = debug_enabled
 			}
-			GNG = {
+			LNG = {
 				exists = yes
 				is_vassal = no
 			}
-			FJN = {
+			MNY = {
 				exists = yes
 				is_vassal = no
 			}
@@ -933,31 +522,31 @@ political_decisions = {
 			}
 			OR = {
 				AND = {
-					tag = GNG
-					NOT = { truce_with = FJN }
-					NOT = { alliance_with = FJN }
+					tag = LNG
+					NOT = { truce_with = MNY }
+					NOT = { alliance_with = MNY }
 					OR = {
 						NOT = {
 							relation = {
-								who = FJN
+								who = MNY
 								value = 50
 							}
 						}
-						year = 1890
+						year = 1905
 					}
 				}
 				AND = {
-					tag = FJN
-					NOT = { truce_with = GNG }
-					NOT = { alliance_with = GNG }
+					tag = MNY
+					NOT = { truce_with = LNG }
+					NOT = { alliance_with = LNG }
 					OR = {
 						NOT = {
 							relation = {
-								who = GNG
+								who = LNG
 								value = 50
 							}
 						}
-						year = 1890
+						year = 1905
 					}
 				}
 			}
@@ -966,33 +555,8 @@ political_decisions = {
 		effect = {
 			set_global_flag = YUE_kapok_war
 			random_country = {
-				limit = { OR = { tag = GNG tag = FJN } NOT = { tag = THIS } }
-				country_event = 165038
-			}
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	YUE_kapok_destroy_relations = {
-		picture = kapok_war
-		potential = {
-			OR = {
-				tag = GNG
-				tag = FJN
-			}
-			has_country_flag = debug_enabled
-		}
-		allow = {
-			ai = no
-		}
-		effect = {
-			relation = {
-				who = GNG
-				value = -400
-			}
-			relation = {
-				who = FJN
-				value = -400
+				limit = { OR = { tag = LNG tag = MNY } NOT = { tag = THIS } }
+				country_event = 165010
 			}
 		}
 		ai_will_do = { factor = 1 }

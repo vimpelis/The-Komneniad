@@ -1,9 +1,9 @@
-owner = ZPD
-controller = ZPD
+owner = SLV
+controller = SLV
 add_core = SLS
 add_core = BOH
 add_core = POL
-add_core = ZPD
+add_core = SLV
 trade_goods = coal
 life_rating = 40
 terrain = mining_district

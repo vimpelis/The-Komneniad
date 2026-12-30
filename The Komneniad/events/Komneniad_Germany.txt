@@ -225,7 +225,7 @@ country_event = {
 			value = -100
 		}
 		relation = {
-			who = ZPD
+			who = SLV
 			value = -100
 		}
 		any_country = {
@@ -253,7 +253,7 @@ country_event = {
 		any_country = {
 			limit = {
 				OR = {
-					tag = ZPD
+					tag = SLV
 					tag = BRB
 				}
 			}
@@ -290,7 +290,7 @@ country_event = {
     }
 }
 
-#Frankfurt Proclamation - Notf. to BRB and ZPD
+#Frankfurt Proclamation - Notf. to BRB and SLV
 country_event = {
     id = 155012
     title = "The Frankfurt Proclamation"
@@ -681,7 +681,7 @@ country_event = {
 		}
 		729 = { is_core = THIS }
 		NOT = { owns = 729 }
-		736 = { owner = { OR = { is_culture_group = italian has_country_flag = BYZ_avenge_fourth_crusade } } }
+		736 = { owner = { OR = { is_culture_group = italian has_country_flag = RHO_avenge_fourth_crusade } } }
     }
 
     fire_only_once = yes
@@ -710,7 +710,7 @@ country_event = {
 		}
 		736 = { is_core = THIS }
 		NOT = { owns = 736 }
-		736 = { owner = { OR = { is_culture_group = italian has_country_flag = BYZ_avenge_fourth_crusade } } }
+		736 = { owner = { OR = { is_culture_group = italian has_country_flag = RHO_avenge_fourth_crusade } } }
     }
 
     fire_only_once = yes

@@ -1,10 +1,10 @@
 political_decisions = {
-	ZPD_annex_prussia = {
+	SLV_annex_prussia = {
 		picture = GER_prussia
 		potential = {
-			tag = ZPD
+			tag = SLV
 			exists = PRU
-			NOT = { has_country_flag = ZPD_annex_prussia }
+			NOT = { has_country_flag = SLV_annex_prussia }
 		}
 		allow = {
 			OR = {
@@ -21,19 +21,19 @@ political_decisions = {
 			any_country = {
 				limit = {
 					tag = PRU
-					in_sphere = ZPD
+					in_sphere = SLV
 				}
-				annex_to = ZPD
+				annex_to = SLV
 			}
 			PRU = {
 				all_core = {
 					limit = {
 						NOT = { is_core = LIT }
 					}
-					add_core = ZPD
+					add_core = SLV
 				}
 			}
-			set_country_flag = ZPD_annex_prussia
+			set_country_flag = SLV_annex_prussia
 		}
 		ai_will_do = {
 			factor = 1
@@ -44,11 +44,11 @@ political_decisions = {
 		}
 	}
 	
-	ZPD_great_national_reform = {
+	SLV_great_national_reform = {
 		picture = slavic_congress_seal
 		potential = {
-			tag = ZPD
-			NOT = { has_country_flag = ZPD_great_national_reform }
+			tag = SLV
+			NOT = { has_country_flag = SLV_great_national_reform }
 		}
 		allow = {
 			OR = {
@@ -101,17 +101,17 @@ political_decisions = {
 				annex_to = THIS
 				all_core = { add_core = THIS }
 			}
-			set_country_flag = ZPD_great_national_reform
+			set_country_flag = SLV_great_national_reform
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	ZPD_influence_ngf = {
+	SLV_influence_ngf = {
 		picture = GER_map
 		potential = {
-			tag = ZPD
+			tag = SLV
 			NOT = { exists = NGF exists = GER }
-			NOT = {	has_country_flag = ZPD_influence_ngf }
+			NOT = {	has_country_flag = SLV_influence_ngf }
 		}
 		allow = {
 			truce_with = BAV
@@ -129,19 +129,19 @@ political_decisions = {
 			diplomatic_influence = { who = MST value = 100 }
 			diplomatic_influence = { who = ANH value = 100 }
 			diplomatic_influence = { who = ALM value = 100 }
-			set_country_flag = ZPD_influence_ngf
+			set_country_flag = SLV_influence_ngf
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
-	ZPD_create_ngf = {
+	SLV_create_ngf = {
 		picture = GER_map
 		potential = {
-			tag = ZPD
+			tag = SLV
 			NOT = { exists = NGF exists = GER }
-			NOT = {	has_country_flag = ZPD_create_ngf }
+			NOT = {	has_country_flag = SLV_create_ngf }
 		}
 		allow = {
 			nationalism_n_imperialism = 1
@@ -189,7 +189,7 @@ political_decisions = {
 				who = SGF
 				value = -400
 			}
-			set_country_flag = ZPD_create_ngf
+			set_country_flag = SLV_create_ngf
 		}
 		ai_will_do = {
 			factor = 1
@@ -200,11 +200,11 @@ political_decisions = {
 		}
 	}
 	
-	ZPD_expand_ngf = {
+	SLV_expand_ngf = {
 		picture = GER_map
 		potential = {
-			tag = ZPD
-			has_country_flag = ZPD_create_ngf
+			tag = SLV
+			has_country_flag = SLV_create_ngf
 			is_our_vassal = NGF
 			OR = {
 				exists = ALM
@@ -255,15 +255,15 @@ political_decisions = {
 		}
 	}
 	
-	ZPD_take_sorbia = {
+	SLV_take_sorbia = {
 		picture = sorbs
 		potential = {
-			tag = ZPD
+			tag = SLV
 			SAX = {
 				owns = 683
 				in_sphere = THIS
 			}
-			NOT = { has_country_flag = ZPD_take_sorbia }
+			NOT = { has_country_flag = SLV_take_sorbia }
 		}
 		allow = {
 			SAX = { war = no }
@@ -302,14 +302,14 @@ political_decisions = {
 		}
 	}
 	
-	ZPD_liberate_sorbia = {
+	SLV_liberate_sorbia = {
 		picture = sorbs
 		potential = {
-			tag = ZPD
+			tag = SLV
 			NOT = { owns = 683 }
 			NOT = { 683 = { is_core = THIS } }
 			SAX = { NOT = { in_sphere = THIS } }
-			NOT = { has_country_flag = ZPD_liberate_sorbia }
+			NOT = { has_country_flag = SLV_liberate_sorbia }
 		}
 		allow = {
 			state_n_government = 1
@@ -320,7 +320,7 @@ political_decisions = {
 			3416 = { add_core = THIS }
 			552 = { add_core = THIS }
 			687 = { add_core = THIS }
-			set_country_flag = ZPD_liberate_sorbia
+			set_country_flag = SLV_liberate_sorbia
 		}
 		ai_will_do = {
 			factor = 1
@@ -331,12 +331,12 @@ political_decisions = {
 		}
 	}
 	
-	ZPD_integrate_the_sorbs = {
+	SLV_integrate_the_sorbs = {
 		picture = sorbs
 		potential = {
-			tag = ZPD
+			tag = SLV
 			LUS = { all_core = { owned_by = THIS } }
-			NOT = { has_country_flag = ZPD_integrate_the_sorbs }
+			NOT = { has_country_flag = SLV_integrate_the_sorbs }
 		}
 		allow = {
 			nationalism_n_imperialism = 1
@@ -352,7 +352,7 @@ political_decisions = {
 					remove_core = SAX
 				}
 			}
-			set_country_flag = ZPD_integrate_the_sorbs
+			set_country_flag = SLV_integrate_the_sorbs
 		}
 		ai_will_do = { factor = 1 }
 	}

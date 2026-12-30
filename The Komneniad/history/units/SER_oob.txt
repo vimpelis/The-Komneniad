@@ -1,0 +1,54 @@
+HUN = { value = -200 }
+CRO = { value = 100 }
+RHO = { value = 200 }
+MUN = { value = -50 }
+
+army = {
+    name = "1st Army"
+    location = 794
+    regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 794
+    }
+	regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 794
+    }
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
+        home = 794
+    }
+	regiment = {
+        name = "4th Infantry Regiment"
+        type = infantry
+        home = 804
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 802
+    }
+	regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = 3346
+    }
+	regiment = {
+        name = "3rd Artillery Regiment"
+        type = artillery
+        home = 798
+    }
+	regiment = {
+        name = "4th Artillery Regiment"
+        type = artillery
+        home = 798
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = hussar
+        home = 796
+    }
+}

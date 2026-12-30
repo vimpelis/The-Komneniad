@@ -1,39 +1,49 @@
+DEN = { value = -100 }
+TAM = { value = -200 }
+NAG = { value = -50 }
+GWA = { value = -50 }
+KOL = { value = -150 }
+SAU = { value = -200 }
+ARE = { value = 50 }
+BRB = { value = 25 }
+GOL = { value = -100 }
+
 army = {
-    name = "Army of the Wadiyar of Mysore"
-    location = 1314
-    regiment = {
-        name = "1. Mysore Contingent"
-        type = irregular
+    name = "Army of the Mysore Kingdom"
+    location = 1313
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3703
+    }
+	regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
         home = 1314
     }
-
-    regiment = {
-        name = "2. Mysore Contingent"
-        type = irregular
+	regiment = {
+        name = "3rd Infantry Regiment"
+        type = infantry
         home = 1313
     }
-
-    regiment = {
-        name = "3. Mysore Contingent"
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
         type = irregular
         home = 1315
     }
-
-	regiment = {
-        name = "4. Mysore Contingent"
-        type = irregular
-        home = 1310
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1308
     }
-	
 	regiment = {
-        name = "5. Mysore Contingent"
-        type = irregular
-        home = 1304
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 3707
     }
-	
 	regiment = {
-        name = "6. Mysore Contingent"
-        type = irregular
-        home = 1309
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 3708
     }
 }

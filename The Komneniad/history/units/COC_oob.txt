@@ -1,0 +1,18 @@
+DEN = { value = 25 }
+ARE = { value = -100 }
+VND = { value = 50 }
+
+army = {
+    name = "Army of the Cochin Kingdom"
+    location = 3701
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3701
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3701
+    }
+}

@@ -182,68 +182,6 @@
         size = 11350
     }
 }
-#Firuza
-3369 = {
-    aristocrats = {
-        culture = han_chinese
-        religion = confucian
-        size = 750
-    }
-
-    aristocrats = {
-        culture = hanhui
-        religion = sunni
-        size = 250
-    }
-
-    clergymen = {
-        culture = hanhui
-        religion = sunni
-        size = 500
-    }
-
-    artisans = {
-        culture = hanhui
-        religion = sunni
-        size = 5000
-    }
-
-    soldiers = {
-        culture = hanhui
-        religion = sunni
-        size = 2000
-    }
-
-    farmers = {
-        culture = hanhui
-        religion = sunni
-        size = 21000
-    }
-
-    farmers = {
-        culture = yi
-        religion = animist
-        size = 7000
-    }
-
-    farmers = {
-        culture = miao
-        religion = animist
-        size = 5000
-    }
-
-    farmers = {
-        culture = han_chinese
-        religion = confucian
-        size = 9000
-    }
-
-    farmers = {
-        culture = zhuang
-        religion = animist
-        size = 28000
-    }
-}
 #Kizil Arvut (88000/22000 POPS)
 1205 = {
     aristocrats = {

@@ -10,13 +10,13 @@
     }
 
     labourers = {
-        culture = min
+        culture = minyue
         religion = protestant
         size = 900
     }
 
     labourers = {
-        culture = min
+        culture = minyue
         religion = mahayana
         size = 2400
     }
@@ -121,7 +121,7 @@
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 1200
     }
@@ -352,7 +352,7 @@
     }
 
     slaves = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 300
     }
@@ -414,7 +414,7 @@
     }
 
     slaves = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 1000
     }
@@ -787,49 +787,49 @@
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 25
     }
 
     soldiers = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 75
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 400
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 1200
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 325
     }
 
 	soldiers = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 50
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 150
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 25
     }
@@ -921,19 +921,19 @@
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 575
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 50
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 10
     }
@@ -1043,19 +1043,19 @@
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 575
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 50
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 10
     }
@@ -1166,19 +1166,19 @@
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 575
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 50
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = protestant
         size = 10
     }
@@ -1311,25 +1311,25 @@
     }
 
     farmers = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 2575
     }
 
     clergymen = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 50
     }
 
     artisans = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 250
     }
 
     aristocrats = {
-        culture = hakka
+        culture = nanren
         religion = mahayana
         size = 25
     }

@@ -1,30 +1,30 @@
 #160000-02 - EGY help from RUS
 #03 - starting event
-#04 - notification to BYZ
+#04 - notification to RHO
 #05 - RUS decides if send delegation or not
-#06 - BYZ choice: war or peace?								ACCEPT -100 HI DECLINE +2 HI
-#07 - BYZ rejects peace
-###08 - BYZ accepts peace
+#06 - RHO choice: war or peace?								ACCEPT -100 HI DECLINE +2 HI
+#07 - RHO rejects peace
+###08 - RHO accepts peace
 #09 - war begins
-#10 - war notification to BYZ
+#10 - war notification to RHO
 ###11 - RUS loses
-#12 - war notification to ZPD
-#13 - BYZ victory notification								+2 HI
+#12 - war notification to SLV
+#13 - RHO victory notification								+2 HI
 ###14 - white peace											+1 HI (event 16)
 ###15 - RUS wins											-5 HI
-#16 - BYZ notf about white peace
-#21 - BYZ counteroffer (continuation of 06)
-#22 - Notification to BYZ (accept)							-3 HI
-#23 - Notification to BYZ (decline)
-#24 - Rapproachment WITH BYZ?
-#25 - BYZ: RUS sends friendship offer						ACCEPT -100 HI
+#16 - RHO notf about white peace
+#21 - RHO counteroffer (continuation of 06)
+#22 - Notification to RHO (accept)							-3 HI
+#23 - Notification to RHO (decline)
+#24 - Rapproachment WITH RHO?
+#25 - RHO: RUS sends friendship offer						ACCEPT -100 HI
 #26 - RUS success notification
 #27 - RUS failure notification
-#28 - Rapproachment WITH BYZ? (PARTIAL)
-#29 - BYZ: RUS sends friendship offer (PARTIAL)				ACCEPT -100 HI
+#28 - Rapproachment WITH RHO? (PARTIAL)
+#29 - RHO: RUS sends friendship offer (PARTIAL)				ACCEPT -100 HI
 #30 - RUS success notification (PARTIAL)
 #31 - RUS failure notification (PARTIAL)
-#32 - ZPD notification of RUS-BYZ alliance
+#32 - SLV notification of RUS-RHO alliance
 
 #Help Egypt?
 country_event = {
@@ -35,8 +35,8 @@ country_event = {
 
     trigger = {
         tag = RUS
-		war_with = BYZ
-		EGY = {	war_with = BYZ }
+		war_with = RHO
+		EGY = {	war_with = RHO }
 		NOT = {	has_global_flag = crimean_war_over	}
     }
 
@@ -59,7 +59,7 @@ country_event = {
     }
 }
 
-#Help arrives (if EGY is at war with BYZ)
+#Help arrives (if EGY is at war with RHO)
 country_event = {
     id = 160001
     title = "Russians arrive at Alexandria"
@@ -68,7 +68,7 @@ country_event = {
 	
     trigger = {
         tag = EGY
-		war_with = BYZ
+		war_with = RHO
 		has_global_flag = RUS_EGY_help
     }
 
@@ -95,7 +95,7 @@ country_event = {
     }
 }
 
-#Help arrives (if EGY is at peace with BYZ)
+#Help arrives (if EGY is at peace with RHO)
 country_event = {
     id = 160002
     title = "Russians arrive at Alexandria"
@@ -104,7 +104,7 @@ country_event = {
 	
     trigger = {
         tag = EGY
-		NOT = {	war_with = BYZ	}
+		NOT = {	war_with = RHO	}
 		has_global_flag = RUS_EGY_help
     }
 
@@ -148,7 +148,7 @@ country_event = {
                 value = jingoism
             }
         }
-		BYZ = {	country_event = 160004	}
+		RHO = {	country_event = 160004	}
 		country_event = { id = 160005 days = 14 }
 		set_country_flag = RUS_crimea
     }
@@ -172,7 +172,7 @@ country_event = {
     }
 }
 
-#Send delegation to BYZ?
+#Send delegation to RHO?
 ###Continued in 160021
 country_event = {
     id = 160005
@@ -184,7 +184,7 @@ country_event = {
 
     option = {
         name = "Let's do it."
-		BYZ = {	country_event = 160006	}
+		RHO = {	country_event = 160006	}
 		any_pop = {
             scaled_consciousness = {
                 issue = pacifism
@@ -276,7 +276,7 @@ country_event = {
     }
 }
 
-#BYZ rejects
+#RHO rejects
 country_event = {
     id = 160007
     title = "Negative response"
@@ -292,7 +292,7 @@ country_event = {
     }
 }
 
-#BYZ accepts
+#RHO accepts
 country_event = {
     id = 160008
     title = "Our offer is accepted!"
@@ -311,9 +311,9 @@ country_event = {
 			}
 			leave_alliance = THIS
 		}
-		relation = { who = BYZ value = 400 }
-		create_alliance = BYZ
-		BYZ = {
+		relation = { who = RHO value = 400 }
+		create_alliance = RHO
+		RHO = {
 			any_owned = {
 				limit = {
 					OR = {
@@ -323,7 +323,7 @@ country_event = {
 				}
 				secede_province = RUS
 				add_core = RUS
-				remove_core = BYZ
+				remove_core = RHO
 			}
 			relation = { who = CIR value = -400 }
 			diplomatic_influence = { who = CIR value = -400 }
@@ -353,22 +353,22 @@ country_event = {
 			all_core = { add_core = RUS }
 		}
 		war = {
-			target = BYZ
+			target = RHO
 			attacker_goal = {
 				casus_belli = acquire_all_cores
 				country = RUS
 			}
 			defender_goal = {
-				casus_belli = BYZ_crimean_war
+				casus_belli = RHO_crimean_war
 			}
 			call_ally = yes
 		}
-		BYZ = { country_event = 160010 }
-		ZPD = { country_event = 160012 }
+		RHO = { country_event = 160010 }
+		SLV = { country_event = 160012 }
     }
 }
 
-#BYZ notification
+#RHO notification
 country_event = {
     id = 160010
     title = "The Crimean War"
@@ -412,7 +412,7 @@ country_event = {
 				}
 				secede_province = TBA
 			}
-		BYZ = {
+		RHO = {
 			relation = { who = CIR value = 400 }
 			diplomatic_influence = { who = CIR value = 400 }
 		}
@@ -431,7 +431,7 @@ country_event = {
     }
 }
 
-#ZPD notification
+#SLV notification
 country_event = {
     id = 160012
     title = "The Russo-Byzantine War"
@@ -442,11 +442,11 @@ country_event = {
 
     option = {
         name = "Good luck to the Greeks!"
-		relation = { who = BYZ value = 50 }
+		relation = { who = RHO value = 50 }
     }
 }
 
-#BYZ victory notification
+#RHO victory notification
 country_event = {
     id = 160013
     title = "Victory in the Crimean War!"
@@ -499,7 +499,7 @@ country_event = {
             militancy = 2
             consciousness = 2
         }
-		BYZ = { country_event = 160016 }
+		RHO = { country_event = 160016 }
 		clr_country_flag = RUS_crimea
 		clr_country_flag = RUS_crimean_war
     }
@@ -530,12 +530,12 @@ country_event = {
     option = {
         name = "S nami Bog!"
 		prestige = 15
-		BYZ = { country_event = 160017 }
+		RHO = { country_event = 160017 }
 		clr_country_flag = RUS_crimea
     }
 }
 
-#BYZ white peace notification
+#RHO white peace notification
 country_event = {
     id = 160016
     title = "Crimean War ends inconclusively"
@@ -559,7 +559,7 @@ country_event = {
     }
 }
 
-#RUS victory - BYZ notification
+#RUS victory - RHO notification
 country_event = {
     id = 160017
     title = "Defeat in the Crimean War"
@@ -583,7 +583,7 @@ country_event = {
     }
 }
 
-#Counteroffer from BYZ
+#Counteroffer from RHO
 country_event = {
     id = 160021
     title = "Constantinople makes a counteroffer"
@@ -606,9 +606,9 @@ country_event = {
 			}
 			leave_alliance = THIS
 		}
-		relation = { who = BYZ value = 400 }
-		create_alliance = BYZ
-		BYZ = {
+		relation = { who = RHO value = 400 }
+		create_alliance = RHO
+		RHO = {
 			any_owned = {
 				limit = {
 					OR = {
@@ -618,7 +618,7 @@ country_event = {
 				}
 				secede_province = RUS
 				add_core = RUS
-				remove_core = BYZ
+				remove_core = RHO
 			}
 			relation = { who = CIR value = -400 }
 			diplomatic_influence = { who = CIR value = -400 }
@@ -630,7 +630,7 @@ country_event = {
 		}
 		set_global_flag = orthodox_unified
 		clr_country_flag = RUS_crimea
-		BYZ = { country_event = 160022 }
+		RHO = { country_event = 160022 }
 		ai_chance = { factor = 7 }
     }
 	
@@ -638,12 +638,12 @@ country_event = {
         name = "It's not worth it. We will fight."
 		prestige = 5
 		set_country_flag = diplomacy_failed
-		BYZ = { country_event = 160023 }
+		RHO = { country_event = 160023 }
 		ai_chance = { factor = 3 }
     }
 }
 
-#Notification to BYZ (accept)
+#Notification to RHO (accept)
 country_event = {
     id = 160022
     title = "Russia accepts!"
@@ -668,7 +668,7 @@ country_event = {
 			}
 			leave_alliance = THIS
 		}
-		BYZ = {
+		RHO = {
 			change_variable = {
 				which = hellenophile_influence
 				value = -3
@@ -677,7 +677,7 @@ country_event = {
     }
 }
 
-#Notification to BYZ (decline)
+#Notification to RHO (decline)
 country_event = {
     id = 160023
     title = "Russia declines!"
@@ -692,7 +692,7 @@ country_event = {
     }
 }
 
-#Rapproachment with BYZ?
+#Rapproachment with RHO?
 country_event = {
     id = 160024
     title = "Rapproachment with Constantinople?"
@@ -714,7 +714,7 @@ country_event = {
 
     option = {
         name = "Let's do it."
-		BYZ = { country_event = 160025 }
+		RHO = { country_event = 160025 }
 		ai_chance = { factor = 9 }
     }
 	
@@ -752,14 +752,14 @@ country_event = {
 					is_core = RUS
 				}
 				secede_province = RUS
-				remove_core = BYZ
+				remove_core = RHO
 		}
 		relation = { who = CIR value = -400 }
 		diplomatic_influence = { who = CIR value = -400 }
 		leave_alliance = CIR
 		set_global_flag = We_have_reconciled_with_Russia
 		RUS = { country_event = 160026 }
-		BYZ = {
+		RHO = {
 			set_variable = {
 				which = hellenophile_influence
 				value = 0
@@ -806,7 +806,7 @@ country_event = {
     }
 }
 
-#Rapproachment with BYZ - PARTIAL RUS VICTORY (RUS only owns CIR cores)
+#Rapproachment with RHO - PARTIAL RUS VICTORY (RUS only owns CIR cores)
 country_event = {
     id = 160028
     title = "Rapproachment with Constantinople?"
@@ -829,7 +829,7 @@ country_event = {
 
     option = {
         name = "Let's do it."
-		BYZ = { country_event = 160029 }
+		RHO = { country_event = 160029 }
 		ai_chance = { factor = 8 }
     }
 	
@@ -863,20 +863,20 @@ country_event = {
 		relation = { who = RUS value = 400 }
 		create_alliance = RUS
 		RUS_964 = { remove_core = RUS }
-		RUS_1048 = { remove_core = BYZ }
+		RUS_1048 = { remove_core = RHO }
 		any_owned = {
 			limit = {
 				is_core = RUS
 			}
 			secede_province = RUS
-			remove_core = BYZ
+			remove_core = RHO
 		}
 		RUS = {
 			any_owned = {
 				limit = {
-					is_core = BYZ
+					is_core = RHO
 				}
-				secede_province = BYZ
+				secede_province = RHO
 				remove_core = RUS
 			}
 		}
@@ -885,7 +885,7 @@ country_event = {
 		leave_alliance = CIR
 		set_global_flag = We_have_reconciled_with_Russia
 		RUS = { country_event = 160030 }
-		BYZ = {
+		RHO = {
 			set_variable = {
 				which = hellenophile_influence
 				value = 0
@@ -933,7 +933,7 @@ country_event = {
     }
 }
 
-#Notification to ZPD - RUS-BYZ alliance
+#Notification to SLV - RUS-RHO alliance
 country_event = {
     id = 160032
     title = "The Russo-Byzantine Alliance"
@@ -941,7 +941,7 @@ country_event = {
     picture = "crimean_war_russian_victory"
 	
     trigger = {
-        tag = ZPD
+        tag = SLV
 		has_global_flag = We_have_reconciled_with_Russia
     }
 
@@ -953,6 +953,6 @@ country_event = {
 
     option = {
         name = "Truly horrible."
-		relation = { who = BYZ value = -100 }
+		relation = { who = RHO value = -100 }
     }
 }

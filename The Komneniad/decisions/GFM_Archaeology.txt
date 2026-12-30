@@ -166,12 +166,6 @@ political_decisions = {
             invention = early_archaeology
             is_greater_power = yes
             revolution_n_counterrevolution = 1
-            847 = {
-                OR = {
-                    owned_by = BYZ
-                    owned_by = GRE
-                }
-            }
             NOT = {
                 owns = 847
                 has_global_flag = minos_found

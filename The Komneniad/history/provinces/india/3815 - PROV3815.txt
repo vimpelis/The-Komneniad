@@ -1,3 +1,7 @@
-trade_goods = grain
-life_rating = 1
-terrain = desert
+owner = BLC
+controller = BLC
+add_core = BLC
+add_core = KND
+trade_goods = fruit
+life_rating = 35
+terrain = semi_desert_mountains

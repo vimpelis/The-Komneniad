@@ -393,7 +393,6 @@ province_event = {
         name = "EVT20110OPTA"
         owner = {
             badboy = 2
-            plurality = -2
         }
         state_scope = {
             flashpoint_tension = -75
@@ -417,7 +416,6 @@ province_event = {
         name = "EVT20110OPTB"
         owner = {
             prestige_factor = -0.1
-            plurality = 1
             any_pop = {
                 limit = { is_primary_culture = yes }
                 consciousness = 1

@@ -1,0 +1,188 @@
+MNY = { value = 200 }
+XNN = { value = 50 }
+ZNG = { value = -100 }
+FUR = { value = -100 }
+HUI = { value = -50 }
+ZHU = { value = -200 }
+ANN = { value = -200 }
+TON = { value = -200 }
+LUA = { value = -50 }
+
+army = {
+	name = "1st Army"
+	location = 1493
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1493
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1493
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1493
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 1493
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = irregular
+		home = 1493
+	}
+	regiment = {
+		name = "2nd Irregular Infantry Regiment"
+		type = irregular
+		home = 1493
+	}
+	regiment = {
+		name = "3rd Irregular Infantry Regiment"
+		type = irregular
+		home = 1493
+	}
+	regiment = {
+		name = "4th Irregular Infantry Regiment"
+		type = irregular
+		home = 1493
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1497
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 1497
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 3826
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1500
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1500
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1501
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 1504
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = irregular
+		home = 1495
+	}
+	regiment = {
+		name = "2nd Irregular Infantry Regiment"
+		type = irregular
+		home = 1495
+	}
+	regiment = {
+		name = "3rd Irregular Infantry Regiment"
+		type = irregular
+		home = 3826
+	}
+	regiment = {
+		name = "4th Irregular Infantry Regiment"
+		type = irregular
+		home = 1499
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1499
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 1373
+	}
+}
+
+navy = {
+	name = "1st Fleet"
+	location = 1493
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+}

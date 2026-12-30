@@ -6,19 +6,19 @@ vassal = {
 }
 
 vassal = {
-    first = ZPD
+    first = SLV
     second = RUT
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 
+#Russia
 substate = {
     first = RUS
     second = UKR
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
-
 vassal = {
     first = RUS
     second = ZAP
@@ -26,6 +26,21 @@ vassal = {
     end_date = 1936.1.1
 }
 
+#Byzantium
+substate = {
+    first = RHO
+    second = CRO
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+substate = {
+    first = RHO
+    second = SER
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+
+#Arles
 vassal = {
     first = ARE
     second = BNE
@@ -166,14 +181,14 @@ vassal = {
 }
 
 vassal = {
-    first = CLT
+    first = GAE
     second = BNG
     start_date = 1836.1.1
     end_date = 1936.1.1
 }
 
 vassal = {
-    first = CLT
+    first = GAE
     second = IRO
     start_date = 1836.1.1
     end_date = 1936.1.1
@@ -208,7 +223,7 @@ vassal = {
 }
 
 vassal = {
-    first = ARA
+    first = NEJ
     second = HDJ
     start_date = 1836.1.1
     end_date = 1936.1.1
@@ -252,6 +267,39 @@ vassal = {
 vassal = {
     first = SAU
     second = SIN
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+vassal = {
+    first = SAU
+    second = KOL
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+#Nagpur
+vassal = {
+    first = NAG
+    second = SUR	
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+#Awadh
+vassal = {
+    first = AWA
+    second = ROH	
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+vassal = {
+    first = AWA
+    second = DEL	
+    start_date = 1836.1.1
+    end_date = 1936.1.1
+}
+#Denmark
+vassal = {
+    first = DEN
+    second = TNJ	
     start_date = 1836.1.1
     end_date = 1936.1.1
 }

@@ -1,672 +1,424 @@
 #Nyasaland Region (368000)
-#uncolonized in 1836/dominated by the musanbiq_bantu
 #Zomba (208000/52000 POPS)
 2066 = {
-    aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 275
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 250
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 750
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 1150
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 14675
-    }
-	
-    aristocrats = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    artisans = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    farmers = {
-        culture = chewa
-        religion = sunni
-        size = 175
-    }
-	
-    aristocrats = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 50
-    }
-
-    clergymen = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 50
-    }
-
-    artisans = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 50
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 475
-    }
-
-    aristocrats = {
-        culture = nguni
-        religion = animist
-        size = 20
-    }
-
-    artisans = {
-        culture = nguni
-        religion = animist
-        size = 30
-    }
-
-    soldiers = {
-        culture = nguni
-        religion = animist
-        size = 120
-    }
-
-    farmers = {
-        culture = nguni
-        religion = animist
-        size = 125
-    }
-	
-    aristocrats = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 50
-    }
-
-    clergymen = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 50
-    }
-
-    artisans = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 50
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 4475
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 1400
-    }
-	
 	aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 125
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 75
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 400
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 100
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 4680
-    }
-	
-    aristocrats = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    artisans = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    farmers = {
-        culture = chewa
-        religion = sunni
-        size = 100
-    }
-	
-    aristocrats = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 125
-    }
-
-    clergymen = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 75
-    }
-
-    artisans = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 400
-    }
-
-    soldiers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 100
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 7925
-    }
-	
-    aristocrats = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 125
-    }
-
-    clergymen = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 75
-    }
-
-    artisans = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 100
-    }
-
-    soldiers = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 100
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = sunni
-        size = 1225
-    }
-
-    farmers = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 1970
-    }
-
-    slaves = {
-        culture = musanbiq_bantu
-        religion = animist
-        size = 1275
-    }
+		culture = chewa
+		religion = sunni
+		size = 400
+	}
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 325
+	}
+	artisans = {
+		culture = chewa
+		religion = sunni
+		size = 1150
+	}
+	farmers = {
+		culture = chewa
+		religion = sunni
+		size = 15355
+	}
+	soldiers = {
+		culture = chewa
+		religion = animist
+		size = 1250
+	}
+	aristocrats = {
+		culture = chewa
+		religion = animist
+		size = 100
+	}
+	clergymen = {
+		culture = chewa
+		religion = animist
+		size = 100
+	}
+	artisans = {
+		culture = chewa
+		religion = animist
+		size = 100
+	}
+	farmers = {
+		culture = chewa
+		religion = animist
+		size = 4275
+	}
+	aristocrats = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 175
+	}
+	clergymen = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 125
+	}
+	artisans = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 550
+	}
+	farmers = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 15770
+	}
+	soldiers = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 150
+	}
+	slaves = {
+		culture = musanbiq_bantu
+		religion = animist
+		size = 1275
+	}
+	aristocrats = {
+		culture = musanbiq_bantu
+		religion = sunni
+		size = 175
+	}
+	clergymen = {
+		culture = musanbiq_bantu
+		religion = sunni
+		size = 125
+	}
+	artisans = {
+		culture = musanbiq_bantu
+		religion = sunni
+		size = 150
+	}
+	farmers = {
+		culture = musanbiq_bantu
+		religion = sunni
+		size = 1700
+	}
+	soldiers = {
+		culture = musanbiq_bantu
+		religion = sunni
+		size = 150
+	}
 }
 #Lilongwe (160000/40000 POPS)/dominated by Kazembe
 2067 = {
-    aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 350
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 100
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 1200
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 21000
-    }
-
-    slaves = {
-        culture = chewa
-        religion = animist
-        size = 3000
-    }
-
-    aristocrats = {
-        culture = swahili
-        religion = animist
-        size = 200
-    }
-
-    aristocrats = {
-        culture = nguni
-        religion = animist
-        size = 100
-    }
-
-    artisans = {
-        culture = nguni
-        religion = animist
-        size = 100
-    }
-
-    soldiers = {
-        culture = nguni
-        religion = animist
-        size = 100
-    }
-
-    farmers = {
-        culture = nguni
-        religion = animist
-        size = 100
-    }
-	soldiers = { 
-		culture = nguni 
-		religion = animist 
-		size = 1100
+	aristocrats = {
+		culture = chewa
+		religion = sunni
+		size = 1500
 	}
-	soldiers = { 
-		culture = chewa 
-		religion = animist 
-		size = 50
+	bureaucrats = {
+		culture = chewa
+		religion = sunni
+		size = 150
 	}
-	soldiers = { 
-		culture = bemba 
-		religion = animist 
-		size = 50
+	officers = {
+		culture = chewa
+		religion = sunni
+		size = 100
 	}
-	farmers = { 
-		culture = nguni 
-		religion = animist 
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 700
+	}
+	artisans = {
+		culture = chewa
+		religion = sunni
 		size = 2500
 	}
-	farmers = { 
-		culture = chewa 
-		religion = animist 
-		size = 50
-	}
-	farmers = { 
-		culture = bemba 
-		religion = animist 
-		size = 50
-	}
-	
-	aristocrats = { 
-		culture = nguni 
-		religion = animist 
-		size = 50
-	}
-	aristocrats = { 
+	farmers = {
 		culture = chewa
-		religion = animist 
-		size = 50
+		religion = sunni
+		size = 31700
 	}
-	aristocrats = { 
+	farmers = {
+		culture = chewa
+		religion = animist
+		size = 10000
+	}
+	soldiers = {
+		culture = chewa
+		religion = sunni
+		size = 4700
+	}
+	slaves = {
+		culture = chewa
+		religion = animist
+		size = 10500
+	}
+	slaves = {
+		culture = luba
+		religion = animist
+		size = 500
+	}
+	aristocrats = {
+		culture = nguni
+		religion = animist
+		size = 170
+	}
+	artisans = {
+		culture = nguni
+		religion = animist
+		size = 130
+	}
+	farmers = {
+		culture = nguni
+		religion = animist
+		size = 6725
+	}
+	soldiers = {
+		culture = nguni
+		religion = animist
+		size = 2420
+	}
+	aristocrats = {
 		culture = swahili
-		religion = animist 
+		religion = animist
+		size = 250
+	}
+	artisans = {
+		culture = swahili
+		religion = sunni
+		size = 100
+	}
+	soldiers = {
+		culture = swahili
+		religion = sunni
+		size = 100
+	}
+}
+#Chipata (112000/23000 POPS)
+2018 = {
+	aristocrats = {
+		culture = chewa
+		religion = sunni
+		size = 1700
+	}
+	bureaucrats = {
+		culture = chewa
+		religion = sunni
+		size = 125
+	}
+	officers = {
+		culture = chewa
+		religion = sunni
+		size = 160
+	}
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 850
+	}
+	artisans = {
+		culture = chewa
+		religion = sunni
+		size = 2750
+	}
+	farmers = {
+		culture = chewa
+		religion = sunni
+		size = 46550
+	}
+	farmers = {
+		culture = chewa
+		religion = animist
+		size = 10000
+	}
+	soldiers = {
+		culture = chewa
+		religion = sunni
+		size = 1900
+	}
+	slaves = {
+		culture = chewa
+		religion = animist
+		size = 7000
+	}
+	artisans = {
+		culture = lunda
+		religion = animist
+		size = 250
+	}
+	aristocrats = {
+		culture = nguni
+		religion = animist
+		size = 40
+	}
+	artisans = {
+		culture = nguni
+		religion = animist
+		size = 60
+	}
+	farmers = {
+		culture = nguni
+		religion = animist
+		size = 2750
+	}
+	soldiers = {
+		culture = nguni
+		religion = animist
+		size = 1340
+	}
+	slaves = {
+		culture = bemba
+		religion = animist
+		size = 10000
+	}
+}
+
+#Tete (104000/26000 POPS)
+2054 = {
+	aristocrats = {
+		culture = chewa
+		religion = sunni
+		size = 700
+	}
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 675
+	}
+	artisans = {
+		culture = chewa
+		religion = sunni
+		size = 3050
+	}
+	farmers = {
+		culture = chewa
+		religion = sunni
+		size = 43825
+	}
+	farmers = {
+		culture = chewa
+		religion = animist
+		size = 20000
+	}
+	soldiers = {
+		culture = chewa
+		religion = sunni
+		size = 2750
+	}
+	slaves = {
+		culture = chewa
+		religion = animist
+		size = 5200
+	}
+	slaves = {
+		culture = shona
+		religion = animist
+		size = 1500
+	}
+}
+#Zombo (104000/26000 POPS)
+2056 = {
+	aristocrats = {
+		culture = chewa
+		religion = sunni
+		size = 300
+	}
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 325
+	}
+	artisans = {
+		culture = chewa
+		religion = sunni
+		size = 1250
+	}
+	farmers = {
+		culture = chewa
+		religion = sunni
+		size = 22600
+	}
+	soldiers = {
+		culture = chewa
+		religion = sunni
+		size = 1350
+	}
+	slaves = {
+		culture = chewa
+		religion = animist
+		size = 7000
+	}
+	aristocrats = {
+		culture = swahili
+		religion = sunni
+		size = 100
+	}
+	bureaucrats = {
+		culture = andalusian
+		religion = sunni
 		size = 50
 	}
-	soldiers = { 
-		culture = nguni 
-		religion = animist 
-		size = 1100
-	}
-	soldiers = { 
-		culture = chewa 
-		religion = animist 
+	officers = {
+		culture = swahili
+		religion = sunni
 		size = 50
 	}
-	farmers = { 
-		culture = nguni 
-		religion = animist 
-		size = 4000
+	clergymen = {
+		culture = swahili
+		religion = sunni
+		size = 150
 	}
-	farmers = { 
-		culture = chewa 
-		religion = animist 
-		size = 50
+	artisans = {
+		culture = swahili
+		religion = sunni
+		size = 500
 	}
-	
+	farmers = {
+		culture = swahili
+		religion = sunni
+		size = 2000
+	}
+}
+3374 = {
 	aristocrats = {
-        culture = bemba
-        religion = animist
-        size = 125
-    }
-	
-    soldiers = {
-        culture = bemba
-        religion = animist
-        size = 300
-    }
-
-    farmers = {
-        culture = bemba
-        religion = animist
-        size = 4000
-    }
-
-    slaves = {
-        culture = chewa
-        religion = animist
-        size = 1000
-    }
-	
+		culture = chewa
+		religion = animist
+		size = 200
+	}
+	clergymen = {
+		culture = chewa
+		religion = animist
+		size = 150
+	}
+	artisans = {
+		culture = chewa
+		religion = animist
+		size = 500
+	}
+	farmers = {
+		culture = chewa
+		religion = animist
+		size = 20000
+	}
+	soldiers = {
+		culture = chewa
+		religion = animist
+		size = 300
+	}
+	slaves = {
+		culture = chewa
+		religion = animist
+		size = 7000
+	}
 	aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 550
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 300
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 750
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 1100
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 11000
-    }
-	
-    aristocrats = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    artisans = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = sunni
-        size = 50
-    }
-
-    farmers = {
-        culture = chewa
-        religion = sunni
-        size = 100
-    }
-
-    slaves = {
-        culture = chewa
-        religion = animist
-        size = 3500
-    }
-
-    slaves = {
-        culture = bemba
-        religion = animist
-        size = 500
-    }
-
-    slaves = {
-        culture = luba
-        religion = animist
-        size = 500
-    }
-
-    artisans = {
-        culture = swahili
-        religion = sunni
-        size = 100
-    }
-
-    soldiers = {
-        culture = swahili
-        religion = sunni
-        size = 100
-    }
-	
-	aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 550
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 300
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 1450
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 1100
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 19000
-    }
-
-    slaves = {
-        culture = chewa
-        religion = animist
-        size = 1500
-    }
-
-    aristocrats = {
-        culture = nguni
-        religion = animist
-        size = 20
-    }
-
-    artisans = {
-        culture = nguni
-        religion = animist
-        size = 30
-    }
-
-    soldiers = {
-        culture = nguni
-        religion = animist
-        size = 120
-    }
-
-    farmers = {
-        culture = nguni
-        religion = animist
-        size = 125
-    }
-	
-	aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 250
-    }
-
-    bureaucrats = {
-        culture = chewa
-        religion = animist
-        size = 65
-    }
-
-    officers = {
-        culture = chewa
-        religion = animist
-        size = 30
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 200
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 450
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 1100
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 13700
-    }
-
-    slaves = {
-        culture = chewa
-        religion = animist
-        size = 1500
-    }
-	
-    aristocrats = {
-        culture = chewa
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = chewa
-        religion = animist
-        size = 100
-    }
-
-    artisans = {
-        culture = chewa
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = chewa
-        religion = animist
-        size = 100
-    }
-
-    farmers = {
-        culture = chewa
-        religion = animist
-        size = 3900
-    }
+		culture = chewa
+		religion = sunni
+		size = 100
+	}
+	clergymen = {
+		culture = chewa
+		religion = sunni
+		size = 250
+	}
+	farmers = {
+		culture = chewa
+		religion = sunni
+		size = 5000
+	}
 }

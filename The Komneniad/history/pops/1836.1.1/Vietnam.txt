@@ -61,59 +61,35 @@
         religion = mahayana
         size = 15000
     }
+	
+	aristocrats = {
+        culture = yue
+        religion = mahayana
+        size = 1000
+    }
+	
+	bureaucrats = {
+        culture = yue
+        religion = mahayana
+        size = 300
+    }
 
     clergymen = {
         culture = yue
         religion = mahayana
-        size = 50
+        size = 1000
     }
 
     artisans = {
         culture = yue
         religion = mahayana
-        size = 1250
+        size = 3750
     }
 
     farmers = {
         culture = yue
         religion = mahayana
-        size = 700
-    }
-
-    clergymen = {
-        culture = min
-        religion = mahayana
-        size = 50
-    }
-
-    artisans = {
-        culture = min
-        religion = mahayana
-        size = 1250
-    }
-
-    farmers = {
-        culture = min
-        religion = mahayana
-        size = 700
-    }
-
-    clergymen = {
-        culture = vietnamese
-        religion = catholic
-        size = 175
-    }
-
-    artisans = {
-        culture = vietnamese
-        religion = catholic
-        size = 3500
-    }
-
-    farmers = {
-        culture = vietnamese
-        religion = catholic
-        size = 20325
+        size = 26000
     }
 }
 #Haiphong (596000/149000 POPS)
@@ -151,61 +127,25 @@
     aristocrats = {
         culture = yue
         religion = mahayana
-        size = 100
+        size = 750
     }
 
     clergymen = {
         culture = yue
         religion = mahayana
-        size = 250
+        size = 1100
     }
 
     artisans = {
         culture = yue
         religion = mahayana
-        size = 1250
+        size = 3500
     }
 
     farmers = {
         culture = yue
         religion = mahayana
-        size = 1000
-    }
-
-    clergymen = {
-        culture = min
-        religion = mahayana
-        size = 50
-    }
-
-    artisans = {
-        culture = min
-        religion = mahayana
-        size = 1250
-    }
-
-    farmers = {
-        culture = min
-        religion = mahayana
-        size = 700
-    }
-
-    clergymen = {
-        culture = vietnamese
-        religion = catholic
-        size = 100
-    }
-
-    artisans = {
-        culture = vietnamese
-        religion = catholic
-        size = 700
-    }
-
-    farmers = {
-        culture = vietnamese
-        religion = catholic
-        size = 13200
+        size = 22000
     }
 }
 #Cao Bang (272000/68000 POPS)
@@ -291,7 +231,7 @@
     farmers = {
         culture = zhuang
         religion = animist
-        size = 21100
+        size = 25100
     }
 }
 #Son La (300000/75000 POPS)
@@ -351,31 +291,31 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = animist
         size = 275
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = animist
         size = 125
     }
 
     artisans = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = animist
         size = 700
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = animist
         size = 150
     }
 
     farmers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = animist
         size = 12750
     }
@@ -454,40 +394,28 @@
         size = 1000
     }
 
-    clergymen = {
-        culture = vietnamese
-        religion = catholic
-        size = 50
-    }
-
-    artisans = {
-        culture = vietnamese
-        religion = catholic
-        size = 350
-    }
-
-    farmers = {
-        culture = vietnamese
-        religion = catholic
-        size = 6600
+    aristocrats = {
+        culture = yue
+        religion = mahayana
+        size = 500
     }
 
     clergymen = {
         culture = yue
         religion = mahayana
-        size = 75
+        size = 750
     }
 
     artisans = {
         culture = yue
         religion = mahayana
-        size = 1650
+        size = 2500
     }
 
     farmers = {
         culture = yue
         religion = mahayana
-        size = 1275
+        size = 12000
     }
 }
 #Thanh Hoa (484000/121000 POPS)
@@ -747,31 +675,31 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 450
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 225
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 1100
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 225
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 19975
     }
@@ -851,49 +779,49 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 665
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 309
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 1615
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 29379
     }
 
     slaves = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 1900
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 48
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 190
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 3563
     }
@@ -931,55 +859,55 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 500
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 225
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 1200
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 250
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = animist
         size = 11825
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 113
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 38
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 225
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 4069
     }
@@ -1061,19 +989,19 @@
     }
 
     clergymen = {
-        culture = min
+        culture = minyue
         religion = mahayana
         size = 50
     }
 
     artisans = {
-        culture = min
+        culture = minyue
         religion = mahayana
         size = 2600
     }
 
     farmers = {
-        culture = min
+        culture = minyue
         religion = mahayana
         size = 4350
     }
@@ -1097,61 +1025,61 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 2470
     }
 
     bureaucrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 309
     }
 
     officers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 285
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 1686
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 5225
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 144139
     }
 
     slaves = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 14250
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 119
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 1045
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 17931
     }
@@ -1207,73 +1135,73 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 175
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 75
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 400
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 75
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 7275
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 855
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 451
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 2280
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 41563
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 48
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 238
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = catholic
         size = 4465
     }
@@ -1335,31 +1263,31 @@
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = sunni
         size = 6000
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 150
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 63
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 350
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 6363
     }
@@ -1421,25 +1349,25 @@
     }
 
     aristocrats = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 150
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 63
     }
 
     artisans = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 350
     }
 
     farmers = {
-        culture = asian_minor
+        culture = cham
         religion = mahayana
         size = 5938
     }
@@ -1447,7 +1375,7 @@
 
 3413 = {
 	farmers = {
-        culture = min
+        culture = minyue
         religion = mahayana
         size = 75
     }

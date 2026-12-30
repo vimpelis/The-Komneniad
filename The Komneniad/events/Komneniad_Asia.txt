@@ -378,8 +378,9 @@ country_event = {
 		OR = {
 			any_greater_power = { war_with = BUR }
 			BUR = { war_with = CHI }
-			BUR = { war_with = XIE }
-			BUR = { war_with = TUT }
+			BUR = { war_with = ZNG }
+			BUR = { war_with = FUR }
+			BUR = { war_with = HUI }
 		}
 		all_core = { owned_by = THIS }
     }
@@ -627,7 +628,7 @@ country_event = {
 		any_owned = {
 			limit = {
 				OR = {
-					is_core = DAI
+					is_core = ANN
 					is_core = LUA
 					is_core = CMP
 					region = LUA_1356

@@ -86,7 +86,7 @@ political_decisions = {
 			}
 			RUS_1090 = { add_core = CAU }
 			RUS_1092 = { add_core = CAU }
-			BYZ_1096 = { add_core = CAU }
+			RHO_1096 = { add_core = CAU }
 			RUS_1098 = { add_core = CAU }
 			RUS_1102 = { add_core = CAU }
 			AZB_1105 = { add_core = CAU }
@@ -181,9 +181,9 @@ political_decisions = {
 			badboy = 15
 			TUR_890 = { add_core = THIS }
 			TUR_893 = { add_core = THIS }
-			BYZ_879 = { add_core = THIS }
-			BYZ_894 = { add_core = THIS }
-			BYZ_1096 = { add_core = THIS }
+			RHO_879 = { add_core = THIS }
+			RHO_894 = { add_core = THIS }
+			RHO_1096 = { add_core = THIS }
 			3293 = { add_core = THIS }
 			3362 = { add_core = THIS }
 			set_country_flag = ARM_greater_armenia

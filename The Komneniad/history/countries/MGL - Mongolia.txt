@@ -1,12 +1,12 @@
-capital = 1468
+capital = 1465
 primary_culture = mongol
 religion = gelugpa
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.01
-non_state_culture_literacy = 0.01 #Chinese
-prestige = 1
+non_state_culture_literacy = 0.01
+prestige = 3
 
 #Political Reforms
 slavery = no_slavery
@@ -51,8 +51,6 @@ upper_house = {
     communist = 0
 }
 
-
-
 foreign_weapons = yes_foreign_weapons
 
 #Technologies
@@ -63,15 +61,11 @@ modern_winemaking = yes
 small_arms_production = yes
 ammunition_production = yes
 
-
 #Starting Consciousness
 consciousness = 2
 nonstate_consciousness = 1
 
-govt_flag = {
-    government = theocracy
-    flag = absolute_monarchy
-}
+oob = "MGL_oob.txt"
 
 govt_flag = {
 	government = colonial_company

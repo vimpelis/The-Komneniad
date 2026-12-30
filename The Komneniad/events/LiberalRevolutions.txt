@@ -7,7 +7,7 @@ country_event = {
 
 	trigger = {
 		OR = {
-			tag = ZPD
+			tag = SLV
 			tag = HUN
 			tag = MOL
 			tag = MUN
@@ -4018,6 +4018,7 @@ country_event = {
 
 	trigger = {
 		ai = no
+		NOT = { has_country_flag = spectator }
 		NOT = {
 			OR = {
 				vote_franschise = universal_weighted_voting

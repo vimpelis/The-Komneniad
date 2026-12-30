@@ -83,6 +83,14 @@ political_decisions = {
 				856 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				1018 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				75 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				#India
+				3727 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				1262 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3783 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				1281 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				1280 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3725 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3730 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 			#Coal
 				480 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				2584 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -186,6 +194,11 @@ political_decisions = {
 				1250 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				1255 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				1635 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				#India
+				1253 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3732 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3733 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				1260 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 			#Oil
 				1102 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				1102 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -283,6 +296,8 @@ political_decisions = {
 				3658 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				983 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 				2563 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				3536 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+				874 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 			}
         }
 
@@ -325,6 +340,11 @@ political_decisions = {
 						276 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						3453 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						2252 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						#India
+						3727 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						1262 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3783 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						1281 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					#Coal
 						156 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						1124 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -342,6 +362,10 @@ political_decisions = {
 						2565 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						765 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						191 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						#India
+						1253 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3732 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3733 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					#Oil
 						1102 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						705 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -355,6 +379,7 @@ political_decisions = {
 						3455 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						308 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						205 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3536 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					}
 				}
 			#1870-1889
@@ -462,6 +487,8 @@ political_decisions = {
 						714 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						704 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						117 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						#India
+						1260 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					#Oil
 						1645 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						89 = { owned_by = THIS NOT = { trade_goods = oil } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -511,6 +538,10 @@ political_decisions = {
 						2487 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						1128 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						3413 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						#India
+						1280 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3725 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						3730 = { owned_by = THIS NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					#Coal
 						3529 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						1211 = { owned_by = THIS NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
@@ -554,6 +585,7 @@ political_decisions = {
 						554 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						141 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 						410 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
+						874 = { owned_by = THIS NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal } }
 					}
 				}
 			#1905-1920
@@ -673,6 +705,11 @@ political_decisions = {
 						province_id = 276
 						province_id = 3453
 						province_id = 2252
+						#India
+						province_id = 3727
+						province_id = 1262
+						province_id = 3783
+						province_id = 1281
 					}
 					NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}
@@ -760,6 +797,10 @@ political_decisions = {
 						province_id = 2487
 						province_id = 1128
 						province_id = 3413
+						#India
+						province_id = 1280
+						province_id = 3725
+						province_id = 3730
 					}
 					NOT = { trade_goods = iron } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}
@@ -825,6 +866,10 @@ political_decisions = {
 						province_id = 2565
 						province_id = 765
 						province_id = 191
+						#India
+						province_id = 1253
+						province_id = 3732
+						province_id = 3733
 					}
 					NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}
@@ -895,6 +940,8 @@ political_decisions = {
 						province_id = 714
 						province_id = 704
 						province_id = 117
+						#India
+						province_id = 1260
 					}
 					NOT = { trade_goods = coal } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}
@@ -1131,6 +1178,7 @@ political_decisions = {
 						province_id = 3455
 						province_id = 308
 						province_id = 205
+						province_id = 3536
 					}
 					NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}
@@ -1166,6 +1214,7 @@ political_decisions = {
 						province_id = 554
 						province_id = 141
 						province_id = 410
+						province_id = 874
 					}
 					NOT = { trade_goods = sulphur } NOT = { trade_goods = gold } NOT = { trade_goods = precious_metal }
 				}

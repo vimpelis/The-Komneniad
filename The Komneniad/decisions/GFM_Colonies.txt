@@ -211,140 +211,6 @@ political_decisions = {
         ai_will_do = { factor = 1 }
     }
 
-    breaking_the_tea_monopoly = {
-        picture = tea_production
-
-        potential = {
-            owns = 1251
-            NOT = { has_global_flag = tea_monopoly_broken }
-            OR = {
-                AND = { year = 1850 NOT = { has_global_flag = tea_monopoly_broken_1 } }
-                AND = {
-                    year = 1870
-                    has_global_flag = tea_monopoly_broken_1
-                    NOT = { has_global_flag = tea_monopoly_broken_2 }
-                }
-                AND = {
-                    year = 1890
-                    has_global_flag = tea_monopoly_broken_2
-                    NOT = { has_global_flag = tea_monopoly_broken_3 }
-                }
-                AND = {
-                    year = 1910
-                    has_global_flag = tea_monopoly_broken_3
-                }
-            }
-        }
-
-
-        allow = {
-            war = no
-
-        }
-
-        effect = {
-            random_country = { limit = { tag = CHI exists = yes } relation = { who = THIS value = -10 } }
-            random_owned = {
-                limit = { owner = { has_global_flag = tea_monopoly_broken_3 NOT = { has_global_flag = tea_monopoly_broken } } }
-                owner = {
-                    2566 = { trade_goods = tea }
-                    1304 = { trade_goods = tea }
-                    1313 = { trade_goods = tea }
-                    1316 = { trade_goods = tea }
-                    1302 = { trade_goods = tea }
-                    1261 = { trade_goods = tea }
-                    1262 = { trade_goods = tea }
-                    1628 = { trade_goods = tea }
-                    1624 = { trade_goods = tea }
-                    1222 = { trade_goods = tea }
-                    2640 = { trade_goods = tea }
-                    1231 = { trade_goods = tea }
-                    1228 = { trade_goods = tea }
-                    1225 = { trade_goods = tea }
-                    1300 = { trade_goods = tea }
-					1318 = { trade_goods = tea }
-					1286 = { trade_goods = tea }
-					1258 = { trade_goods = tea }
-                    1306 = { trade_goods = tea }
-                    1307 = { trade_goods = tea }
-                    1295 = { trade_goods = tea }
-                    1233 = { trade_goods = tea }
-                    1635 = { trade_goods = tea }
-                    1632 = { trade_goods = tea }
-                    1636 = { trade_goods = tea }
-                    1252 = { trade_goods = tea }
-                    1275 = { trade_goods = iron }
-                    1515 = { trade_goods = fruit }
-
-                    set_global_flag = tea_monopoly_broken
-                    clr_global_flag = tea_monopoly_broken_1
-                    clr_global_flag = tea_monopoly_broken_2
-                    clr_global_flag = tea_monopoly_broken_3
-
-                }
-            }
-            random_owned = {
-                limit = {
-                    owner = {
-                        has_global_flag = tea_monopoly_broken_2
-                        NOT = {
-                            has_global_flag = tea_monopoly_broken_3
-                            has_global_flag = tea_monopoly_broken
-                        }
-                    }
-                }
-                owner = {
-                    1297 = { trade_goods = tea }
-                    1266 = { trade_goods = tea }
-                    1290 = { trade_goods = tea }
-                    1593 = { trade_goods = tea }
-                    1350 = { trade_goods = tea }
-                    1359 = { trade_goods = tea }
-                    1407 = { trade_goods = tea }
-                    1301 = { trade_goods = tea }
-                    1278 = { trade_goods = tea }
-                    1274 = { trade_goods = tea }
-                    1327 = { trade_goods = tea }
-                    1236 = { trade_goods = tea }
-                    1569 = { trade_goods = tea }
-                    1502 = { trade_goods = tea }
-                    1662 = { trade_goods = tea }
-                    1565 = { trade_goods = tea }
-                    1540 = { trade_goods = tea }
-                    1547 = { trade_goods = tea }
-                    1474 = { trade_goods = tea }
-                    1524 = { trade_goods = tea }
-					1260 = { trade_goods = tea }
-                    1283 = { trade_goods = silk } #Golkonda/Narainpet
-                    set_global_flag = tea_monopoly_broken_3
-                }
-            }
-
-            random_owned = {
-                limit = {
-                    owner = {
-                        has_global_flag = tea_monopoly_broken_1
-                        NOT = {
-                            has_global_flag = tea_monopoly_broken_2
-                            has_global_flag = tea_monopoly_broken
-                        }
-                    }
-                }
-                owner = {
-                    1311 = { trade_goods = tea }
-                    1238 = { trade_goods = tea }
-                    1326 = { trade_goods = tea }
-                    1308 = { trade_goods = tea }
-                    1537 = { trade_goods = tea }
-                    1541 = { trade_goods = tea }
-                    set_global_flag = tea_monopoly_broken_2
-                }
-            }
-        }
-
-        ai_will_do = { factor = 1 }
-    }
-
     plantations_in_ruanda_urundi = {
         picture = tea_production
 
@@ -670,44 +536,22 @@ political_decisions = {
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = silk
+                trade_goods = grain
             }
-            random_owned = {
+			random_owned = {
                 limit = {
-                    province_id = 1309
+                    province_id = 1312
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = coffee
+                trade_goods = cotton
             }
-            random_owned = {
+			random_owned = {
                 limit = {
-                    province_id = 1254
-                    trade_goods = dye
-                    controlled_by = THIS
-                    owned_by = THIS
-                    province_control_days = 730
-                    unemployment_by_type = { type = farmers value = 0.5 }
-                }
-                trade_goods = tropical_wood
-            }
-            random_owned = {
-                limit = {
-                    province_id = 1257
-                    trade_goods = dye
-                    controlled_by = THIS
-                    owned_by = THIS
-                    province_control_days = 730
-                    unemployment_by_type = { type = farmers value = 0.5 }
-                }
-                trade_goods = tropical_wood
-            }
-            random_owned = {
-                limit = {
-                    province_id = 1251
+                    province_id = 1304
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
@@ -716,9 +560,9 @@ political_decisions = {
                 }
                 trade_goods = silk
             }
-            random_owned = {
+			random_owned = {
                 limit = {
-                    province_id = 1241
+                    province_id = 3704
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
@@ -727,7 +571,40 @@ political_decisions = {
                 }
                 trade_goods = silk
             }
-            random_owned = {
+			random_owned = {
+                limit = {
+                    province_id = 1307
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = grain
+            }
+			random_owned = {
+                limit = {
+                    province_id = 3721
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = cotton
+            }
+			random_owned = {
+                limit = {
+                    province_id = 3715
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = cotton
+            }
+			random_owned = {
                 limit = {
                     province_id = 1272
                     trade_goods = dye
@@ -736,42 +613,9 @@ political_decisions = {
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = silk
+                trade_goods = opium
             }
-            random_owned = {
-                limit = {
-                    province_id = 1280
-                    trade_goods = dye
-                    controlled_by = THIS
-                    owned_by = THIS
-                    province_control_days = 730
-                    unemployment_by_type = { type = farmers value = 0.5 }
-                }
-                trade_goods = silk
-            }
-            #random_owned = {
-            #    limit = {
-            #        province_id = 1277
-            #        trade_goods = dye
-            #        controlled_by = THIS
-            #        owned_by = THIS
-            #        province_control_days = 730
-            #        unemployment_by_type = { type = farmers value = 0.1 }
-            #    }
-            #    trade_goods = fruit
-            #}
-            #random_owned = {
-            #    limit = {
-            #        province_id = 1276
-            #        trade_goods = dye
-            #        controlled_by = THIS
-            #        owned_by = THIS
-            #        province_control_days = 730
-            #        unemployment_by_type = { type = farmers value = 0.1 }
-            #    }
-            #    trade_goods = fruit
-            #}
-            random_owned = {
+			random_owned = {
                 limit = {
                     province_id = 1275
                     trade_goods = dye
@@ -780,66 +624,139 @@ political_decisions = {
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = coal
+                trade_goods = grain
             }
-            random_owned = {
+			random_owned = {
                 limit = {
-                    province_id = 1270
+                    province_id = 3777
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = iron
+                trade_goods = tobacco
             }
-            random_owned = {
+			random_owned = {
                 limit = {
-                    province_id = 2152
+                    province_id = 3774
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = coal
+                trade_goods = tobacco
             }
-            random_owned = { #https://www.mapsofindia.com/maps/india/india-map-silk.gif
+			random_owned = {
                 limit = {
-                    province_id = 1273
+                    province_id = 3773
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = silk
+                trade_goods = sugar
             }
-            random_owned = { #https://www.mapsofindia.com/maps/india/india-map-silk.gif
+			random_owned = {
                 limit = {
-                    province_id = 1240
+                    province_id = 3807
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                trade_goods = silk
+                trade_goods = cotton
             }
-            random_owned = { #Scope the potential production better for Sulawesi/France?
+			random_owned = {
                 limit = {
+                    province_id = 1228
                     trade_goods = dye
                     controlled_by = THIS
                     owned_by = THIS
                     province_control_days = 730
                     unemployment_by_type = { type = farmers value = 0.5 }
                 }
-                random_list = {
-                    25 = { trade_goods = coffee }
-                    25 = { trade_goods = cotton }
-                    25 = { trade_goods = grain }
-                    25 = { trade_goods = tobacco }
+                trade_goods = grain
+            }
+			random_owned = {
+                limit = {
+                    province_id = 1245
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
                 }
+                trade_goods = grain
+            }
+			random_owned = {
+                limit = {
+                    province_id = 1247
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = tobacco
+            }
+			random_owned = {
+                limit = {
+                    province_id = 3736
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = tobacco
+            }
+			random_owned = {
+                limit = {
+                    province_id = 1252
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = tobacco
+            }
+			random_owned = {
+                limit = {
+                    province_id = 3743
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = tobacco
+            }
+			random_owned = {
+                limit = {
+                    province_id = 3741
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = sugar
+            }
+			random_owned = {
+                limit = {
+                    province_id = 1253
+                    trade_goods = dye
+                    controlled_by = THIS
+                    owned_by = THIS
+                    province_control_days = 730
+                    unemployment_by_type = { type = farmers value = 0.5 }
+                }
+                trade_goods = grain
             }
         }
 

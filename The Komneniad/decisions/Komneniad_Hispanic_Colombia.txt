@@ -398,8 +398,8 @@ political_decisions = {
 		allow = {
 			OR = {
 				steamers = 1
-				owns = 658
-				658 = { NOT = { owned_by = HAW } }
+				owns = 3828
+				3828 = { NOT = { owned_by = HAW } }
 				AND = {
 					ai = yes
 					year = 1845
@@ -409,7 +409,7 @@ political_decisions = {
 		}
 		effect = {
 			badboy = 4
-			HAW_658 = { add_core = THIS }
+			HAW_3828 = { add_core = THIS }
 			set_country_flag = CAL_take_hawaii
 		}
 		ai_will_do = {

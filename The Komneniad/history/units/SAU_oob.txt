@@ -1,0 +1,186 @@
+DEN = { value = -25 }
+BRB = { value = -200 }
+NAG = { value = -200 }
+GWA = { value = -200 }
+KOL = { value = 200 }
+SIN = { value = 200 }
+KUT = { value = 200 }
+GOL = { value = -200 }
+MYS = { value = -200 }
+MAR = { value = -100 }
+AWA = { value = -100 }
+
+army = {
+    name = "Army of the Babi Dynasty"
+    location = 3471
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 3471
+    }
+	regiment = {
+        name = "2nd Infantry Regiment"
+        type = infantry
+        home = 3821
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1291
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1291
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 3818
+    }
+	regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 3366
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1295
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1296
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 1296
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 3819
+    }
+}
+
+army = {
+    name = "2nd Army"
+    location = 3786
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 1296
+    }
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3711
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3711
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1298
+    }
+	regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1296
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1298
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 3713
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 3710
+    }
+	regiment = {
+        name = "1st Artillery Regiment"
+        type = artillery
+        home = 3709
+    }
+}
+
+army = {
+    name = "3rd Army"
+    location = 3710
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 3709
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 3709
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1284
+    }
+	regiment = {
+        name = "4th Irregular Infantry Regiment"
+        type = irregular
+        home = 1285
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1284
+    }
+	regiment = {
+        name = "2nd Cavalry Regiment"
+        type = cavalry
+        home = 1284
+    }
+	regiment = {
+        name = "3rd Cavalry Regiment"
+        type = cavalry
+        home = 3710
+    }
+	regiment = {
+        name = "4th Cavalry Regiment"
+        type = cavalry
+        home = 1286
+    }
+}
+
+navy = {
+    name = "1st Fleet"
+    location = 3471
+	ship = {
+		name = "Frigate"
+        type = frigate
+    }
+	ship = {
+		name = "Frigate"
+        type = frigate
+    }
+	ship = {
+		name = "Frigate"
+        type = frigate
+    }
+	ship = {
+		name = "Frigate"
+        type = frigate
+    }
+	ship = {
+		name = "Frigate"
+        type = frigate
+    }
+}

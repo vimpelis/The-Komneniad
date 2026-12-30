@@ -1,0 +1,30 @@
+BHU = { value = 75 }
+NEP = { value = -100 }
+LAD = { value = -150 }
+HUI = { value = -150 }
+MGL = { value = 50 }
+
+army = {
+    name = "Army of Tibet"
+    location = 1587
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1587
+    }
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = irregular
+        home = 1590
+    }
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = irregular
+        home = 1592
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 1586
+    }
+}

@@ -57,7 +57,7 @@ country_event = {
 	}
 }
 
-#If war with BYZ
+#If war with RHO
 country_event = {
     id = 178003
     title = "Union for the Protection of Syria"
@@ -67,7 +67,7 @@ country_event = {
     trigger = {
 		tag = EGY
 		OR = {
-			war_with = BYZ
+			war_with = RHO
 			AND = {
 				year = 1837
 				owns = 900
@@ -103,7 +103,7 @@ country_event = {
 
     trigger = {
 		tag = EGY
-		NOT = { war_with = BYZ }
+		NOT = { war_with = RHO }
 		NOT = { owns = 900 }
 		any_owned_province = { is_core = SYR }
 		NOT = { has_country_flag = EGY_UPS_formed }
@@ -153,7 +153,7 @@ country_event = {
 			owner = {
 				any_country = {
 					limit = {
-						tag = BYZ
+						tag = RHO
 						exists = yes
 					}
 					country_event = 178009
@@ -202,7 +202,7 @@ country_event = {
 			owner = {
 				any_country = {
 					limit = {
-						tag = BYZ
+						tag = RHO
 						exists = yes
 					}
 					country_event = { id = 178007 days = 3 }
@@ -345,7 +345,7 @@ country_event = {
 
     option = {
         name = "Interesting."
-		BYZ_syria_infamy_notf = {}
+		RHO_syria_infamy_notf = {}
 		any_pop = { limit = { has_pop_culture = syriac } consciousness = 2 }
 	}
 }
@@ -478,7 +478,7 @@ country_event = {
 		ai_chance = {
 			factor = 50
 			modifier = {
-				war_with = BYZ
+				war_with = RHO
 				factor = 0
 			}
 		}
@@ -581,9 +581,9 @@ country_event = {
 		add_accepted_culture = greek
 		random_owned = {
 			limit = {
-				exists = BYZ
+				exists = RHO
 			}
-			BYZ = {
+			RHO = {
 				diplomatic_influence = {
 					who = THIS
 					value = 400
@@ -612,7 +612,7 @@ country_event = {
 
     trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		owns = 897
@@ -679,7 +679,7 @@ country_event = {
 			militancy = 4
 			consciousness = 4
 		}
-		set_country_flag = BYZ_refused_to_release_SYR
+		set_country_flag = RHO_refused_to_release_SYR
 		ai_chance = { factor = 5 modifier = { government = absolute_empire factor = 20 } modifier = { government = absolute_monarchy factor = 20 } modifier = { badboy = 0.8 factor = 0.2 } }
 	}
 }
@@ -692,12 +692,12 @@ country_event = {
 
     trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		owns = 897
 		year = 1885
-		has_country_flag = BYZ_refused_to_release_SYR
+		has_country_flag = RHO_refused_to_release_SYR
 		NOT = { exists = LBN }
 		NOT = { accepted_culture = syriac }
     }
@@ -729,7 +729,7 @@ country_event = {
 		release_vassal = LBN
 		LBN = { capital = 897 primary_culture = greek add_accepted_culture = syriac }
 		random_owned = { limit = { owner = { tag = GRE } } LBN = { government = colonial_company_2 } }
-		random_owned = { limit = { owner = { tag = BYZ } } LBN = { government = colonial_company } }
+		random_owned = { limit = { owner = { tag = RHO } } LBN = { government = colonial_company } }
 		ai_chance = { factor = 1 }
 	}
 	
@@ -742,7 +742,7 @@ country_event = {
 			militancy = 6
 			consciousness = 6
 		}
-		set_country_flag = BYZ_refused_to_release_SYR_2
+		set_country_flag = RHO_refused_to_release_SYR_2
 		ai_chance = { factor = 0 }
 	}
 }
@@ -755,13 +755,13 @@ country_event = {
 
     trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		owns = 897
 		year = 1895
 		war = yes
-		has_country_flag = BYZ_refused_to_release_SYR_2
+		has_country_flag = RHO_refused_to_release_SYR_2
 		NOT = { exists = LBN }
 		NOT = { accepted_culture = syriac }
     }
@@ -781,8 +781,8 @@ country_event = {
 			}
 			owner = {
 				random_list = {
-					50 = { set_country_flag = AISTRATEGY_BYZGRE_assasinatesyria }
-					50 = { set_country_flag = AISTRATEGY_BYZGRE_revoltsyria }
+					50 = { set_country_flag = AISTRATEGY_RHOGRE_assasinatesyria }
+					50 = { set_country_flag = AISTRATEGY_RHOGRE_revoltsyria }
 				}
 			}
 		}
@@ -794,8 +794,8 @@ country_event = {
 			militancy = 8
 			consciousness = 8
 		}
-		LBN = { all_core = { add_province_modifier = { name = BYZ_syriac_revolt duration = -1 } } }
-		set_country_flag = BYZ_refused_to_release_SYR_3
+		LBN = { all_core = { add_province_modifier = { name = RHO_syriac_revolt duration = -1 } } }
+		set_country_flag = RHO_refused_to_release_SYR_3
 		new_decisions_tt = {}
 	}
 }
@@ -808,7 +808,7 @@ country_event = {
 
     trigger = {
 		tag = ASY
-		3300 = { OR = { owned_by = BYZ owned_by = GRE } }
+		3300 = { OR = { owned_by = RHO owned_by = GRE } }
 		owns = 3325
     }
 
@@ -1046,7 +1046,7 @@ country_event = {
     trigger = {
 		OR = {
 			tag = GRE
-			tag = BYZ
+			tag = RHO
 		}
 		OR = {
 			ASY = { OR = { government = colonial_company government = colonial_company_2 } vassal_of = THIS }
@@ -1064,8 +1064,8 @@ country_event = {
 	
 	option = {
         name = "An interesting proposal."
-		BYZ_bethlehem_tt = {}
-		set_country_flag = BYZ_union_of_bethlehem_available
+		RHO_bethlehem_tt = {}
+		set_country_flag = RHO_union_of_bethlehem_available
 	}
 }
 
@@ -2110,12 +2110,12 @@ country_event = {
 		}
 		random_owned = {
 			limit = {
-				owner = { tag = BYZ }
+				owner = { tag = RHO }
 			}
 			LBN = { government = colonial_company }
 		}
-		clr_country_flag = BYZ_refused_to_release_SYR_3
-		clr_country_flag = BYZ_syria_menu_open
+		clr_country_flag = RHO_refused_to_release_SYR_3
+		clr_country_flag = RHO_syria_menu_open
 	}
 	
 	option = {
@@ -2151,9 +2151,9 @@ country_event = {
 				897 = { country_units_in_province = THIS }
 			}
 			owner = {
-				clr_country_flag = BYZ_refused_to_release_SYR_3
+				clr_country_flag = RHO_refused_to_release_SYR_3
 				country_event = 178051
-				clr_country_flag = BYZ_syria_menu_open
+				clr_country_flag = RHO_syria_menu_open
 			}
 		}
 		random_owned = {
@@ -2174,10 +2174,10 @@ country_event = {
 	
 	option = {
         name = "Provoke them for an open revolt. Better now than later!"
-		clr_country_flag = BYZ_refused_to_release_SYR_3
+		clr_country_flag = RHO_refused_to_release_SYR_3
 		any_owned = {
 			limit = { is_core = LBN }
-			remove_province_modifier = BYZ_syriac_revolt
+			remove_province_modifier = RHO_syriac_revolt
 			secede_province = LBN
 		}
 		LBN = {
@@ -2214,12 +2214,12 @@ country_event = {
 			attacker_goal = { casus_belli = conquest_any }
 			defender_goal = { casus_belli = status_quo }
 		}
-		clr_country_flag = BYZ_syria_menu_open
+		clr_country_flag = RHO_syria_menu_open
 	}
 	
 	option = {
         name = "We don't have the resources right now, let's postpone this."
-		clr_country_flag = BYZ_syria_menu_open
+		clr_country_flag = RHO_syria_menu_open
 	}
 }
 
@@ -2231,7 +2231,7 @@ country_event = {
 	
 	trigger = {
 		OR = {
-			tag = BYZ
+			tag = RHO
 			tag = GRE
 		}
 		OR = {
@@ -2253,7 +2253,7 @@ country_event = {
 	option = {
         name = "We appreciate it."
 		any_pop = { limit = { has_pop_culture = syriac } militancy = -2 consciousness = -2 }
-		set_country_flag = BYZ_melkites
+		set_country_flag = RHO_melkites
 	}
 }
 
@@ -2270,8 +2270,8 @@ country_event = {
 		treasury = -50000
 		any_owned = {
 			limit = { is_core = LBN NOT = { is_core = THIS } }
-			remove_province_modifier = BYZ_syriac_revolt
-			add_province_modifier = { name = BYZ_syriac_revolt duration = 1825 }
+			remove_province_modifier = RHO_syriac_revolt
+			add_province_modifier = { name = RHO_syriac_revolt duration = 1825 }
 			any_pop = { limit = { has_pop_culture = syriac } militancy = 4 consciousness = 4 }
 		}
 	}
@@ -2506,12 +2506,7 @@ country_event = {
 	option = {
         name = "The Treaty of Alexandria is thus declared null and void!"
 		remove_accepted_culture = copt
-		EGY_1745 = { add_core = LEV }
-		EGY_1751 = { add_core = LEV }
-		EGY_1755 = { add_core = LEV }
-		EGY_1758 = { add_core = LEV }
-		EGY_1762 = { add_core = LEV }
-		EGY_1771 = { add_core = LEV }
+		all_core = { add_core = LEV }
 		any_owned = {
 			limit = {
 				OR = {
@@ -2524,15 +2519,11 @@ country_event = {
 		}
 		war = {
 			target = LEV
-			attacker_goal = { casus_belli = conquest_any }
-			defender_goal = {
-				casus_belli = acquire_all_cores
-				country = LEV
-			}
+			attacker_goal = { casus_belli = civil_war }
+			defender_goal = { casus_belli = civil_war }
 		}
 		LEV = {
 			capital = 1767
-			set_country_flag = LEV_uprising
 			add_country_modifier = { name = uprising_10percent_mob_modf duration = 1825 }
 			remove_accepted_culture = misri
 			remove_accepted_culture = bedouin
@@ -2551,6 +2542,7 @@ country_event = {
 				}
 			}
 		}
+		set_global_flag = LEV_uprising
 	}
 }
 
@@ -2609,7 +2601,7 @@ country_event = {
 	
 	trigger = {
 		tag = LEV
-		has_country_flag = LEV_uprising
+		has_global_flag = LEV_uprising
 		all_core = {
 			OR = {
 				owned_by = THIS
@@ -2627,15 +2619,19 @@ country_event = {
 	option = {
         name = "The Levant will be free!"
 		prestige = 25
-		government = democracy
-		political_reform = federalism
-		political_reform = culture_voting_only
 		capital = 1751
+		government = democracy
+		nationalvalue = nv_equality
+		add_accepted_culture = syriac
+		add_accepted_culture = copt
+		add_accepted_culture = sephardic
+		political_reform = federalism
+		political_reform = universal_weighted_voting
+		political_reform = secret_ballots
+		political_reform = population_equal_weight
+		political_reform = culture_voting_only
 		remove_country_modifier = uprising_10percent_mob_modf
-		add_accepted_culture = misri
-		add_accepted_culture = bedouin
-		EGY = { all_core = { add_core = THIS } }
-		clr_country_flag = LEV_uprising
+		clr_global_flag = LEV_uprising
 	}
 }
 
@@ -2716,7 +2712,7 @@ country_event = {
         name = "This will lower ethnic tensions."
 		EGY_897 = { remove_core = EGY add_core = SYR add_core = LBN } #aleppo
 		EGY_903 = { remove_core = EGY add_core = SYR add_core = LBN } #damascus
-		BYZ_894 = { remove_core = EGY } #cilicia
+		RHO_894 = { remove_core = EGY } #cilicia
 		EGY_921 = { remove_core = EGY add_core = SYR add_core = PLS } #palestine
 		910 = { remove_core = EGY add_core = SYR add_core = PLS } #palestine desert
 		907 = { remove_core = EGY add_core = SYR } #syria desert
@@ -2792,7 +2788,7 @@ country_event = {
 		random_owned = {
 			limit = {
 				owner = {
-					tag = BYZ
+					tag = RHO
 				}
 			}
 			EGY = {
@@ -2818,7 +2814,7 @@ country_event = {
 		random_owned = {
 			limit = {
 				owner = {
-					NOT = { tag = BYZ }
+					NOT = { tag = RHO }
 					NOT = { tag = GRE }
 				}
 			}
@@ -2874,7 +2870,7 @@ country_event = {
 		random_owned = {
 			limit = {
 				owner = {
-					tag = BYZ
+					tag = RHO
 				}
 			}
 			EGY = {
@@ -2900,7 +2896,7 @@ country_event = {
 		random_owned = {
 			limit = {
 				owner = {
-					NOT = { tag = BYZ }
+					NOT = { tag = RHO }
 					NOT = { tag = GRE }
 				}
 			}
@@ -3059,7 +3055,7 @@ country_event = {
 		random_owned = {
 			limit = {
 				owner = {
-					vassal_of = BYZ
+					vassal_of = RHO
 				}
 			}
 			owner = { government = colonial_company }
@@ -3284,5 +3280,30 @@ country_event = {
 	option = {
         name = "Perhaps we could learn something from these curious visitors."
 		prestige = 5
+	}
+}
+
+country_event = {
+    id = 178076
+    title = "Fall of the Luxor Government"
+    desc = "The Coptic rebels have lost, as expected. Egypt is now whole again!"
+    picture = "EGY_map"
+	
+	trigger = {
+		tag = EGY
+		has_global_flag = LEV_uprising
+		NOT = { exists = LEV }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+	
+	fire_only_once = yes
+	
+	option = {
+        name = "Under Muslim rule, of course."
+		prestige = 5
+		LEV = { all_core = { remove_core = LEV } }
 	}
 }

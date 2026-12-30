@@ -1,22 +1,29 @@
+BRB = { value = -25 }
+NAG = { value = 50 }
+GWA = { value = 200 }
+BHO = { value = 100 }
+AWA = { value = -200 }
+GAE = { value = -25 }
+SAU = { value = -200 }
+FRA = { value = -25 }
+MAR = { value = -200 }
+
 army = {
-    name = "Army of the Maharana of Mewar"
-    location = 1269
-    regiment = {
-        name = "1. Mewar Contingent"
-        type = irregular
-        home = 1269
-    }
-
-    regiment = {
-        name = "2. Mewar Contingent"
-        type = irregular
-        home = 1269
-    }
-
-    regiment = {
-        name = "3. Mewar Contingent"
-        type = irregular
-        home = 1269
-    }
-
+	name = "Army of Mewar"
+	location = 3784
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3784
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 3783
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3782
+	}
 }

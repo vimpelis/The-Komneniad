@@ -7,51 +7,61 @@
         religion = orthodox
         size = 2500
     }
+
     aristocrats = {
         culture = sart
         religion = sunni
         size = 950
     }
+
     bureaucrats = {
         culture = sart
         religion = sunni
         size = 125
     }
+
     officers = {
         culture = sart
         religion = sunni
         size = 125
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 450
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 2300
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 38050
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 4000
     }
+
     clergymen = {
         culture = kazak
         religion = sunni
         size = 25
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 1605
     }
+
     slaves = {
         culture = kazak
         religion = sunni
@@ -65,61 +75,73 @@
         religion = sunni
         size = 675
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 350
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1850
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 20225
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 4125
     }
+
     aristocrats = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     clergymen = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 175
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 3650
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 25
     }
+
     slaves = {
         culture = kazak
         religion = sunni
         size = 5900
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 11325
     }
+
     slaves = {
         culture = russian
         religion = orthodox
@@ -132,71 +154,85 @@
         religion = sunni
         size = 275
     }
+
     clergymen = {
         culture = kazak
         religion = sunni
         size = 125
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 700
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 3900
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 125
     }
+
     aristocrats = {
         culture = sart
         religion = sunni
         size = 400
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 225
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1150
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 12325
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 4000
     }
+
     aristocrats = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     clergymen = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 175
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 8650
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
@@ -212,101 +248,121 @@
         religion = sunni
         size = 935
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 560
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 560
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 340
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1150
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 27000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1160
     }
-	clergymen = {
+
+    clergymen = {
         culture = sephardic
         religion = jewish
         size = 15
     }
-	artisans = {
+
+    artisans = {
         culture = sephardic
         religion = jewish
         size = 115
     }
-	bureaucrats = {
-		culture = tajik
-		religion = sunni
-		size = 25
-	}
+
+    bureaucrats = {
+        culture = tajik
+        religion = sunni
+        size = 25
+    }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 30
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 285
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 2225
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 125
     }
-	soldiers = {
+
+    soldiers = {
         culture = turki
         religion = sunni
         size = 1750
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 280
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 750
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 15000
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 1455
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 560
     }
-	clergymen = {
+
+    clergymen = {
         culture = persian
         religion = zoroastrian
         size = 40
     }
+
     farmers = {
         culture = persian
         religion = zoroastrian
@@ -320,102 +376,122 @@
         religion = sunni
         size = 3795
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 1200
-	}
-	officers = {
-		culture = sart
-		religion = sunni
-		size = 350
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 1200
+    }
+
+    officers = {
+        culture = sart
+        religion = sunni
+        size = 350
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 1000
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 3895
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 70000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 6600
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 60
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 395
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 13645
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 1500
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 4500
     }
-	clergymen = {
+
+    clergymen = {
         culture = sephardic
         religion = jewish
         size = 35
     }
-	artisans = {
+
+    artisans = {
         culture = sephardic
         religion = jewish
         size = 455
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 70
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 510
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 4500
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 1200
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = turki
         religion = sunni
         size = 250
     }
-	artisans = {
+
+    artisans = {
         culture = turki
         religion = sunni
         size = 2500
     }
-	soldiers = {
+
+    soldiers = {
         culture = turki
         religion = sunni
         size = 750
@@ -429,127 +505,152 @@
         religion = sunni
         size = 2750
     }
+
     bureaucrats = {
         culture = sart
         religion = sunni
         size = 525
     }
+
     officers = {
         culture = sart
         religion = sunni
         size = 475
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 1000
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 2300
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 79950
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 11000
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 1000
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 350
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 1100
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 30000
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 4500
     }
+
     clergymen = {
         culture = sephardic
         religion = jewish
         size = 50
     }
+
     artisans = {
         culture = sephardic
         religion = jewish
         size = 1950
     }
+
     aristocrats = {
         culture = tajik
         religion = sunni
         size = 775
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 2625
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 12700
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 31775
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 3125
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = turki
         religion = sunni
         size = 150
     }
+
     clergymen = {
         culture = turki
         religion = sunni
         size = 145
     }
+
     artisans = {
         culture = turki
         religion = sunni
         size = 300
     }
+
     farmers = {
         culture = turki
         religion = sunni
         size = 9275
     }
+
     slaves = {
         culture = persian
         religion = shiite
         size = 20000
     }
-	slaves = {
+
+    slaves = {
         culture = tajik
         religion = sunni
         size = 5000
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 5000
@@ -562,87 +663,104 @@
         religion = sunni
         size = 1800
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 1050
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 3500
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 60800
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 5000
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 600
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 200
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 800
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 20000
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 1900
     }
+
     aristocrats = {
         culture = tajik
         religion = sunni
         size = 250
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 1550
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 8300
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 10600
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 50
     }
+
     slaves = {
         culture = tajik
         religion = sunni
         size = 10000
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 5000
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 2500
@@ -655,51 +773,61 @@
         religion = sunni
         size = 1100
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 500
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 550
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 35425
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 525
     }
+
     aristocrats = {
         culture = tajik
         religion = sunni
         size = 225
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 600
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 6500
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 26075
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 100
     }
+
     slaves = {
         culture = uighur
         religion = sunni
@@ -713,28 +841,31 @@
         religion = sunni
         size = 100
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 500
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 5000
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 250
     }
-	farmers = {
+
+    farmers = {
         culture = sart
         religion = sunni
         size = 100
     }
 }
-
 #Semireche Region (292000) #see Kazakhstan.txt for balance of region
 #under the "rule" of Kokand in 1836
 #Bishkek (236000/59000 POPS) #now part of Kirghizstan
@@ -744,56 +875,67 @@
         religion = sunni
         size = 360
     }
-	clergymen = {
+
+    clergymen = {
         culture = sart
         religion = sunni
         size = 200
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 750
     }
-	farmers = {
+
+    farmers = {
         culture = sart
         religion = sunni
         size = 23400
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1200
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 1000
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 250
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1960
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 39000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 3215
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 150
     }
+
     slaves = {
         culture = russian
         religion = orthodox
@@ -802,72 +944,85 @@
 }
 #Naryn (56000/14000 POPS) #now part of Kirghizstan
 1190 = {
-	aristocrats = {
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 600
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 200
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1100
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 22000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1300
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = oirat
         religion = sunni
         size = 250
     }
-	clergymen = {
+
+    clergymen = {
         culture = oirat
         religion = sunni
         size = 130
     }
-	artisans = {
+
+    artisans = {
         culture = oirat
         religion = sunni
         size = 900
     }
-	farmers = {
+
+    farmers = {
         culture = oirat
         religion = sunni
         size = 12000
     }
-	soldiers = {
+
+    soldiers = {
         culture = oirat
         religion = sunni
         size = 1200
     }
+
     slaves = {
         culture = russian
         religion = orthodox
         size = 550
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 100
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 400
     }
-	farmers = {
+
+    farmers = {
         culture = sart
         religion = sunni
         size = 5400
@@ -882,68 +1037,79 @@
         religion = sunni
         size = 150
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 225
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 570
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 17000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1200
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 15
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 65
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 65
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 190
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1225
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 12265
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1400
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 125
     }
 }
-
 #Mawarannahr Region (200000) #see Kazakhstan.txt, Uzbekistan.txt, Kirghizstan.txt and Turkmenistan.txt for balance of region
 #under the rule of Kokand in 1836
 #Khujand (200000/50000 POPS) #now part of Tajikistan
@@ -953,72 +1119,86 @@
         religion = sunni
         size = 935
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 150
-	}
-	officers = {
-		culture = sart
-		religion = sunni
-		size = 50
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 150
+    }
+
+    officers = {
+        culture = sart
+        religion = sunni
+        size = 50
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 170
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 780
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 17500
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 415
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 10
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 150
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 2530
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 50
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 265
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 1820
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 410
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 350
@@ -1033,88 +1213,103 @@
         religion = sunni
         size = 1530
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 165
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 165
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 300
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 2210
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 20900
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 3210
     }
-	slaves = {
+
+    slaves = {
         culture = tajik
         religion = shiite
         size = 1755
     }
-	bureaucrats = {
-		culture = tajik
-		religion = sunni
-		size = 145
-	}
+
+    bureaucrats = {
+        culture = tajik
+        religion = sunni
+        size = 145
+    }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 320
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 2345
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 27080
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 1220
     }
-	slaves = {
+
+    slaves = {
         culture = tajik
         religion = sunni
         size = 6255
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 650
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 9255
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 4075
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 2500
     }
 }
-
 #Hissor
 3522 = {
     aristocrats = {
@@ -1122,57 +1317,68 @@
         religion = sunni
         size = 630
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 95
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 615
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 25000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1300
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 100
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 400
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 6000
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 50
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 1380
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 1350
@@ -1185,86 +1391,103 @@
         religion = sunni
         size = 25
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 250
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 8070
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 155
     }
+
     clergymen = {
         culture = pamiri
         religion = shiite
         size = 35
     }
+
     artisans = {
         culture = pamiri
         religion = shiite
         size = 280
     }
+
     farmers = {
         culture = pamiri
         religion = shiite
         size = 2125
     }
-	clergymen = {
+
+    clergymen = {
         culture = pamiri
         religion = sunni
         size = 15
     }
-	artisans = {
+
+    artisans = {
         culture = pamiri
         religion = sunni
         size = 120
     }
-	farmers = {
+
+    farmers = {
         culture = pamiri
         religion = sunni
         size = 1210
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 1500
     }
-	slaves = {
+
+    slaves = {
         culture = tajik
         religion = shiite
         size = 265
     }
+
     aristocrats = {
         culture = tajik
         religion = sunni
         size = 1320
     }
-	officers = {
+
+    officers = {
         culture = tajik
         religion = sunni
         size = 15
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 130
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 975
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 36940
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
@@ -1278,62 +1501,74 @@
         religion = sunni
         size = 760
     }
+
     bureaucrats = {
         culture = sart
         religion = sunni
         size = 80
     }
+
     officers = {
         culture = sart
         religion = sunni
         size = 10
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 150
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1090
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 22175
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1740
     }
+
     bureaucrats = {
         culture = tajik
         religion = sunni
         size = 60
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 85
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 730
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 15295
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 250
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 3675
@@ -1346,88 +1581,103 @@
         religion = sunni
         size = 75
     }
+
     clergymen = {
         culture = kazak
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 175
     }
+
     farmers = {
         culture = kazak
         religion = sunni
         size = 4650
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
         size = 500
     }
+
     aristocrats = {
         culture = pamiri
         religion = sunni
         size = 350
     }
+
     bureaucrats = {
         culture = pamiri
         religion = sunni
         size = 150
     }
+
     officers = {
         culture = pamiri
         religion = sunni
         size = 100
     }
+
     clergymen = {
         culture = pamiri
         religion = sunni
         size = 175
     }
+
     artisans = {
         culture = pamiri
         religion = sunni
         size = 850
     }
+
     farmers = {
         culture = pamiri
         religion = sunni
         size = 10450
     }
+
     soldiers = {
         culture = pamiri
         religion = sunni
         size = 1000
     }
-	clergymen = {
+
+    clergymen = {
         culture = tajik
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 50
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 450
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 100
     }
+
     slaves = {
         culture = uighur
         religion = sunni
         size = 2000
     }
 }
-
 #Kulob
 3519 = {
     aristocrats = {
@@ -1435,73 +1685,85 @@
         religion = sunni
         size = 835
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 91
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 91
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 154
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1206
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 17960
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 2020
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 4500
     }
-	slaves = {
+
+    slaves = {
         culture = tajik
         religion = shiite
         size = 2195
     }
-	bureaucrats = {
-		culture = tajik
-		religion = sunni
-		size = 100
-	}
+
+    bureaucrats = {
+        culture = tajik
+        religion = sunni
+        size = 100
+    }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 100
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 830
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 23850
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 335
     }
-	slaves = {
+
+    slaves = {
         culture = pashtun
-        religion = sunni
+        religion = shiite
         size = 475
     }
 }
-
 #Qala-ye Panjeh
 3518 = {
     clergymen = {
@@ -1509,261 +1771,305 @@
         religion = shiite
         size = 175
     }
+
     artisans = {
         culture = pamiri
         religion = shiite
         size = 150
     }
+
     farmers = {
         culture = pamiri
         religion = shiite
         size = 20000
     }
+
     soldiers = {
         culture = pamiri
         religion = shiite
         size = 1000
     }
-	farmers = {
+
+    farmers = {
         culture = pamiri
         religion = sunni
         size = 5450
     }
+
     aristocrats = {
         culture = tajik
         religion = sunni
         size = 425
     }
+
     bureaucrats = {
         culture = tajik
         religion = sunni
         size = 150
     }
+
     officers = {
         culture = tajik
         religion = sunni
         size = 100
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 175
     }
+
     farmers = {
         culture = tajik
         religion = sunni
         size = 3650
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 500
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 3400
     }
 }
-
 3614 = {
-	aristocrats = {
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 755
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 100
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1055
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 32000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 2270
     }
+
     slaves = {
         culture = russian
         religion = orthodox
         size = 350
     }
-	clergymen = {
+
+    clergymen = {
         culture = sart
         religion = sunni
         size = 75
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 350
     }
-	farmers = {
+
+    farmers = {
         culture = sart
         religion = sunni
         size = 3500
     }
 }
-
 3653 = {
-	aristocrats = {
+    aristocrats = {
         culture = sart
         religion = sunni
         size = 2435
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 350
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 350
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 345
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 2445
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 40000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 4875
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 90
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 680
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 10785
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 325
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 45
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 310
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 5195
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 2000
     }
 }
-
 677 = {
-	aristocrats = {
+    aristocrats = {
         culture = sart
         religion = sunni
         size = 2595
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 210
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 210
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 375
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 2590
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 52850
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 5260
     }
+
     clergymen = {
         culture = tajik
         religion = sunni
         size = 10
     }
+
     artisans = {
         culture = tajik
         religion = sunni
         size = 100
     }
-	farmers = {
+
+    farmers = {
         culture = tajik
         religion = sunni
         size = 1120
     }
+
     soldiers = {
         culture = tajik
         religion = sunni
         size = 35
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 120
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 750
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 17000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1300
     }
-	slaves = {
+
+    slaves = {
         culture = persian
         religion = shiite
         size = 320
@@ -1776,52 +2082,62 @@
         religion = sunni
         size = 390
     }
-	bureaucrats = {
-		culture = sart
-		religion = sunni
-		size = 250
-	}
+
+    bureaucrats = {
+        culture = sart
+        religion = sunni
+        size = 250
+    }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 450
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 1100
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 26000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1200
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 125
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1565
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 25000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1560
     }
-	slaves = {
+
+    slaves = {
         culture = russian
         religion = orthodox
         size = 800
@@ -1829,17 +2145,19 @@
 }
 #Ayteke Bi
 3298 = {
-	artisans = {
+    artisans = {
         culture = kazak
         religion = sunni
         size = 150
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 3500
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 500
@@ -1851,46 +2169,55 @@
         religion = sunni
         size = 120
     }
-	clergymen = {
+
+    clergymen = {
         culture = sart
         religion = sunni
         size = 80
     }
-	artisans = {
+
+    artisans = {
         culture = sart
         religion = sunni
         size = 250
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 4200
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1750
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 200
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 200
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 900
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 9000
     }
+
     soldiers = {
         culture = kazak
         religion = sunni
@@ -1899,62 +2226,73 @@
 }
 #Kyzylorda (108000/27000 POPS)
 1193 = {
-	aristocrats = {
+    aristocrats = {
         culture = sart
         religion = sunni
         size = 450
     }
-	bureaucrats = {
+
+    bureaucrats = {
         culture = sart
         religion = sunni
         size = 250
     }
-	officers = {
+
+    officers = {
         culture = sart
         religion = sunni
         size = 100
     }
+
     clergymen = {
         culture = sart
         religion = sunni
         size = 500
     }
-	artisans = {
+
+    artisans = {
         culture = sart
         religion = sunni
         size = 750
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 22000
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 1500
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 200
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 250
     }
+
     artisans = {
         culture = kazak
         religion = sunni
         size = 800
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 29000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 2300
@@ -1967,46 +2305,55 @@
         religion = sunni
         size = 10
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 45
     }
+
     farmers = {
         culture = sart
         religion = sunni
         size = 1770
     }
+
     soldiers = {
         culture = sart
         religion = sunni
         size = 355
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 1100
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 115
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1205
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 37000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1600
     }
+
     slaves = {
         culture = russian
         religion = orthodox
@@ -2015,76 +2362,90 @@
 }
 #Alma-Ata (88000/22000 POPS)
 1186 = {
-	aristocrats = {
+    aristocrats = {
         culture = kazak
         religion = sunni
         size = 500
     }
-	clergymen = {
+
+    clergymen = {
         culture = kazak
         religion = sunni
         size = 210
     }
-	artisans = {
+
+    artisans = {
         culture = kazak
         religion = sunni
         size = 1200
     }
-	farmers = {
+
+    farmers = {
         culture = kazak
         religion = sunni
         size = 15000
     }
-	soldiers = {
+
+    soldiers = {
         culture = kazak
         religion = sunni
         size = 1400
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = oirat
         religion = sunni
         size = 400
     }
-	clergymen = {
+
+    clergymen = {
         culture = oirat
         religion = sunni
         size = 175
     }
-	artisans = {
+
+    artisans = {
         culture = oirat
         religion = sunni
         size = 900
     }
-	farmers = {
+
+    farmers = {
         culture = oirat
         religion = sunni
         size = 12000
     }
-	soldiers = {
+
+    soldiers = {
         culture = oirat
         religion = sunni
         size = 1200
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = sart
         religion = sunni
         size = 150
     }
-	clergymen = {
+
+    clergymen = {
         culture = sart
         religion = sunni
         size = 175
     }
+
     artisans = {
         culture = sart
         religion = sunni
         size = 300
     }
-	farmers = {
+
+    farmers = {
         culture = sart
         religion = sunni
         size = 2500
     }
+
     slaves = {
         culture = russian
         religion = orthodox

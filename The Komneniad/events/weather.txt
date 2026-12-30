@@ -205,14 +205,14 @@ country_event = {
 	trigger = {
 		year = 1871
 		month = 8
-		owns = 658
+		owns = 3828
 	}
 
 	mean_time_to_happen = { days = 1 }
 
     option = {
 		name = "Send aid to rebuild."
-		658 = {
+		3828 = {
 			naval_base = -1
 			infrastructure = -1
 			any_pop = { consciousness = 2 }
@@ -233,7 +233,7 @@ country_event = {
 
 	option = {
 		name = "We cannot spare the resources."
-		658 = {
+		3828 = {
 			naval_base = -1
 			infrastructure = -1
 			any_pop = { consciousness = 4 }

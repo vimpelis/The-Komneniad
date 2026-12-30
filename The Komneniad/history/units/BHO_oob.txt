@@ -1,22 +1,31 @@
+BRB = { value = -25 }
+NAG = { value = 50 }
+GWA = { value = 200 }
+MEW = { value = 100 }
+SUR = { value = -50 }
+BUN = { value = -50 }
+AWA = { value = -200 }
+GAE = { value = -25 }
+SAU = { value = -200 }
+FRA = { value = -25 }
+MAR = { value = -200 }
+
 army = {
-    name = "Army of the Begum of Bhopal"
-    location = 1272
-    regiment = {
-        name = "1. Bhopal"
-        type = irregular
-        home = 1272
-    }
-
-    regiment = {
-        name = "2. Bhopal"
-        type = irregular
-        home = 1272
-    }
-
-    regiment = {
-        name = "3. Bhopal"
-        type = irregular
-        home = 1272
-    }
-
+	name = "Army of Bhopal"
+	location = 1272
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1272
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1275
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3726
+	}
 }

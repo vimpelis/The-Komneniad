@@ -1,0 +1,1694 @@
+political_decisions = {
+	SAU_peace_out_sahyadri = {
+		picture = india_default_decision
+		potential = {
+			tag = SAU
+			has_global_flag = sahyadri_peace_ready
+		}
+		allow = {
+			BRB = { any_owned_province = { continent = india province_control_days = 180 } }
+		}
+		effect = {
+			end_war = BRB
+			BRB = {
+				country_event = 164005
+				any_owned = { limit = { continent = india } secede_province = SAU }
+			}
+			clr_global_flag = sahyadri_war
+			clr_global_flag = sahyadri_peace_ready
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	SAU_cultivate_loyal_marathi_administration = {
+		picture = india_default_decision
+		potential = {
+			tag = SAU
+			NOT = { accepted_culture = marathi }
+		}
+		allow = {
+			OR = {
+				AND = {
+					civilization_progress = 0.5
+					admin_reform = yes_admin_reform
+				}
+				civilized = yes
+			}
+			war = no
+			all_core = { owned_by = THIS }
+		}
+		effect = {
+			years_of_research = 10
+			add_accepted_culture = marathi
+			IND_3475 = { add_core = THIS }
+			IND_1301 = { add_core = THIS }
+			IND_1284 = { add_core = THIS }
+			IND_1296 = { add_core = THIS }
+			IND_1278 = { add_core = THIS }
+			IND_1277 = { add_core = THIS }
+			any_country = {
+				limit = { vassal_of = THIS primary_culture = marathi }
+				annex_to = THIS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	MAH_diplo_form = {
+		picture = maratha_map
+		potential = {
+			primary_culture = marathi
+			NOT = { exists = MAH }
+			NOT = { tag = RAJ }
+			NOT = { tag = GOL }
+			NOT = { tag = TNJ }
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+				government = absolute_empire
+				government = semi_constitutional_empire
+				government = constitutional_empire
+			}
+			NOT = { has_global_flag = MAH_civil_war }
+		}
+		allow = {
+			owns = 3710
+			is_vassal = no
+			war = no
+			OR = {
+				AND = {
+					exists = GWA
+					NOT = { tag = GWA }
+				}
+				AND = {
+					exists = NAG
+					NOT = { tag = NAG }
+				}
+				AND = {
+					exists = KOL
+					NOT = { tag = KOL }
+				}
+			}
+		}
+		effect = {
+			country_event = 164017
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	MAH_war_form = {
+		picture = maratha_map
+		potential = {
+			primary_culture = marathi
+			NOT = { exists = MAH }
+			NOT = { tag = RAJ }
+			OR = {
+				has_country_flag = GOL_maratha
+				NOT = { tag = GOL }
+			}
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+				government = absolute_empire
+				government = semi_constitutional_empire
+				government = constitutional_empire
+			}
+		}
+		allow = {
+			owns = 3710
+			OR = {
+				owns = 1270
+				owns = 3723
+				owns = 1301
+			}
+			is_vassal = no
+			war = no
+		}
+		effect = {
+			prestige = 25
+			badboy = 15
+			capital = 3710
+			change_tag = MAH
+			government = absolute_empire
+			IND_1278 = { add_core = MAH }
+			IND_1277 = { add_core = MAH }
+			IND_1272 = { add_core = MAH }
+			IND_1270 = { add_core = MAH }
+			IND_1264 = { add_core = MAH }
+			IND_3726 = { add_core = MAH }
+			3777 = { add_core = MAH }
+			3793 = { add_core = MAH }
+			3792 = { add_core = MAH }
+			1295 = { add_core = MAH }
+			3789 = { add_core = MAH }
+			3785 = { add_core = MAH }
+			3772 = { add_core = MAH }
+			1268 = { add_core = MAH }
+			NAG = { all_core = { add_core = MAH } }
+			GWA = { all_core = { add_core = MAH } }
+			any_country = {
+				limit = {
+					primary_culture = marathi
+					exists = yes
+					NOT = { tag = THIS }
+					NOT = { tag = GOL }
+					NOT = { tag = TNJ }
+					is_vassal = no
+				}
+				country_event = { id = 164024 days = 2 }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				NOT = { has_global_flag = MAH_civil_war }
+				factor = 0
+			}
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	MAH_centralize = {
+		picture = maratha_map
+		potential = {
+			tag = MAH
+			has_country_flag = MAH_needs_centralization
+		}
+		allow = {
+			civilization_progress = 0.75
+			OR = {
+				year = 1870
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { vassal_of = THIS }
+					}
+				}
+			}
+			war = no
+		}
+		effect = {
+			badboy = 5
+			any_country = {
+				limit = {
+					capital_scope = { continent = india }
+					vassal_of = THIS
+				}
+				annex_to = THIS
+			}
+			clr_country_flag = MAH_needs_centralization
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.8
+				factor = 0
+			}
+		}
+	}
+	
+	MAH_restore_empire = {
+		picture = maratha_map
+		potential = {
+			tag = MAH
+			NOT = { has_country_flag = MAH_restore_empire }
+		}
+		allow = {
+			state_n_government = 1
+			all_core = { owned_by = THIS }
+			war = no
+		}
+		effect = {
+			badboy = 15
+			add_accepted_culture = rajwari
+			add_accepted_culture = oriya
+			IND_1261 = { add_core = THIS }
+			IND_1279 = { add_core = THIS }
+			IND_1273 = { add_core = THIS }
+			3707 = { add_core = THIS }
+			3708 = { add_core = THIS }
+			1302 = { add_core = THIS }
+			GOL = { all_core = { add_core = THIS } }
+			set_country_flag = MAH_restore_empire
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	MAH_call_for_unification = {
+		picture = maratha_map
+		potential = {
+			primary_culture = marathi
+			NOT = { has_country_flag = MAH_call_for_unification_cb }
+			NOT = { tag = MAH }
+			NOT = { tag = RAJ }
+			OR = {
+				has_country_flag = GOL_maratha
+				NOT = { tag = GOL }
+			}
+			is_vassal = no
+		}
+		allow = {
+			OR = {
+				civilization_progress = 0.5
+				has_global_flag = great_bengali_rising
+				AND = {
+					has_global_flag = MAH_civil_war
+					war = no
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 5
+			any_pop = { consciousness = 2 }
+			national_unification_available = {}
+			set_country_flag = MAH_call_for_unification_cb
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	RAJ_form = {
+		picture = western_india
+		potential = {
+			OR = {
+				primary_culture = marathi
+				primary_culture = gujarati
+				primary_culture = rajwari
+				primary_culture = sindi
+			}
+			civilized = yes
+			NOT = { exists = RAJ }
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			3710 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+				}
+			}
+			3791 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+				}
+			}
+			1291 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+				}
+			}
+			3819 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 25
+			badboy = 15
+			change_tag = RAJ
+			add_accepted_culture = marathi
+			add_accepted_culture = gujarati
+			add_accepted_culture = rajwari
+			add_accepted_culture = sindi
+			IND_1288 = { add_core = RAJ }
+			IND_1265 = { add_core = RAJ }
+			IND_1264 = { add_core = RAJ }
+			IND_1272 = { add_core = RAJ }
+			IND_1291 = { add_core = RAJ }
+			IND_1296 = { add_core = RAJ }
+			IND_1278 = { add_core = RAJ }
+			IND_1284 = { add_core = RAJ }
+			IND_1301 = { add_core = RAJ }
+			IND_3475 = { add_core = RAJ }
+			IND_1277 = { add_core = RAJ }
+			any_country = {
+				limit = {
+					vassal_of = THIS
+					OR = {
+						primary_culture = marathi
+						primary_culture = gujarati
+						primary_culture = rajwari
+						primary_culture = sindi
+					}
+				}
+				annex_to = THIS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	PNJ_centralize_army_command = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			has_country_modifier = PNJ_confederal_levies
+		}
+		allow = {
+			money = 25000
+			OR = {
+				war = yes
+				army_schools = yes_army_schools
+			}
+		}
+		effect = {
+			treasury = -25000
+			war_exhaustion = 15
+			remove_country_modifier = PNJ_confederal_levies
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	PNJ_curb_confederal_liberties = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			has_country_modifier = PNJ_jirga_authority
+			has_country_flag = PNJ_ready_to_reform
+		}
+		allow = {
+			NOT = { any_owned_province = { has_province_modifier = PNJ_autonomous_misls } }
+			NOT = { has_country_modifier = PNJ_sectarian_discrimination }
+			NOT = { has_country_modifier = PNJ_confederal_levies }
+			war = no
+		}
+		effect = {
+			remove_country_modifier = PNJ_jirga_authority
+			country_event = 164032
+			clr_country_flag = PNJ_ready_to_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	PNJ_dominion_over_the_pashtuns = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			has_country_flag = PNJ_alizai
+			NOT = { has_country_flag = PNJ_dominion_over_the_pashtuns }
+		}
+		allow = {
+			all_core = { OR = { owned_by = THIS empty = yes } }
+			war = no
+		}
+		effect = {
+			badboy = 10
+			AFG_1218 = { add_core = THIS }
+			AFG_1209 = { add_core = THIS }
+			1215 = { add_core = THIS }
+			leave_alliance = KND
+			leave_alliance = AFG
+			set_country_flag = PNJ_dominion_over_the_pashtuns
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.6
+				factor = 0
+			}
+		}
+	}
+	
+	PNJ_descend_upon_the_ganges = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			has_country_flag = PNJ_ready_for_doab
+		}
+		allow = {
+			OR = {
+				civilization_progress = 0.5
+				year = 1850
+			}
+			OR = {
+				AND = {
+					all_core = { OR = { owned_by = THIS empty = yes } }
+					admin_reform = yes_admin_reform
+				}
+				ai = yes
+			}
+			war = no
+		}
+		effect = {
+			badboy = 24.5
+			IND_1236 = { add_core = THIS }
+			IND_1265 = { add_core = THIS }
+			IND_1270 = { add_core = THIS }
+			IND_1241 = { add_core = THIS }
+			IND_1239 = { add_core = THIS }
+			IND_1242 = { add_core = THIS }
+			IND_1246 = { add_core = THIS }
+			IND_1273 = { add_core = THIS }
+			IND_1244 = { add_core = THIS }
+			1264 = { add_core = THIS }
+			3794 = { add_core = THIS }
+			leave_alliance = AWA
+			leave_alliance = GWA
+			clr_country_flag = PNJ_ready_for_doab
+			set_country_flag = PNJ_descend_upon_the_ganges
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.1
+				factor = 0
+			}
+		}
+	}
+	
+	PNJ_from_indus_to_ganges = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			has_country_flag = PNJ_ganges_next
+		}
+		allow = {
+			all_core = { OR = { owned_by = THIS empty = yes } }
+			war = no
+		}
+		effect = {
+			badboy = 15
+			IND_1247 = { add_core = THIS }
+			IND_1248 = { add_core = THIS }
+			IND_1251 = { add_core = THIS }
+			IND_1255 = { add_core = THIS }
+			set_country_flag = PNJ_from_indus_to_ganges
+			clr_country_flag = PNJ_ganges_next
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	colonize_himalayas = {
+		picture = himalayas
+		potential = {
+			OR = {
+				civilized = yes
+				year = 1865
+			}
+			OR = {
+				AND = {
+					owns = 1224
+					3525 = { empty = yes }
+				}
+				AND = {
+					owns = 1225
+					3323 = { empty = yes }
+				}
+				AND = {
+					owns = 3524
+					1223 = { empty = yes }
+				}
+				AND = {
+					owns = 1210
+					3517 = { empty = yes }
+				}
+				AND = {
+					owns = 1226
+					3299 = { empty = yes }
+				}
+				AND = {
+					owns = 1587
+					1588 = { empty = yes }
+				}
+				AND = {
+					owns = 1556
+					1558 = { empty = yes }
+				}
+				AND = {
+					owns = 1260
+					1593 = { empty = yes }
+				}
+				AND = {
+					owns = 3745
+					1258 = { empty = yes }
+				}
+			}
+		}
+		allow = {
+			OR = {
+				civilized = yes
+				year = 1865
+			}
+			war = no
+		}
+		effect = {
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1224
+                        3525 = { empty = yes }
+                    }
+                }
+                3525 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1225
+                        3323 = { empty = yes }
+                    }
+                }
+                3323 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 3524
+                        1223 = { empty = yes }
+                    }
+                }
+                1223 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1210
+                        3517 = { empty = yes }
+                    }
+                }
+                3517 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1226
+                        3299 = { empty = yes }
+                    }
+                }
+                3299 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1587
+                        1588 = { empty = yes }
+                    }
+                }
+                1588 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                1591 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                3822 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1556
+                        1558 = { empty = yes }
+                    }
+                }
+                1558 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 1260
+                        1593 = { empty = yes }
+                    }
+                }
+                1593 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+			random_owned = {
+                limit = {
+                    owner = {
+                        owns = 3745
+                        1258 = { empty = yes }
+                    }
+                }
+                1258 = { secede_province = THIS any_pop = { literacy = -0.99 } }
+                owner = { prestige = 1 }
+            }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	KOC_form_bengal = {
+		picture = bengal_map
+		potential = {
+			tag = KOC
+			NOT = { exists = BNG }
+		}
+		allow = {
+			owns = 1251
+			owns = 3747
+			war = no
+		}
+		effect = {
+			prestige = 10
+			change_tag = BNG
+			random_owned = {
+				limit = {
+					owner = {
+						government = absolute_empire
+					}
+				}
+				owner = {
+					government = absolute_monarchy
+				}
+			}
+			KOC = {
+				all_core = { remove_core = KOC }
+			}
+			1252 = { add_core = KOC }
+			3743 = { add_core = KOC }
+			3744 = { add_core = KOC }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	KOC_demand_GAE_surrender = {
+		picture = india_default_decision
+		potential = {
+			tag = KOC
+			has_global_flag = great_bengali_rising
+			war_with = GAE
+		}
+		allow = {
+			all_core = {
+				OR = {
+					controller = { NOT = { war_with = THIS } }
+					AND = {
+						controlled_by = THIS
+						province_control_days = 180
+					}
+				}
+			}
+		}
+		effect = {
+			country_event = 164048
+			GAE = { country_event = 164049 }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	BNG_bengali_empire = {
+		picture = bengal_map
+		potential = {
+			tag = BNG
+			NOT = { has_country_flag = BNG_bengali_empire }
+		}
+		allow = {
+			OR = {
+				owns = 3734
+				owns = 1261
+				owns = 3751
+			}
+			nationalism_n_imperialism = 1
+			is_vassal = no
+			war = no
+		}
+		effect = {
+			badboy = 20
+			add_accepted_culture = assamese
+			add_accepted_culture = bihari
+			add_accepted_culture = oriya
+			IND_1247 = { add_core = THIS }
+			IND_1248 = { add_core = THIS }
+			IND_1260 = { add_core = THIS }
+			IND_1254 = { add_core = THIS }
+			IND_1261 = { add_core = THIS }
+			random_owned = {
+				limit = {
+					owner = {
+						government = absolute_monarchy
+					}
+				}
+				owner = {
+					government = absolute_empire
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						government = prussian_constitutionalism
+					}
+				}
+				owner = {
+					government = semi_constitutional_empire
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						government = hms_government
+					}
+				}
+				owner = {
+					government = constitutional_empire
+				}
+			}
+			set_country_flag = BNG_bengali_empire
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.2
+				factor = 0
+			}
+		}
+	}
+	
+	GAE_annex_BNG = {
+		picture = bengal_map
+		potential = {
+			tag = GAE
+			BNG = { vassal_of = THIS }
+			NOT = { has_country_flag = GAE_annex_BNG }
+		}
+		allow = {
+			OR = {
+				AND = {
+					nationalism_n_imperialism = 1
+					year = 1855
+				}
+				year = 1860
+			}
+			war = no
+		}
+		effect = {
+			badboy = 4
+			any_country = {
+				limit = { vassal_of = THIS tag = BNG }
+				annex_to = THIS
+			}
+			set_country_flag = GAE_annex_BNG
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.8
+				factor = 0
+			}
+		}
+	}
+	
+	maratha_military_decision = {
+		picture = maratha_warriors
+		potential = {
+			primary_culture = marathi
+			NOT = { has_country_modifier = maratha_military }
+		}
+		allow = {
+			is_vassal = no
+		}
+		effect = {
+			add_country_modifier = { name = maratha_military duration = -1 }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	BIH_reconquest_doab = {
+		picture = india_default_decision
+		potential = {
+			tag = BIH
+			NOT = { 1244 = { is_core = THIS } }
+		}
+		allow = {
+			OR = {
+				owns = 1244
+				all_core = { owned_by = THIS }
+			}
+			war = no
+			is_vassal = no
+		}
+		effect = {
+			badboy = 20
+			prestige = 15
+			add_accepted_culture = avadhi
+			IND_1244 = { add_core = THIS }
+			IND_1246 = { add_core = THIS }
+			IND_1241 = { add_core = THIS }
+			IND_1242 = { add_core = THIS }
+			IND_1239 = { add_core = THIS }
+			3778 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.2
+				factor = 0
+			}
+		}
+	}
+	
+	BIH_reconquest_bengal = {
+		picture = bengal_map
+		potential = {
+			tag = BIH
+			NOT = { 3743 = { is_core = THIS } }
+		}
+		allow = {
+			OR = {
+				owns = 3743
+				all_core = { owned_by = THIS }
+			}
+			NOT = { 1251 = { owner = { alliance_with = THIS } } }
+			war = no
+			is_vassal = no
+		}
+		effect = {
+			badboy = 15
+			prestige = 15
+			add_accepted_culture = bengali
+			IND_1251 = { add_core = THIS }
+			IND_1255 = { add_core = THIS }
+			3750 = { add_core = THIS }
+			1254 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	BIH_restore_suri_empire = {
+		picture = india_default_decision
+		potential = {
+			tag = BIH
+			3743 = { is_core = THIS }
+			1244 = { is_core = THIS }
+			NOT = { has_country_flag = BIH_suri_empire }
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+			}
+		}
+		allow = {
+			all_core = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+				}
+			}
+			civilized = yes
+			war = no
+		}
+		effect = {
+			prestige = 25
+			badboy = 15
+			government = absolute_empire
+			IND_1273 = { add_core = THIS }
+			IND_1270 = { add_core = THIS }
+			IND_1236 = { add_core = THIS }
+			IND_3726 = { add_core = THIS }
+			IND_1272 = { add_core = THIS }
+			IND_1264 = { add_core = THIS }
+			any_country = {
+				limit = {
+					vassal_of = THIS
+					OR = {
+						tag = ROH
+						primary_culture = avadhi
+						primary_culture = bihari
+						primary_culture = bengali
+					}
+				}
+				annex_to = THIS
+			}
+			set_country_flag = BIH_suri_empire
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	BIH_return_to_deccan = {
+		picture = india_default_decision
+		potential = {
+			OR = {
+				tag = BIH
+				tag = HND
+			}
+			has_country_flag = BIH_suri_empire
+			NOT = { 3710 = { is_core = THIS } }
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			rank = 8
+			owns = 3710
+			owns = 3723
+			owns = 1301
+			war = no
+		}
+		effect = {
+			prestige = 20
+			badboy = 15
+			add_accepted_culture = marathi
+			IND_1296 = { add_core = THIS }
+			IND_1278 = { add_core = THIS }
+			IND_1277 = { add_core = THIS }
+			IND_1284 = { add_core = THIS }
+			IND_1301 = { add_core = THIS }
+			IND_3475 = { add_core = THIS }
+			3717 = { add_core = THIS }
+			any_country = {
+				limit = {
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+					primary_culture = marathi
+				}
+				annex_to = THIS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	AWA_end_suri_empire = {
+		picture = india_default_decision
+		potential = {
+			tag = AWA
+			NOT = { 3734 = { is_core = THIS } }
+		}
+		allow = {
+			all_core = { owned_by = THIS }
+			war = no
+		}
+		effect = {
+			prestige = 10
+			badboy = 10
+			IND_1247 = { add_core = THIS }
+			IND_1248 = { add_core = THIS }
+			3754 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.6
+				factor = 0
+			}
+		}
+	}
+	
+	AWA_best_the_marathas = {
+		picture = india_default_decision
+		potential = {
+			tag = AWA
+			NOT = { 1270 = { is_core = THIS } }
+		}
+		allow = {
+			OR = {
+				1270 = {
+					owner = {
+						truce_with = THIS
+						has_recently_lost_war = yes
+					}
+				}
+				AND = {
+					OR = {
+						civilization_progress = 0.5
+						civilized = yes
+					}
+					owns = 3734
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 10
+			badboy = 15
+			IND_1273 = { add_core = THIS }
+			IND_1270 = { add_core = THIS }
+			3794 = { add_core = THIS }
+			3793 = { add_core = THIS }
+			3792 = { add_core = THIS }
+			1264 = { add_core = THIS }
+			3772 = { add_core = THIS }
+			1268 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.4
+				factor = 0
+			}
+		}
+	}
+	
+	AWA_sultan_of_hindustan = {
+		picture = india_default_decision
+		potential = {
+			tag = AWA
+			1270 = { is_core = THIS }
+			3734 = { is_core = THIS }
+			NOT = { exists = HND }
+		}
+		allow = {
+			all_core = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = GAE }
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 25
+			badboy = 10
+			change_tag = HND
+			government = absolute_empire
+			add_accepted_culture = bihari
+			add_accepted_culture = rajwari
+			IND_3726 = { add_core = THIS }
+			IND_1272 = { add_core = THIS }
+			IND_1264 = { add_core = THIS }
+			any_country = {
+				limit = {
+					vassal_of = THIS
+					OR = {
+						tag = ROH
+						primary_culture = avadhi
+						primary_culture = bihari
+						primary_culture = rajwari
+					}
+				}
+				annex_to = THIS
+				all_core = { add_core = THIS }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.6
+				factor = 0
+			}
+		}
+	}
+	
+	HND_form = {
+		picture = india_default_decision
+		potential = {
+			OR = {
+				primary_culture = avadhi
+				primary_culture = bengali
+				primary_culture = bihari
+				primary_culture = rajwari
+			}
+			NOT = { tag = AWA }
+			NOT = { exists = HND }
+		}
+		allow = {
+			state_n_government = 1
+			1236 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			1244 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			1270 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			3791 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			3734 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			1251 = {
+				OR = {
+					owned_by = THIS
+					owner = { vassal_of = THIS }
+					owner = { in_sphere = THIS OR = { is_vassal = no vassal_of = THIS } }
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 25
+			change_tag = HND
+			random_owned = {
+				limit = {
+					owner = {
+						government = absolute_monarchy
+					}
+				}
+				owner = {
+					government = absolute_empire
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						government = prussian_constitutionalism
+					}
+				}
+				owner = {
+					government = semi_constitutional_empire
+				}
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						government = hms_government
+					}
+				}
+				owner = {
+					government = constitutional_empire
+				}
+			}
+			add_accepted_culture = avadhi
+			add_accepted_culture = bengali
+			add_accepted_culture = bihari
+			add_accepted_culture = rajwari
+			IND_1255 = { add_core = THIS }
+			IND_1251 = { add_core = THIS }
+			IND_1248 = { add_core = THIS }
+			IND_1247 = { add_core = THIS }
+			IND_1244 = { add_core = THIS }
+			IND_1246 = { add_core = THIS }
+			IND_1242 = { add_core = THIS }
+			IND_1241 = { add_core = THIS }
+			IND_1236 = { add_core = THIS }
+			IND_1239 = { add_core = THIS }
+			IND_3726 = { add_core = THIS }
+			IND_1273 = { add_core = THIS }
+			IND_1270 = { add_core = THIS }
+			IND_1272 = { add_core = THIS }
+			IND_1264 = { add_core = THIS }
+			IND_1265 = { add_core = THIS }
+			1254 = { add_core = THIS }
+			3750 = { add_core = THIS }
+			any_country = {
+				limit = {
+					vassal_of = THIS
+					OR = {
+						primary_culture = avadhi
+						primary_culture = bengali
+						primary_culture = bihari
+						primary_culture = rajwari
+					}
+				}
+				annex_to = THIS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	HND_from_sea_to_shining_sea = {
+		picture = india_default_decision
+		potential = {
+			tag = HND
+			NOT = { 1291 = { is_core = THIS } }
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			literacy = 0.3
+			all_core = { owned_by = THIS }
+			war = no
+		}
+		effect = {
+			badboy = 20
+			add_accepted_culture = panjabi
+			add_accepted_culture = bengali
+			add_accepted_culture = gujarati
+			add_accepted_culture = sindi
+			IND_1291 = { add_core = THIS }
+			IND_1288 = { add_core = THIS }
+			IND_1234 = { add_core = THIS }
+			IND_1227 = { add_core = THIS }
+			IND_1228 = { add_core = THIS }
+			IND_1251 = { add_core = THIS }
+			IND_1255 = { add_core = THIS }
+			3750 = { add_core = THIS }
+			1254 = { add_core = THIS }
+			3811 = { add_core = THIS }
+			1224 = { add_core = THIS }
+			3820 = { add_core = THIS }
+			3525 = { add_core = THIS }
+			any_country = {
+				limit = {
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+					OR = {
+						primary_culture = panjabi
+						primary_culture = gujarati
+						primary_culture = sindi
+						primary_culture = rajwari
+					}
+				}
+				annex_to = THIS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.2
+				factor = 0
+			}
+		}
+	}
+	
+	GOL_future_of_deccan = {
+		picture = golconda
+		potential = {
+			tag = GOL
+			NOT = { primary_culture = telegu }
+			NOT = { has_country_flag = GOL_maratha }
+		}
+		allow = {
+			prestige = 20
+			all_core = { owned_by = THIS }
+			war = no
+		}
+		effect = {
+			country_event = 164067
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				badboy = 0.2
+				factor = 0
+			}
+		}
+	}
+	
+	AFG_form = {
+		picture = afghan_landscape
+		potential = {
+			OR = {
+				tag = KND
+				tag = PES
+				tag = HRT
+			}
+			NOT = { exists = AFG }
+		}
+		allow = {
+			owns = 1215
+			owns = 1209
+			owns = 3815
+			OR = {
+				owns = 3812
+				civilized = yes
+			}
+			war = no
+		}
+		effect = {
+			prestige = 15
+			change_tag = AFG
+			AFG_1209 = { add_core = THIS }
+			AFG_1215 = { add_core = THIS }
+			AFG_1218 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	DRA_form = {
+		picture = tanjore_pagoda
+		potential = {
+			is_culture_group = dravidian
+			NOT = { exists = DRA }
+		}
+		allow = {
+			state_n_government = 1
+			3263 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			1319 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			3703 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			1306 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 25
+			badboy = 15
+			change_tag = DRA
+			add_accepted_culture = kannada
+			add_accepted_culture = malayalam
+			add_accepted_culture = tamil
+			add_accepted_culture = telegu
+			add_accepted_culture = dravidian_minor
+			IND_3263 = { add_core = THIS }
+			IND_1319 = { add_core = THIS }
+			IND_1313 = { add_core = THIS }
+			IND_1306 = { add_core = THIS }
+			IND_1287 = { add_core = THIS }
+			1302 = { add_core = THIS }
+			3708 = { add_core = THIS }
+			3707 = { add_core = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	TAM_third_polygar_war = {
+		picture = tanjore_pagoda
+		potential = {
+			tag = TAM
+			1311 = { owned_by = DEN }
+			civilized = no
+			NOT = { has_global_flag = third_polygar_war }
+		}
+		allow = {
+			OR = {
+				ai = no
+				AND = {
+					year = 1846
+					month = 8
+				}
+			}
+			war = no
+		}
+		effect = {
+			random_owned = {
+				limit = {
+					TNJ = { exists = yes vassal_of = DEN }
+				}
+				owner = {
+					TNJ = { country_event = { id = 164074 days = 2 } }
+				}
+			}
+			random_owned = {
+				limit = {
+					TNJ = { OR = { exists = no NOT = { vassal_of = DEN } } }
+				}
+				owner = {
+					country_event = { id = 164077 days = 2 }
+				}
+			}
+			set_global_flag = third_polygar_war
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	TAM_colombo_treaty = {
+		picture = tanjore_pagoda
+		potential = {
+			tag = TAM
+			war_with = DEN
+			DEN = { any_owned_province = { is_core = THIS } }
+		}
+		allow = {
+			all_core = {
+				OR = {
+					NOT = { owned_by = DEN }
+					AND = {
+						controlled_by = TAM
+						province_control_days = 180
+					}
+				}
+			}
+		}
+		effect = {
+			prestige = 15
+			end_war = DEN
+			DEN = {
+				any_owned = {
+					limit = {
+						continent = india
+						OR = { is_core = TAM is_core = GOL }
+					}
+					secede_province = THIS
+				}
+				country_event = 164079
+			}
+			random_owned = {
+				limit = {
+					owner = {
+						government = absolute_empire
+					}
+				}
+				owner = {
+					government = absolute_monarchy
+				}
+			}
+			random_owned = {
+				limit = {
+					TNJ = { has_country_flag = TNJ_against_DEN }
+				}
+				owner = {
+					release_vassal = TNJ
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	PNJ_exploitation_menu = {
+		picture = indian_peasants
+		potential = {
+			tag = PNJ
+			ai = no
+			NOT = { has_country_flag = PNJ_exploitation_menu_open }
+			OR = {
+				has_country_modifier = PNJ_exploitation_1
+				has_country_modifier = PNJ_exploitation_2
+				has_country_modifier = PNJ_exploitation_3
+			}
+		}
+		allow = {
+			exists = yes
+		}
+		effect = {
+			country_event = 164070
+			set_country_flag = PNJ_exploitation_menu_open
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	PNJ_ai_wars = {
+		picture = afghan_warrior
+		potential = {
+			tag = PNJ
+			ai = yes
+			has_country_flag = PNJ_alizai
+			government = absolute_empire
+		}
+		allow = {
+			war = no
+			NOT = { war_exhaustion = 10 }
+			OR = {
+				AND = {
+					LAD = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = LAD }
+				}
+				AND = {
+					LAR = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = LAR }
+				}
+				AND = {
+					PES = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = PES }
+				}
+				AND = {
+					KND = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = KND }
+				}
+				AND = {
+					MAR = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = MAR }
+				}
+				AND = {
+					SIN = {
+						exists = yes
+						is_vassal = no
+						any_owned_province = { is_core = PNJ }
+					}
+					NOT = { truce_with = SIN }
+				}
+				AND = {
+					BLC = {
+						exists = yes
+						is_vassal = no
+						all_core = {
+							OR = {
+								is_core = PNJ
+								NOT = { owned_by = BLC } 
+							}
+						}
+					}
+					NOT = { truce_with = BLC }
+				}
+			}
+		}
+		effect = {
+			country_event = 164039
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	promote_caste_equality = {
+		picture = castes
+		potential = {
+			has_country_modifier = caste_system_1
+			civilized = yes
+		}
+		allow = {
+			OR = {
+				mass_politics = 1
+				AND = {
+					revolution_n_counterrevolution = 1
+					government = democracy
+				}
+			}
+			war = no
+		}
+		effect = {
+			random_owned = {
+				limit = {
+					owner = {
+						NOT = { debt_law = bankruptcy }
+					}
+				}
+				owner = { political_reform = debtors_prisons }
+			}
+			remove_country_modifier = caste_system_1
+			add_country_modifier = { name = caste_system_2 duration = -1 }
+			any_pop = { limit = { type = serfs } militancy = -4 }
+			any_pop = { limit = { type = farmers } militancy = -2 }
+			any_pop = { limit = { type = labourers } militancy = -2 }
+			any_pop = { limit = { type = craftsmen } militancy = -2 }
+			any_pop = { limit = { type = soldiers } militancy = -1 }
+			any_pop = { limit = { type = artisans } militancy = 1 }
+			any_pop = { limit = { type = clergymen } militancy = 2 }
+			any_pop = { limit = { type = aristocrats } militancy = 4 }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

@@ -4,7 +4,8 @@ religion = sunni
 government = absolute_empire
 plurality = 0.0
 nationalvalue = nv_tradition
-literacy = 0.02
+prestige = 10
+literacy = 0.01
 non_state_culture_literacy = 0.01
 
 #Political Reforms
@@ -50,9 +51,14 @@ upper_house = {
 }
 
 foreign_weapons = yes_foreign_weapons
+foreign_artillery = yes_foreign_artillery
+monetary_reform = yes_monetary_reform
+western_shipyards = yes_western_shipyards
 
 #Technologies
+post_nelsonian_thought = 1
 flintlock_rifles = 1
+bronze_muzzle_loaded_artillery = 1
 
 #Inventions
 modern_winemaking = yes

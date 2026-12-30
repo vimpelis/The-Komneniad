@@ -1,0 +1,28 @@
+SAU = { value = -50 }
+PNJ = { value = -200 }
+BLC = { value = -100 }
+
+army = {
+	name = "Army of Larkana"
+	location = 3817
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3817
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = infantry
+		home = 3816
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 3817
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1289
+	}
+}

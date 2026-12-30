@@ -1,0 +1,29 @@
+ADU = { value = -51 }
+SHO = { value = -200 }
+
+army = {
+    name = "Army of Sofala"
+    location = 2067
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 2067
+    }
+    regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = infantry
+        home = 2067
+    }
+	
+	regiment = {
+        name = "2nd Irregular Infantry Regiment"
+        type = infantry
+        home = 2054
+    }
+	
+	regiment = {
+        name = "3rd Irregular Infantry Regiment"
+        type = infantry
+        home = 2018
+    }
+}

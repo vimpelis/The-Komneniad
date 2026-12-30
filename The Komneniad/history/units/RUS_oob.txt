@@ -21,7 +21,7 @@ SWE = {
     level = 1
     influence_value = 0
 }
-BYZ = {
+RHO = {
     value = -200
 }
 CIR = {
@@ -56,11 +56,6 @@ ARM = {
     value = 150
     level = 5
     influence_value = 25
-}
-IRY = {
-    value = -200
-    level = 0
-    influence_value = 0
 }
 URI = {
     value = 100

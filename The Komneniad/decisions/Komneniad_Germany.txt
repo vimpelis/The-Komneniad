@@ -268,35 +268,6 @@ political_decisions = {
 		}
 	}
 	
-	GER_the_western_reaches = {
-		picture = GER_lorraine
-		potential = {
-			tag = GER
-			NOT = {
-				397 = { is_core = GER }
-				3409 = { is_core = GER }
-			}
-		}
-		allow = {
-			revolution_n_counterrevolution = 1
-			all_core = { owned_by = THIS }
-			war = no
-		}
-		effect = {
-			prestige = 10
-			badboy = 3
-			397 = { add_core = GER }
-			3409 = { add_core = GER }
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.8
-            }
-		}
-	}
-	
 	GER_autonomy_venice = {
 		picture = GER_veneto
 		potential = {

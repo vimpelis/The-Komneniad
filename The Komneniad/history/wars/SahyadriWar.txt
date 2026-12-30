@@ -1,0 +1,29 @@
+name = "Sahyadri War"
+
+1835.9.22 = {
+	add_attacker = BRB
+	add_defender = SAU
+	add_defender = KOL
+	add_defender = SIN
+	add_defender = KUT
+	war_goal = {
+		casus_belli = cut_down_to_size_no_add_wargoal
+		actor = BRB
+		receiver = SAU
+	}
+	war_goal = {
+		casus_belli = acquire_core_state
+		state_province_id = 3475
+		country = KOL
+		actor = KOL
+		receiver = BRB
+	}
+}
+
+1837.1.1 = {
+	rem_attacker = BRB
+	rem_defender = SAU
+	rem_defender = KOL
+	rem_defender = SIN
+	rem_defender = KUT
+}

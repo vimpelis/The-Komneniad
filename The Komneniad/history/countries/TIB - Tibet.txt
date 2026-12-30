@@ -55,5 +55,11 @@ upper_house = {
 consciousness = 0
 nonstate_consciousness = 0
 
-#Inventions
+#Reforms
+foreign_weapons = yes_foreign_weapons
+
+#Technologies
+flintlock_rifles = 1
 modern_winemaking = yes
+
+oob = "TIB_oob.txt"

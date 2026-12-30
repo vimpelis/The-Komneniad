@@ -1,52 +1,85 @@
+leader = {
+	name = "Karel Bernhard van Saksen-Weimar-Eisenach"
+	picture = european_general_4
+	type = land
+	date = 1836.1.1
+	background = attack_2.1
+	personality = defence_3.1
+}
+leader = {
+	name = "Hendrik George de Perponcher Sedlnitsky"
+	picture = european_general_6
+	type = land
+	date = 1836.1.1
+	background = no_personality
+	personality = defence_1.1
+}
+leader = {
+	name = "Carel Hendrik Ver Huell"
+	picture = european_general_6
+	type = land
+	date = 1836.1.1
+	background = attack_3.1
+	personality = defence_1.1
+}
+leader = {
+	name = "Carel Hendrik Ver Huell"
+	picture = european_general_6
+	type = land
+	date = 1836.1.1
+	background = attack_3.1
+	personality = no_personality
+}
+
 NAS = {
-    value = 125
-    level = 5
-    influence_value = 25
+	value = 125
+	level = 5
+	influence_value = 25
 }
 FRI = {
-    value = 200
-    level = 5
-    influence_value = 75
+	value = 200
+	level = 5
+	influence_value = 75
 }
 WES = {
-    value = 150
-    level = 5
-    influence_value = 50
+	value = 150
+	level = 5
+	influence_value = 50
 }
 LOR = {
-    value = 125
-    level = 5
-    influence_value = 10
+	value = 125
+	level = 5
+	influence_value = 10
 }
 ALS = {
-    value = 50
-    level = 3
-    influence_value = 25
+	value = 50
+	level = 3
+	influence_value = 25
 }
 NSB = {
-    value = 100
-    level = 4
-    influence_value = 25
+	value = 100
+	level = 4
+	influence_value = 25
 }
 LIP = {
-    value = -25
-    level = 2
-    influence_value = 25
+	value = -25
+	level = 2
+	influence_value = 25
 }
 WLD = {
-    value = -25
-    level = 2
-    influence_value = 25
+	value = -25
+	level = 2
+	influence_value = 25
 }
 BRA = {
-    value = 35
-    level = 3
-    influence_value = 10
+	value = 35
+	level = 3
+	influence_value = 10
 }
 HES = {
-    value = 50
-    level = 3
-    influence_value = 25
+	value = 50
+	level = 3
+	influence_value = 25
 }
 DEN = { value = 75 }
 DAN = { value = 75 }
@@ -62,435 +95,515 @@ THU = { value = -10 }
 SAX = { value = 25 }
 ALM = { value = 25 }
 ANH = { value = 10 }
-ZPD = { value = 100 }
+SLV = { value = 100 }
 ARE = {
-    value = 150
+	value = 150
 	level = 4
-    influence_value = 25
+	influence_value = 25
 }
 ADU = { value = -100 }
+SAF = { value = 100 }
 
 army = {
-    name = "1st Army"
-    location = 400
+	name = "1st Army"
+	location = 400
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 400
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 400
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 400
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 405
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 405
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 399
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 399
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 400
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 399
-    }
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 405
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 393
-    }
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 405
+	}
 	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 393
-    }
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 399
+	}
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 394
-    }
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 399
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 399
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 393
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 393
+	}
+	regiment = {
+		name = "1st Engineer Regiment"
+		type = engineer
+		home = 394
+	}
 }
 
 army = {
-    name = "2nd Army"
-    location = 390
+	name = "2nd Army"
+	location = 390
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 394
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 388
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 394
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 388
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 389
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 389
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 389
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 388
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 387
-    }
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 388
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 387
-    }
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 389
+	}
 	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 390
-    }
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 389
+	}
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 390
-    }
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 389
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 387
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 387
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 390
+	}
+	regiment = {
+		name = "1st Engineer Regiment"
+		type = engineer
+		home = 390
+	}
 }
 
 army = {
-    name = "3rd Army"
-    location = 375
+	name = "3rd Army"
+	location = 375
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 390
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 390
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 390
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 378
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 378
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 391
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 391
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 390
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 380
-    }
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 378
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 376
-    }
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 378
+	}
 	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 375
-    }
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 391
+	}
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 375
-    }
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 391
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 380
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 376
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 375
+	}
+	regiment = {
+		name = "1st Engineer Regiment"
+		type = engineer
+		home = 375
+	}
 }
 
 army = {
-    name = "4th Army"
-    location = 575
+	name = "4th Army"
+	location = 575
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 375
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 379
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 375
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 381
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 377
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 577
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 577
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 379
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 575
-    }
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 381
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 575
-    }
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 377
+	}
 	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 578
-    }
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 577
+	}
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 2561
-    }
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 577
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 575
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 575
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 578
+	}
+	regiment = {
+		name = "1st Engineer Regiment"
+		type = engineer
+		home = 2561
+	}
 }
 
 army = {
-    name = "5th Army"
-    location = 395
+	name = "5th Army"
+	location = 3475
+	leader = {
+		name = "Carel Sirardus Willem van Hogendorp"
+		picture = european_general_35
+		type = land
+		date = 1836.1.1
+		background = attack_2.1
+		personality = defence_1.1
+	}
 	regiment = {
-        name = "1st Infantry Regiment"
-        type = infantry
-        home = 392
-    }
-    regiment = {
-        name = "2nd Infantry Regiment"
-        type = infantry
-        home = 392
-    }
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3475
+	}
 	regiment = {
-        name = "3rd Infantry Regiment"
-        type = infantry
-        home = 395
-    }
-    regiment = {
-        name = "4th Infantry Regiment"
-        type = infantry
-        home = 395
-    }
-    regiment = {
-        name = "1st Cavalry Regiment"
-        type = hussar
-        home = 396
-    }
-    regiment = {
-        name = "1st Artillery Regiment"
-        type = artillery
-        home = 398
-    }
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1297
+	}
 	regiment = {
-        name = "2nd Artillery Regiment"
-        type = artillery
-        home = 397
-    }
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 1303
+	}
 	regiment = {
-        name = "3rd Artillery Regiment"
-        type = artillery
-        home = 572
-    }
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 302
+	}
 	regiment = {
-        name = "4th Artillery Regiment"
-        type = artillery
-        home = 576
-    }
+		name = "5th Infantry Regiment"
+		type = infantry
+		home = 302
+	}
 	regiment = {
-        name = "1st Engineer Regiment"
-        type = engineer
-        home = 578
-    }
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 301
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 376
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 576
+	}
+	regiment = {
+		name = "3rd Artillery Regiment"
+		type = artillery
+		home = 572
+	}
+	regiment = {
+		name = "4th Artillery Regiment"
+		type = artillery
+		home = 401
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 1291
+	leader = {
+		name = "Johan Kolff"
+		picture = european_general_34
+		type = land
+		date = 1836.1.1
+		background = attack_1.1
+		personality = defence_3.1
+	}
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 392
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 392
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 395
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = hussar
+		home = 396
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 398
+	}
+	regiment = {
+		name = "2nd Artillery Regiment"
+		type = artillery
+		home = 397
+	}
+}
+
+
+navy = {
+	name = "1st Fleet"
+	location = 400
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+	ship = {
+		name = "Man'o'war"
+		type = manowar
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
 }
 
 navy = {
-    name = "1st Fleet"
-    location = 400
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
-    ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+	name = "2nd Fleet"
+	location = 375
 	ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Man'o'war"
-        type = manowar
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
-	ship = {
-		name = "Frigate"
-        type = frigate
-    }
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
 }
 
 navy = {
-    name = "2nd Fleet"
-    location = 375
+	name = "3rd Fleet"
+	location = 2790
+	leader = {
+		name = "Arnold Adriaan Buyskes"
+		picture = european_admiral_3
+		date = 1836.1.1
+		type = sea
+		personality = no_personality
+		background = attack_2.1
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
+		name = "Man'o'war"
+		type = manowar
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
+		name = "Man'o'war"
+		type = manowar
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
+		name = "Frigate"
+		type = frigate
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
+		name = "Frigate"
+		type = frigate
+	}
 	ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
-    ship = {
-        name = "Transport Flotilla"
-        type = clipper_transport
-    }
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+}
+
+navy = {
+	name = "4th Fleet"
+	location = 1291
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "Transport Flotilla"
+		type = clipper_transport
+	}
+}
+
+navy = {
+	name = "5th Fleet"
+	location = 2091
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
+	ship = {
+		name = "Frigate"
+		type = frigate
+	}
 }

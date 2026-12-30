@@ -1741,15 +1741,13 @@ country_event = {
             limit = {
                 OR = {
                     is_core = KAZ
-                    is_core = BUK
+                    is_core = MGT
                     is_core = FER
-                    is_core = KHI
                 }
                 owner = {
                     civilized = no
                     OR = {
-                        tag = BUK
-                        tag = KHI
+                        tag = MGT
                         tag = FER
                         tag = KAZ
                     }

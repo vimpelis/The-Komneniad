@@ -1,0 +1,25 @@
+SAU = { value = 100 }
+BRB = { value = -200 }
+LAR = { value = -50 }
+BLC = { value = -50 }
+KUT = { value = 100 }
+
+army = {
+	name = "Army of Sindh"
+	location = 1288
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1288
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1288
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 1290
+	}
+}

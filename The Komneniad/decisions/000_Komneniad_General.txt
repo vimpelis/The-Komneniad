@@ -287,7 +287,6 @@ political_decisions = {
             }
             prestige = -15
             badboy = 2
-            plurality = -5
             treasury = -25000
         }
         ai_will_do = {
@@ -477,7 +476,6 @@ political_decisions = {
         }
 
         effect = {
-            plurality = -10
             prestige = -5
             country_event = 11001
             add_country_modifier = { name = national_confusion duration = 1095 }
@@ -523,7 +521,6 @@ political_decisions = {
         }
 
         allow = {
-            plurality = 8
             literacy = 0.3
             NOT = { has_country_modifier = government_propaganda }
             NOT = { has_country_modifier = war_propaganda }
@@ -568,7 +565,6 @@ political_decisions = {
         }
 
         effect = {
-            plurality = -8
             random_owned = {
                 limit = {
                     owner = {
@@ -753,8 +749,8 @@ political_decisions = {
 			}
             NOT = { has_global_flag = no_incorp }
 			OR = {
-				NOT = { tag = ZPD }
-				has_country_flag = ZPD_great_national_reform
+				NOT = { tag = SLV }
+				has_country_flag = SLV_great_national_reform
 			}
         }
         allow = {
@@ -1134,7 +1130,6 @@ political_decisions = {
             any_pop = {
 				militancy = 4
             }
-			plurality = -5
         }
 
     }
@@ -2406,20 +2401,8 @@ political_decisions = {
                 owner = { add_accepted_culture = aborigine }
             }
             random_owned = {
-                limit = { is_core = THIS any_pop = { has_pop_culture = maori } NOT = { owner = { accepted_culture = maori } } }
-                owner = { add_accepted_culture = maori }
-            }
-            random_owned = {
                 limit = { is_core = THIS any_pop = { has_pop_culture = polynesian } NOT = { owner = { accepted_culture = polynesian } } }
                 owner = { add_accepted_culture = polynesian }
-            }
-            random_owned = {
-                limit = { is_core = THIS any_pop = { has_pop_culture = melanesian } NOT = { owner = { accepted_culture = melanesian } } }
-                owner = { add_accepted_culture = melanesian }
-            }
-            random_owned = {
-                limit = { is_core = THIS any_pop = { has_pop_culture = micronesian } NOT = { owner = { accepted_culture = micronesian } } }
-                owner = { add_accepted_culture = micronesian }
             }
         }
         ai_will_do = {

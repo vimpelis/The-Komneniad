@@ -1,22 +1,145 @@
+PNJ = { value = -100 }
+DEL = { value = 200 }
+ROH = { value = 200 }
+SAU = { value = -100 }
+GWA = { value = -200 }
+NAG = { value = -200 }
+BUN = { value = -50 }
+BIH = { value = -150 truce_until = 1838.1.1 }
+TIR = { value = -50 }
+GAE = { value = -25 }
+
 army = {
-    name = "Army of the Nawab of Awadh"
-    location = 1242
-    regiment = {
-        name = "1. Garhwali Infantry"
-        type = irregular
-        home = 1242
-    }
+	name = "Army of the Shah of Awadh"
+	location = 1244
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 1244
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 1244
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 3760
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 3760
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 1246
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3759
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 3759
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3759
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 3758
+	}
+}
 
-    regiment = {
-        name = "2. Garhwali Infantry"
-        type = irregular
-        home = 1242
-    }
+army = {
+	name = "2nd Army"
+	location = 3765
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3758
+	}
+	regiment = {
+		name = "2nd Infantry Regiment"
+		type = infantry
+		home = 3757
+	}
+	regiment = {
+		name = "3rd Infantry Regiment"
+		type = infantry
+		home = 3757
+	}
+	regiment = {
+		name = "4th Infantry Regiment"
+		type = infantry
+		home = 3762
+	}
+	regiment = {
+		name = "1st Cavalry Regiment"
+		type = cavalry
+		home = 3761
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3763
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 3756
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 3756
+	}
+	regiment = {
+		name = "1st Artillery Regiment"
+		type = artillery
+		home = 1243
+	}
+}
 
-    regiment = {
-        name = "3. Garhwali Infantry"
-        type = irregular
-        home = 1244
-    }
-
+army = {
+	name = "3rd Army"
+	location = 3769
+	regiment = {
+		name = "1st Infantry Regiment"
+		type = infantry
+		home = 3803
+	}
+	regiment = {
+		name = "1st Irregular Infantry Regiment"
+		type = irregular
+		home = 3803
+	}
+	regiment = {
+		name = "2nd Irregular Infantry Regiment"
+		type = irregular
+		home = 3769
+	}
+	regiment = {
+		name = "2nd Cavalry Regiment"
+		type = cavalry
+		home = 3769
+	}
+	regiment = {
+		name = "3rd Cavalry Regiment"
+		type = cavalry
+		home = 1240
+	}
+	regiment = {
+		name = "4th Cavalry Regiment"
+		type = cavalry
+		home = 1241
+	}
 }

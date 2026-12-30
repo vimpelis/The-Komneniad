@@ -3330,6 +3330,48 @@
         size = 3665
     }
 }
+3469 = {
+    aristocrats = {
+        culture = north_german
+        religion = protestant
+        size = 625
+    }
+    clergymen = {
+        culture = north_german
+        religion = protestant
+        size = 175
+    }
+    artisans = {
+        culture = north_german
+        religion = protestant
+        size = 1250
+    }
+    farmers = {
+        culture = north_german
+        religion = protestant
+        size = 23950
+    }
+    soldiers = {
+        culture = north_german
+        religion = protestant
+        size = 1010
+    }
+    clergymen = {
+        culture = polish
+        religion = catholic
+        size = 10
+    }
+    artisans = {
+        culture = polish
+        religion = catholic
+        size = 35
+    }
+    farmers = {
+        culture = polish
+        religion = catholic
+        size = 1625
+    }
+}
 #Elbing (148000/37000 POPS)
 3328 = {
     aristocrats = {

@@ -581,25 +581,25 @@
     clergymen = {
         culture = north_italian
         religion = catholic
-        size = 1075
+        size = 1175
     }
 
     artisans = {
         culture = north_italian
         religion = catholic
-        size = 5400
+        size = 5900
     }
 
     soldiers = {
         culture = north_italian
         religion = catholic
-        size = 1150
+        size = 1450
     }
 
     farmers = {
         culture = north_italian
         religion = catholic
-        size = 76775
+        size = 106775
     }
 }
 #Brescia (708000/177000 POPS)
@@ -3744,31 +3744,5 @@
         culture = south_german
         religion = catholic
         size = 1000
-    }
-}
-#Sondrio - former Amga (6000/1500 POPS)
-2669 = {
-    clergymen = {
-        culture = north_italian
-        religion = catholic
-        size = 100
-    }
-
-    artisans = {
-        culture = north_italian
-        religion = catholic
-        size = 500
-    }
-
-    soldiers = {
-        culture = north_italian
-        religion = catholic
-        size = 300
-    }
-
-    farmers = {
-        culture = north_italian
-        religion = catholic
-        size = 30000
     }
 }

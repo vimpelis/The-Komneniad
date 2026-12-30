@@ -1,136 +1,314 @@
 political_decisions = {
-	ARA_annex_najran = {
-		picture = gtfo
+	form_ARA = {
+		picture = form_arab_union
 		potential = {
-			tag = ARA
-			government = absolute_empire
-			has_country_flag = ARA_conquered_arabia
-			NOT = { has_country_flag = ARA_annex_najran }
+			OR = {
+				primary_culture = misri
+				primary_culture = bedouin
+				primary_culture = mashriqi
+			}
+			NOT = { tag = LEV }
+			NOT = { government = theocracy }
+			NOT = { has_country_flag = ARA_fullcores }
 		}
 		allow = {
 			war = no
-			all_core = { OR = { owned_by = THIS empty = yes } }
+			nationalism_n_imperialism = 1
+			1151 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			917 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			1751 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			926 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			OR = {
+				tag = ARA
+				NOT = { exists = ARA }
+				ARA = { vassal_of = THIS }
+				ARA = { in_sphere = THIS }
+			}
 		}
 		effect = {
-			badboy = 3
-			random_country = {
+			prestige = 25
+			any_country = {
 				limit = {
-					tag = NAJ
-					vassal_of = THIS
+					OR = {
+						primary_culture = misri
+						primary_culture = bedouin
+						primary_culture = mashriqi
+					}
+					OR = {
+						in_sphere = THIS
+						vassal_of = THIS
+					}
 				}
-				annex_to = ARA
+				annex_to = THIS
 			}
-			1161 = { add_core = ARA }
-			1180 = { add_core = ARA }
-			1145 = { add_core = ARA }
-			set_country_flag = ARA_annex_najran
+			change_tag = ARA
+			add_accepted_culture = misri
+			add_accepted_culture = mashriqi
+			add_accepted_culture = bedouin
+			add_accepted_culture = maghrebi
+			HDJ_1151 = { add_core = THIS }
+			NEJ_1160 = { add_core = THIS }
+			NEJ_1164 = { add_core = THIS }
+			ABU_1162 = { add_core = THIS }
+			OMA_1166 = { add_core = THIS }
+			YEM_1412 = { add_core = THIS }
+			YEM_1178 = { add_core = THIS }
+			TUR_935 = { add_core = THIS }
+			TUR_931 = { add_core = THIS }
+			EGY_921 = { add_core = THIS }
+			EGY_903 = { add_core = THIS }
+			EGY_897 = { add_core = THIS }
+			TUR_3300 = { add_core = THIS }
+			EGY_1755 = { add_core = THIS }
+			EGY_1745 = { add_core = THIS }
+			EGY_1751 = { add_core = THIS }
+			TRI_1735 = { add_core = THIS }
+			EGY_1758 = { add_core = THIS }
+			EGY_1762 = { add_core = THIS }
+			EGY_1771 = { add_core = THIS }
+			EGY_1156 = { add_core = THIS }
+			3537 = { add_core = THIS }
+			901 = { remove_core = THIS }
+			set_country_flag = ARA_fullcores
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ARA_annex_maghreb = {
+		picture = form_maghreb
+		potential = {
+			tag = ARA
+			NOT = { has_country_flag = ARA_annex_maghreb }
+		}
+		allow = {
+			1709 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			1700 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			1690 = {
+				OR = {
+					owned_by = THIS
+					owner = { in_sphere = THIS }
+					owner = { vassal_of = THIS }
+				}
+			}
+			war = no
+		}
+		effect = {
+			prestige = 15
+			badboy = 10
+			add_accepted_culture = berber
+			FRA_1700 = { add_core = ARA }
+			ALD_1713 = { add_core = ARA }
+			ALD_1718 = { add_core = ARA }
+			TUN_1726 = { add_core = ARA }
+			TRI_1731 = { add_core = ARA }
+			MOR_1694 = { add_core = ARA }
+			MOR_1693 = { add_core = ARA }
+			MOR_1686 = { add_core = ARA }
+			MOR_1688 = { add_core = ARA }
+			ALD_1704 = { add_core = ARA }
+			any_country = {
+				limit = {
+					OR = {
+						primary_culture = maghrebi
+						primary_culture = berber
+					}
+					OR = {
+						in_sphere = THIS
+						vassal_of = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			set_country_flag = ARA_annex_maghreb
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.2
+			}
+		}
+	}
+	
+	TRI_return_to_tripoli = {
+		picture = map_tripoli
+		potential = {
+			tag = TRI
+			government = absolute_monarchy
+			NOT = { has_country_flag = TRI_return_to_tripoli }
+		}
+		allow = {
+			war = no
+			owns = 1731
+			is_vassal = no
+		}
+		effect = {
+			prestige = 10
+			capital = 1731
+			research_points = 10000
+			economic_reform = yes_admin_reform
+			set_country_flag = hidden_tooltip
+				random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+					owner = {
+						government = absolute_empire
+					}
+				}
+			clr_country_flag = hidden_tooltip
+			rename_muradid_tt = {}
+			set_country_flag = TRI_return_to_tripoli
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	NEJ_wahhabi_ghazwa = {
+		picture = wahhabism
+		potential = {
+			tag = NEJ
+			government = absolute_empire
+			has_country_flag = NEJ_conquered_arabia
+			NOT = { has_country_flag = NEJ_wahhabi_ghazwa }
+		}
+		allow = {
+			all_core = { OR = { owned_by = THIS empty = yes } }
+			war = no
+		}
+		effect = {
+			prestige = 10
+			badboy = 15
+			NEJ_gain_ghazwa_cb_tt = {}
+			set_country_flag = NEJ_wahhabi_ghazwa
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
-	ARA_invade_oman = {
-		picture = gtfo
+	NEJ_proclaim_caliphate = {
+		picture = jihad1
 		potential = {
-			tag = ARA
+			tag = NEJ
 			government = absolute_empire
-			has_country_flag = ARA_annex_najran
-			NOT = { has_country_flag = ARA_invade_oman }
+			has_country_flag = NEJ_wahhabi_ghazwa
 		}
 		allow = {
+			owns = 1151
+			owns = 926
+			#no independent arab countries
+			NOT = {
+				any_neighbor_country = {
+					capital_scope = { continent = oceania } #near east
+					OR = {
+						primary_culture = bedouin
+						primary_culture = mashriqi
+					}
+					exists = yes
+					NOT = { vassal_of = THIS }
+				}
+			}
 			war = no
-			all_core = { OR = { owned_by = THIS empty = yes } }
-		}
-		effect = {
-			badboy = 15
-			war = {
-				target = MUS
-				attacker_goal = {
-					casus_belli = conquest_any
-				}
-				defender_goal = {
-					casus_belli = status_quo
-				}
-				call_ally = yes
-			}
-			set_country_flag = ARA_invade_oman
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.4
-            }
-		}
-	}
-	
-	ARA_unification_call = {
-		picture = gtfo
-		potential = {
-			tag = ARA
-			government = absolute_empire
-			has_country_flag = ARA_annex_najran
-			has_country_flag = ARA_kill_oman
-			NOT = { has_country_flag = ARA_unification_call }
-		}
-		allow = {
-			MUS = { exists = no }
-			owns = 1166
-		}
-		effect = {
-			MUS = { all_core = { add_core = THIS } }
-			YEM = { all_core = { add_core = THIS } }
-			QAT = { all_core = { add_core = THIS } }
-			IRQ = { all_core = { add_core = THIS } }
-			SYR = { all_core = { add_core = THIS } }
-			JOR = { all_core = { add_core = THIS } }
-			PLS = { all_core = { add_core = THIS } }
-			LBN = { all_core = { add_core = THIS } }
-			3537 = { add_core = THIS }
-			badboy = 20
-			set_country_flag = ARA_unification_call
-		}
-		ai_will_do = {
-			factor = 1
-			modifier = {
-                factor = 0
-                badboy = 0.2
-            }
-		}
-	}
-	
-	ARA_proclaim_caliphate = {
-		picture = gtfo
-		potential = {
-			tag = ARA
-			government = absolute_empire
-			has_country_flag = ARA_unification_call
-		}
-		allow = {
-			all_core = {
-				OR = {
-					owned_by = THIS
-					owned_by = BYZ
-				}
-			}
 		}
 		effect = {
 			prestige = 20
-			EGY = { all_core = { add_core = THIS } }
 			add_accepted_culture = misri
 			add_accepted_culture = maghrebi
 			government = theocracy
+			change_tag = ARA
+			HDJ_1151 = { add_core = THIS }
+			NEJ_1160 = { add_core = THIS }
+			NEJ_1164 = { add_core = THIS }
+			ABU_1162 = { add_core = THIS }
+			OMA_1166 = { add_core = THIS }
+			YEM_1412 = { add_core = THIS }
+			YEM_1178 = { add_core = THIS }
+			TUR_935 = { add_core = THIS }
+			TUR_931 = { add_core = THIS }
+			EGY_921 = { add_core = THIS }
+			EGY_903 = { add_core = THIS }
+			EGY_897 = { add_core = THIS }
+			TUR_3300 = { add_core = THIS }
+			TUR_923 = { add_core = THIS }
+			EGY_1755 = { add_core = THIS }
+			EGY_1745 = { add_core = THIS }
+			EGY_1751 = { add_core = THIS }
+			TRI_1735 = { add_core = THIS }
+			EGY_1758 = { add_core = THIS }
+			EGY_1762 = { add_core = THIS }
+			EGY_1771 = { add_core = THIS }
+			EGY_1156 = { add_core = THIS }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	ARA_eternal_jihad = {
+		picture = jihad2
+		potential = {
+			tag = ARA
+			government = theocracy
+			NOT = { has_country_flag = ARA_eternal_jihad }
+		}
+		allow = {
+			OR = {
+				rank = 12
+				military_score = 150
+			}
+			all_core = { OR = { owned_by = THIS empty = yes } }
+			war = no
+		}
+		effect = {
+			ARA_eternal_jihad_warning = {}
+			badboy = 999
+			add_country_modifier = { name = permanent_jihad duration = -1 }
+			set_country_flag = ARA_eternal_jihad
 		}
 		ai_will_do = { factor = 1 }
 	}
 	
 	HDJ_call_NAJ = {
-		picture = gtfo
+		picture = map_arabia_color
 		potential = {
 			tag = HDJ
-			war_with = ARA
+			war_with = NEJ
 			is_vassal = no
 			NOT = { has_country_flag = HDJ_call_NAJ }
-			NOT = { has_global_flag = ARA_dead }
+			NOT = { has_global_flag = NEJ_dead }
 		}
 		allow = {
 			OR = {
@@ -149,7 +327,7 @@ political_decisions = {
 	}
 	
 	YEM_eat_najran = {
-		picture = gtfo
+		picture = yemen_map
 		potential = {
 			tag = YEM
 			NOT = { has_country_flag = YEM_eat_najran }
@@ -167,7 +345,7 @@ political_decisions = {
 	}
 	
 	NAJ_become_yemen = {
-		picture = gtfo
+		picture = yemen_map
 		potential = {
 			tag = NAJ
 			has_country_flag = NAJ_yemen_available
@@ -186,7 +364,7 @@ political_decisions = {
 	}
 	
 	NAJ_tagswitch_yemen = {
-		picture = gtfo
+		picture = yemen_map
 		potential = {
 			tag = NAJ
 			has_country_flag = NAJ_become_yemen
@@ -215,7 +393,7 @@ political_decisions = {
 	}
 	
 	YEM_southern_yemen = {
-		picture = gtfo
+		picture = yemen_map
 		potential = {
 			OR = {
 				tag = YEM
@@ -243,7 +421,7 @@ political_decisions = {
 	}
 	
 	YEM_asir = {
-		picture = gtfo
+		picture = yemen_map
 		potential = {
 			tag = YEM
 			has_country_flag = YEM_eat_najran
@@ -261,6 +439,102 @@ political_decisions = {
 			badboy = 2
 			1155 = { add_core = THIS }
 			set_country_flag = YEM_asir
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	NEJ_bedouin_leadership = {
+		picture = map_arabia_color
+		potential = {
+			OR = {
+				tag = NEJ
+				tag = HAL
+			}
+			has_global_flag = NEJ_dead
+			NOT = { has_country_flag = NEJ_bedouin_leadership }
+		}
+		allow = {
+			war = no
+			OR = {
+				AND = {
+					owns = 1157
+					owns = 1160
+				}
+				year = 1852
+			}
+		}
+		effect = {
+			badboy = 10
+			NEJ = { all_core = { add_core = THIS } }
+			HAL = { all_core = { add_core = THIS } }
+			set_country_flag = NEJ_bedouin_leadership
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	NEJ_claim_central_arabia = {
+		picture = map_arabia_color
+		potential = {
+			OR = {
+				tag = NEJ
+				tag = HAL
+				tag = HDJ
+			}
+			OR = {
+				has_country_flag = NEJ_bedouin_leadership
+				tag = HDJ
+			}
+			is_vassal = no
+			NOT = { has_country_flag = NEJ_claim_central_arabia }
+		}
+		allow = {
+			war = no
+			OR = {
+				civilization_progress = 0.5
+				AND = {
+					civilized = yes
+					rank = 24
+				}
+			}
+		}
+		effect = {
+			badboy = 12
+			NEJ = { all_core = { add_core = THIS } }
+			HAL = { all_core = { add_core = THIS } }
+			HDJ = { all_core = { add_core = THIS } }
+			set_country_flag = NEJ_claim_central_arabia
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	NEJ_unite_arabia = {
+		picture = map_arabia_color
+		potential = {
+			OR = {
+				tag = NEJ
+				tag = HAL
+				tag = HDJ
+			}
+			has_country_flag = NEJ_claim_central_arabia
+			is_vassal = no
+			NOT = { exists = ARA }
+		}
+		allow = {
+			war = no
+			owns = 1151
+			owns = 1157
+			owns = 1160
+			NOT = { exists = NEJ }
+			NOT = { exists = HAL }
+			NOT = { exists = HDJ }
+		}
+		effect = {
+			prestige = 10
+			change_tag = ARA
+			NEJ = { all_core = { add_core = THIS } }
+			HAL = { all_core = { add_core = THIS } }
+			HDJ = { all_core = { add_core = THIS } }
+			all_core = { remove_core = NEJ remove_core = HAL remove_core = HDJ }
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -423,7 +697,7 @@ political_decisions = {
 			OR = {
 				nationalism_n_imperialism = 1
 				AND = {
-					exists = ARU
+					exists = ARA
 					state_n_government = 1
 				}
 			}
@@ -438,7 +712,7 @@ political_decisions = {
 			set_country_flag = hidden_tooltip
 			MUS = { all_core = { remove_core = MUS } }
 			DHO = { all_core = { remove_core = DHO } }
-			all_core = { remove_core = ARU }
+			all_core = { remove_core = ARA }
 				random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
 					owner = {
 						1162 = {
@@ -710,7 +984,7 @@ political_decisions = {
 				annex_to = THIS
 				all_core = { add_core = THIS }
 			}
-			all_core = { remove_core = MUS remove_core = HAD remove_core = ARU remove_core = QAT remove_core = HAJ }
+			all_core = { remove_core = MUS remove_core = HAD remove_core = ARA remove_core = QAT remove_core = HAJ }
 			set_country_flag = culture_conversion
 		}
 		ai_will_do = { factor = 1 }
@@ -732,124 +1006,6 @@ political_decisions = {
 				duration = 7300
 			}
 			set_country_flag = OMA_enforce_sayhadi_education
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	ARA_bedouin_leadership = {
-		picture = gtfo
-		potential = {
-			OR = {
-				tag = NEJ
-				tag = HAL
-			}
-			NOT = { has_country_flag = ARA_bedouin_leadership }
-		}
-		allow = {
-			war = no
-			OR = {
-				AND = {
-					owns = 1157
-					owns = 1160
-				}
-				year = 1852
-			}
-		}
-		effect = {
-			badboy = 10
-			NEJ = { all_core = { add_core = THIS } }
-			HAL = { all_core = { add_core = THIS } }
-			set_country_flag = ARA_bedouin_leadership
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	ARA_claim_central_arabia = {
-		picture = gtfo
-		potential = {
-			OR = {
-				tag = NEJ
-				tag = HAL
-				tag = HDJ
-			}
-			OR = {
-				has_country_flag = ARA_bedouin_leadership
-				tag = HDJ
-			}
-			is_vassal = no
-			NOT = { has_country_flag = ARA_claim_central_arabia }
-		}
-		allow = {
-			war = no
-			OR = {
-				civilization_progress = 0.5
-				AND = {
-					civilized = yes
-					rank = 24
-				}
-			}
-		}
-		effect = {
-			badboy = 12
-			NEJ = { all_core = { add_core = THIS } }
-			HAL = { all_core = { add_core = THIS } }
-			HDJ = { all_core = { add_core = THIS } }
-			set_country_flag = ARA_claim_central_arabia
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	ARA_unite_arabia = {
-		picture = gtfo
-		potential = {
-			OR = {
-				tag = NEJ
-				tag = HAL
-				tag = HDJ
-			}
-			has_country_flag = ARA_claim_central_arabia
-			is_vassal = no
-			NOT = { exists = ARA }
-		}
-		allow = {
-			war = no
-			owns = 1151
-			owns = 1157
-			owns = 1160
-			NOT = { exists = NEJ }
-			NOT = { exists = HAL }
-			NOT = { exists = HDJ }
-		}
-		effect = {
-			prestige = 10
-			change_tag = ARA
-			NEJ = { all_core = { add_core = THIS } }
-			HAL = { all_core = { add_core = THIS } }
-			HDJ = { all_core = { add_core = THIS } }
-			all_core = { remove_core = NEJ remove_core = HAL remove_core = HDJ }
-		}
-		ai_will_do = { factor = 1 }
-	}
-	
-	ARA_ai_dec_NAJ = {
-		picture = gtfo
-		potential = {
-			tag = ARA
-			ai = yes
-			has_country_flag = ARA_annex_najran
-			NAJ = { exists = yes }
-			NOT = { truce_with = NAJ }
-			1161 = { is_core = ARA }
-		}
-		allow = {
-			war = no
-		}
-		effect = {
-			war = {
-				target = NAJ
-				attacker_goal = { casus_belli = annex_core_country }
-				call_ally = yes
-			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -883,6 +1039,40 @@ political_decisions = {
 			DHO = { create_alliance = THIS }
 			set_global_flag = DHO_claimed
 			set_country_flag = DHO_supporter
+		}
+		ai_will_do = { factor = 1 }
+	}
+	
+	become_zanzibar = {
+		picture = zanzibar_protectorate
+		potential = {
+			tag = MUS
+			NOT = {
+				exists = ZAN
+			}
+			owns = 2048
+			NOT = { owns = 1166 }
+		}
+
+		allow = {
+			war = no
+			NOT = { owns = 1166 }
+		}
+
+		effect = {
+			prestige = -10
+			add_accepted_culture = swahili
+			any_pop = {
+				limit = { has_pop_culture = swahili }
+				militancy = -4
+			}
+			any_owned = {
+				limit = { is_core = MUS }
+				add_core = ZAN
+			}
+			change_tag = ZAN
+			capital = 2048
+			MUS = { capital = 1166 }
 		}
 		ai_will_do = { factor = 1 }
 	}

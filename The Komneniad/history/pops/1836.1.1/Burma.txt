@@ -33,25 +33,25 @@
     }
 
     aristocrats = {
-        culture = asian_minor #Mon
+        culture = austroasiatic_minor
         religion = theravada
         size = 100
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 150
     }
 
     artisans = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 1100
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 150
     }
@@ -131,25 +131,25 @@
     }
 
     aristocrats = {
-        culture = asian_minor #Mon
+        culture = austroasiatic_minor
         religion = theravada
         size = 25
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 75
     }
 
     artisans = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 200
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 50
     }
@@ -187,25 +187,25 @@
     }
 
     aristocrats = {
-        culture = asian_minor #Mon
+        culture = austroasiatic_minor
         religion = theravada
         size = 100
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 150
     }
 
     artisans = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 850
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 150
     }
@@ -374,31 +374,31 @@
     }
 
     aristocrats = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 50
     }
 
     clergymen = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 50
     }
 
     artisans = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 250
     }
 
     soldiers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 50
     }
 
     slaves = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 5600
     }
@@ -791,31 +791,31 @@
     }
 
     aristocrats = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 100
     }
 
     clergymen = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 100
     }
 
     artisans = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 550
     }
 
     soldiers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 150
     }
 
     farmers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 10100
     }
@@ -886,31 +886,31 @@
     }
 
     aristocrats = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 500
     }
 
     clergymen = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 500
     }
 
     artisans = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 3000
     }
 
     soldiers = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 500
     }
 
 	farmers = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 9575
     }
@@ -949,31 +949,31 @@
     }
 
     aristocrats = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 75
     }
 
     clergymen = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 350
     }
 
     artisans = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 800
     }
 
     soldiers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 200
     }
 
     farmers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 6000
     }
@@ -981,31 +981,31 @@
 #Putao (216000/54000 POPS)
 1341 = {
     aristocrats = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 550
     }
 
     clergymen = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 550
     }
 
     artisans = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 2500
     }
 
     soldiers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 550
     }
 
     farmers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 49850
     }
@@ -1013,31 +1013,31 @@
 #Myitkyina (364000/91000 POPS)
 1342 = {
     aristocrats = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 400
     }
 
     clergymen = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 400
     }
 
     artisans = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 2000
     }
 
     soldiers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 400
     }
 
     farmers = {
-        culture = kachin
+        culture = eastern_himalayan
         religion = animist
         size = 37800
     }
@@ -1115,7 +1115,7 @@
     }
 
     slaves = {
-        culture = asian_minor
+        culture = eastern_himalayan
         religion = animist
         size = 10000
     }
@@ -1162,25 +1162,25 @@
     }
 
     aristocrats = {
-        culture = asian_minor #Mon
+        culture = austroasiatic_minor
         religion = theravada
         size = 200
     }
 
     clergymen = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 375
     }
 
     artisans = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 1375
     }
 
     soldiers = {
-        culture = asian_minor
+        culture = austroasiatic_minor
         religion = theravada
         size = 250
     }
@@ -1404,13 +1404,13 @@
     }
 
     clergymen = {
-        culture = asian_minor #Chin
+        culture = eastern_himalayan
         religion = animist
         size = 25
     }
 
     farmers = {
-        culture = asian_minor
+        culture = eastern_himalayan
         religion = animist
         size = 950
     }

@@ -1,0 +1,18 @@
+DEN = { value = 100 }
+TAM = { value = -100 }
+NAG = { value = 100 }
+
+army = {
+    name = "Army of the Thanjavur Nayak"
+    location = 2591
+	regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = 2591
+    }
+    regiment = {
+        name = "1st Cavalry Regiment"
+        type = cavalry
+        home = 2591
+    }
+}

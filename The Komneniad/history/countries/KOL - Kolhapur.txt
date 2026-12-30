@@ -50,9 +50,12 @@ upper_house = {
 }
 
 foreign_weapons = yes_foreign_weapons
+foreign_artillery = yes_foreign_artillery
+foreign_training = yes_foreign_training
 
 #Technologies
 flintlock_rifles = 1
+bronze_muzzle_loaded_artillery = 1
 
 #Inventions
 modern_winemaking = yes
@@ -62,3 +65,8 @@ consciousness = 0
 nonstate_consciousness = 0
 
 oob = "KOL_oob.txt"
+
+govt_flag = {
+	government = colonial_company
+	flag = absolute_monarchy
+}

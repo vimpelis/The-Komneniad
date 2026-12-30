@@ -105,6 +105,7 @@ country_event = {
             has_country_modifier = international_pariah
             NOT = { has_country_modifier = punitive_effects }
             NOT = { has_country_flag = ultimatum_accepted }
+            NOT = { has_country_flag = ARA_eternal_jihad }
             NOT = { alliance_with = THIS }
             NOT = { truce_with = THIS }
         }
@@ -144,6 +145,7 @@ country_event = {
                 has_country_modifier = international_pariah
                 NOT = { has_country_modifier = punitive_effects }
                 NOT = { has_country_flag = ultimatum_accepted }
+				NOT = { has_country_flag = ARA_eternal_jihad }
                 NOT = { alliance_with = THIS }
                 NOT = { truce_with = THIS }
             }

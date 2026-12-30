@@ -1,4 +1,4 @@
-#36 is transfered to CLT
+#36 is transfered to GAE
 country_event = {
     id = 158000
     title = "Bhinnepeg Lake Trade"
@@ -113,7 +113,7 @@ country_event = {
 	picture = "canada_united"
 
     trigger = {
-		tag = CLT
+		tag = GAE
 		owns = 42
 		ILD = { exists = no }
 		NOT = { ILD = { is_core = 42 } }
@@ -136,7 +136,7 @@ country_event = {
 	picture = "canada_united"
 
     trigger = {
-		tag = CLT
+		tag = GAE
 		owns = 23
 		ILD = { exists = no }
 		NOT = { ILD = { is_core = 23 } }
@@ -159,7 +159,7 @@ country_event = {
 	picture = "canada_united"
 
     trigger = {
-		tag = CLT
+		tag = GAE
 		owns = 31
 		ILD = { exists = no }
 		NOT = { ILD = { is_core = 31 } }
@@ -182,7 +182,7 @@ country_event = {
 	picture = "canada_united"
 
     trigger = {
-		tag = CLT
+		tag = GAE
 		is_our_vassal = ILD
 		any_owned_province = { is_core = ILD }
     }
@@ -205,7 +205,7 @@ country_event = {
 	picture = "canada_united"
 
     trigger = {
-		tag = CLT
+		tag = GAE
 		OR = {
 			is_our_vassal = ILD
 			AND = {
@@ -219,7 +219,7 @@ country_event = {
 		158 = {
 			OR = {
 				owned_by = IRO
-				owned_by = CLT
+				owned_by = GAE
 				owned_by = ILD
 			}
 		}

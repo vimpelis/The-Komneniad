@@ -3,12 +3,11 @@ primary_culture = serb
 culture = croat
 culture = slovene
 religion = orthodox
-government = hms_government
+government = democracy
 plurality = 25.0
 nationalvalue = nv_autocracy
 literacy = 0.28
 civilized = yes
-prestige = 10
 
 #Political Reforms
 slavery = no_slavery
@@ -82,6 +81,22 @@ basic_chemistry = 1
 #Inventions
 steam_powered_sugar_mills = yes
 
-#Starting Consciousness
-consciousness = 4
-nonstate_consciousness = 2
+govt_flag = {
+	government = absolute_empire
+	flag = theocracy
+}
+
+govt_flag = {
+	government = semi_constitutional_empire
+	flag = theocracy
+}
+
+govt_flag = {
+	government = constitutional_empire
+	flag = theocracy
+}
+
+govt_flag = {
+	government = provisional_government
+	flag = colonial_company
+}

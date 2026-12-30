@@ -1,0 +1,15 @@
+LNG = { value = -200 }
+ZHU = { value = -100 }
+XNN = { value = -50 }
+ANN = { value = -200 }
+XAN = { value = -200 }
+
+army = {
+    name = "Army of the Le Dynasty"
+    location = 1371
+	regiment = {
+        name = "1st Irregular Infantry Regiment"
+        type = irregular
+        home = 1371
+    }
+}
