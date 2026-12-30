@@ -556,16 +556,13 @@ country_event = {
 			add_province_modifier = { name = local_tractors duration = -1 }
 		}
 
-		# Audax Validator "." Ignore_NEXT
 		any_land_province = {
 			limit = {
-				# Audax Validator "." Ignore_NEXT
 				has_province_modifier = collectivisation
-				# Audax Validator "." Ignore_NEXT
 				owner = { NOT = { government = proletarian_dictatorship } }
 			}
-			# Audax Validator "." Ignore_NEXT
 			remove_province_modifier = collectivisation
+			owner = { clr_country_flag = collectivise_farms }
 		}
 			1687 = { add_province_modifier = { name = strait_control_tile duration = -1 } }
 			512 = { add_province_modifier = { name = strait_control_tile duration = -1 } }
